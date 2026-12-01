@@ -1,0 +1,257 @@
+[
+ {
+  "id": "f01",
+  "title": "Previous Video Recap",
+  "lines": [
+   "అందరికీ నమస్కారం!",
+   "మన AI Engineering course కి మళ్ళీ స్వాగతం.",
+   "ముందు video లో, Python programming నేర్చుకోవడం మొదలుపెట్టాం.",
+   "Variables, ఇంకా integer, float, string, Boolean అనే నాలుగు basic data types అర్థం చేసుకున్నాం.",
+   "అలాగే arithmetic, comparison, logical operators కూడా నేర్చుకున్నాం.",
+   "చివరగా, Python తో ఒక simple calculator create చేశాం.",
+   "ఈ రోజు, మూడు important concepts నేర్చుకుందాం: user input, type conversion, strings.",
+   "సరే, Visual Studio Code ఓపెన్ చేసి, నేర్చుకోవడం కొనసాగిద్దాం."
+  ]
+ },
+ {
+  "id": "f02",
+  "title": "What is User Input?",
+  "lines": [
+   "ముందు programs లో, values ని నేరుగా variables లో store చేశాం.",
+   "ఉదాహరణకు: name = \"Chaitanya\".",
+   "కానీ user తన పేరు తానే enter చేయాలంటే?",
+   "User తన age, marks లేదా ఇతర information enter చేయాలంటే?",
+   "దాని కోసం Python లో input() అనే built-in function ఉంది.",
+   "Input function, user నుంచి information తీసుకోవడానికి program కి సహాయపడుతుంది.",
+   "దీన్ని practical గా అర్థం చేసుకుందాం."
+  ]
+ },
+ {
+  "id": "f03",
+  "title": "The input() Function",
+  "lines": [
+   "ఈ program ని line by line అర్థం చేసుకుందాం.",
+   "మొదటి line లో, name అనే variable create చేశాం.",
+   "ఆ variable లో input function వాడాం.",
+   "Quotation marks లో ఉన్న message, user ఏ information enter చేయాలో చెబుతుంది.",
+   "Program ఈ line execute చేసినప్పుడు, user ఏదైనా enter చేసే వరకు wait చేస్తుంది.",
+   "Information enter చేశాక, user Enter నొక్కుతారు.",
+   "Enter చేసిన value, name variable లో store అవుతుంది.",
+   "రెండో line లో, enter చేసిన పేరు display చేయడానికి print function వాడాం.",
+   "ఇప్పుడు program ని execute చేద్దాం.",
+   "అద్భుతం! మన program user పేరు తీసుకుని, దాన్ని display చేసింది.",
+   "ఇప్పుడు ఈ program ని మార్చి, రెండు values తీసుకుందాం.",
+   "ఇక్కడ user ని వాళ్ళ name, city enter చేయమని అడుగుతున్నాం.",
+   "రెండు values వేరు వేరు variables లో store అవుతాయి.",
+   "Program execute చేసి, కొంత information enter చేద్దాం.",
+   "ఇలా మనం ఒక user నుంచి చాలా values తీసుకోవచ్చు."
+  ]
+ },
+ {
+  "id": "f04",
+  "title": "Why Do We Need Type Conversion?",
+  "lines": [
+   "ఇప్పుడు ఒక చాలా important point అర్థం చేసుకుందాం.",
+   "మనం input function వాడినప్పుడల్లా, enter చేసిన value ని Python string గా receive చేస్తుంది.",
+   "User ఒక number enter చేసినా, Python మొదట దాన్ని text గానే చూస్తుంది.",
+   "ఒక example తో అర్థం చేసుకుందాం.",
+   "Output చూడండి.",
+   "మనం 20 అనే number enter చేశాం, కానీ Python దాని type string అని చూపిస్తోంది.",
+   "ఎందుకు?",
+   "ఎందుకంటే input function, enter చేసిన value ని text గా return చేస్తుంది.",
+   "ఇప్పుడు user enter చేసిన రెండు numbers ని add చేయాలనుకుందాం.",
+   "Convert చేయకపోతే ఏమవుతుందో చూద్దాం.",
+   "మనం 10, 20 enter చేశాం.",
+   "కానీ output 30 కాదు, 1020 వచ్చింది.",
+   "ఎందుకు?",
+   "ఎందుకంటే రెండు values strings.",
+   "Strings తో plus operator వాడితే, Python numbers ని add చేయదు, text ని కలుపుతుంది.",
+   "ఈ problem solve చేయడానికి, మనకు type conversion కావాలి."
+  ]
+ },
+ {
+  "id": "f05",
+  "title": "Type Conversion",
+  "lines": [
+   "Type conversion అంటే, ఒక value ని ఒక data type నుంచి మరొక data type కి మార్చడం.",
+   "దీని కోసం Python లో వేరు వేరు functions ఉన్నాయి.",
+   "మూడు important functions నేర్చుకుందాం.",
+   "మొదటిది, int().",
+   "ఇది సరిపోయే value ని integer గా మారుస్తుంది.",
+   "ఉదాహరణకు, \"20\" అనే string ని 20 అనే integer గా మార్చొచ్చు.",
+   "రెండోది, float().",
+   "ఇది సరిపోయే value ని decimal number గా మారుస్తుంది.",
+   "ఉదాహరణకు, \"92.5\" అనే string ని 92.5 అనే float గా మార్చొచ్చు.",
+   "మూడోది, str().",
+   "ఇది ఒక value ని string గా మారుస్తుంది.",
+   "ఉదాహరణకు, 100 అనే integer ని \"100\" అనే string గా మార్చొచ్చు.",
+   "ఈ functions ని VS Code లో చూద్దాం.",
+   "ఈ code ని అర్థం చేసుకుందాం.",
+   "Variable a లో \"20\" అనే string ఉంది.",
+   "దాన్ని integer గా మార్చడానికి int వాడతాం.",
+   "Variable b లో \"92.5\" అనే string ఉంది.",
+   "దాన్ని decimal value గా మార్చడానికి float వాడతాం.",
+   "Variable c లో 100 అనే integer ఉంది.",
+   "దాన్ని text గా మార్చడానికి str వాడతాం.",
+   "ఇప్పుడు program execute చేద్దాం.",
+   "అద్భుతం!",
+   "మనం మూడు values ని విజయవంతంగా convert చేశాం.",
+   "గుర్తుంచుకోండి, target data type కి సరిపోయే value ఉంటేనే conversion సాధ్యమవుతుంది.",
+   "ఉదాహరణకు, \"Hello\" అనే text ని integer గా మారిస్తే, అది valid number కాదు కాబట్టి ValueError వస్తుంది."
+  ]
+ },
+ {
+  "id": "f06",
+  "title": "Accepting Numbers from Users",
+  "lines": [
+   "ఇప్పుడు type conversion ని మన input program లో వాడదాం.",
+   "User ని రెండు numbers enter చేయమని అడిగి, వాటి sum calculate చేద్దాం.",
+   "మొదటి line చూద్దాం.",
+   "Input function, user నుంచి value receive చేస్తుంది.",
+   "Int function, ఆ value ని integer గా మారుస్తుంది.",
+   "మారిన value, variable a లో store అవుతుంది.",
+   "Variable b కి కూడా ఇదే process జరుగుతుంది.",
+   "తర్వాత రెండు values ని add చేసి, total లో store చేస్తాం.",
+   "చివరగా, result display చేస్తాం.",
+   "Program execute చేద్దాం.",
+   "చాలా బాగుంది!",
+   "ఇప్పుడు ఇదే program ని decimal numbers తో try చేద్దాం.",
+   "దాని కోసం int బదులు float వాడాలి.",
+   "ఇలా మనం users నుంచి numerical values తీసుకుని, calculate చేయొచ్చు."
+  ]
+ },
+ {
+  "id": "f07",
+  "title": "Introduction to Strings",
+  "lines": [
+   "ఇప్పుడు strings గురించి చూద్దాం.",
+   "ముందు video లో నేర్చుకున్నట్టు, string అనేది text ని store చేసే data type.",
+   "ఉదాహరణకు:",
+   "\"Python\".",
+   "\"Hello World\".",
+   "\"Artificial Intelligence\".",
+   "Applications లో names, messages, descriptions, ఇతర text information తో తరచుగా పని చేస్తాం కాబట్టి, strings చాలా important.",
+   "Strings తో పని చేయడానికి Python లో చాలా useful operations ఉన్నాయి.",
+   "వాటిని ఒక్కొక్కటిగా నేర్చుకుందాం."
+  ]
+ },
+ {
+  "id": "f08",
+  "title": "String Indexing and Slicing",
+  "lines": [
+   "ముందుగా, string indexing అర్థం చేసుకుందాం.",
+   "Indexing అంటే, string లోని ఒక్కో character ని access చేయడం.",
+   "Python లో indexing zero నుంచి మొదలవుతుంది.",
+   "ఉదాహరణకు, PYTHON అనే word లో:",
+   "P index zero లో ఉంది.",
+   "Y index one లో ఉంది.",
+   "T index two లో ఉంది.",
+   "ఇలా కొనసాగుతుంది.",
+   "Python లో negative indexing కూడా ఉంటుంది.",
+   "Negative indexing లో, చివరి నుంచి లెక్కపెడతాం.",
+   "చివరి character index minus one.",
+   "దీన్ని practical గా చూద్దాం.",
+   "ఇప్పుడు string slicing అర్థం చేసుకుందాం.",
+   "Slicing అంటే, string లోని ఒక భాగాన్ని తీయడం.",
+   "దీనికి string[start:end] అనే format వాడతాం.",
+   "Start position include అవుతుంది, కానీ end position include అవ్వదు.",
+   "ఒక example చూద్దాం.",
+   "మొదటి example లో, Python index zero నుంచి index three వరకు characters తీస్తుంది, index three ని include చేయదు.",
+   "అందుకే PYT వస్తుంది.",
+   "రెండో example లో, index two నుంచి index five వరకు తీస్తుంది, index five ని include చేయదు.",
+   "ఇదే string slicing పని చేసే విధానం."
+  ]
+ },
+ {
+  "id": "f09",
+  "title": "Important String Methods",
+  "lines": [
+   "Python లో చాలా built-in string methods ఉన్నాయి.",
+   "కొన్ని commonly వాడే methods అర్థం చేసుకుందాం.",
+   "మొదటిది, upper().",
+   "ఇది అన్ని letters ని uppercase కి మారుస్తుంది.",
+   "రెండోది, lower().",
+   "ఇది అన్ని letters ని lowercase కి మారుస్తుంది.",
+   "మూడోది, title().",
+   "ఇది ప్రతి word లోని మొదటి letter ని uppercase చేస్తుంది.",
+   "నాలుగోది, strip().",
+   "ఇది string మొదట్లో, చివర్లో ఉన్న extra spaces ని తీసేస్తుంది.",
+   "ఐదోది, replace().",
+   "ఇది string లోని ఒక భాగాన్ని మరొక దానితో replace చేస్తుంది.",
+   "అలాగే string లో ఎన్ని characters ఉన్నాయో తెలుసుకోవడానికి built-in len() function వాడొచ్చు.",
+   "ఈ operations అన్నీ ఒకే program లో చూద్దాం.",
+   "ఈ program ని execute చేద్దాం.",
+   "Output చూడండి.",
+   "Upper method letters ని uppercase కి మార్చింది.",
+   "Lower method వాటిని lowercase కి మార్చింది.",
+   "Title method ప్రతి word ని capitalize చేసింది.",
+   "Strip method మొదట్లో, చివర్లో ఉన్న spaces ని తీసేసింది.",
+   "Replace method python ని AI గా మార్చింది.",
+   "చివరగా, len అసలు string లోని spaces తో సహా characters సంఖ్యను ఇచ్చింది.",
+   "Text information ని process చేసేటప్పుడు ఈ methods చాలా useful."
+  ]
+ },
+ {
+  "id": "f10",
+  "title": "String Concatenation and F-Strings",
+  "lines": [
+   "ఇప్పుడు strings ని ఎలా కలపాలో నేర్చుకుందాం.",
+   "దీన్ని string concatenation అంటారు.",
+   "రెండు strings ని కలపడానికి plus operator వాడొచ్చు.",
+   "ఉదాహరణకు:",
+   "Output చూడండి.",
+   "ఇంకో useful పద్ధతి f-string.",
+   "F-string తో variable values ని నేరుగా string లోపల పెట్టొచ్చు.",
+   "Quotation marks ముందు f అనే letter రాసి, variables ని curly brackets లో పెడతాం.",
+   "ఒక example చూద్దాం.",
+   "Output చూడండి.",
+   "Variable values ఉన్న sentences ని display చేయడానికి ఇది simple, readable పద్ధతి.",
+   "రాబోయే Python programs లో f-strings ని చాలాసార్లు వాడతాం."
+  ]
+ },
+ {
+  "id": "f11",
+  "title": "Mini Project: Student Details",
+  "lines": [
+   "ఇప్పుడు ఈ రోజు నేర్చుకున్నవన్నీ కలిపి చూద్దాం.",
+   "ఒక simple student details program create చేద్దాం.",
+   "ఈ program user ని పేరు, age, marks అడుగుతుంది.",
+   "తర్వాత ఆ information అంతా display చేస్తుంది.",
+   "Code ని step by step రాద్దాం.",
+   "మొదటి line student పేరు తీసుకుంటుంది.",
+   "రెండో line age తీసుకుని, దాన్ని integer గా మారుస్తుంది.",
+   "మూడో line marks తీసుకుని, వాటిని float గా మారుస్తుంది.",
+   "తర్వాత, ఒక heading display చేస్తాం.",
+   "\\n అనేది heading కంటే ముందు ఒక new line create చేస్తుంది.",
+   "చివరగా, f-strings తో student information display చేస్తాం.",
+   "Program run చేద్దాం.",
+   "అద్భుతం!",
+   "మనం విజయవంతంగా ఒక student details program create చేశాం.",
+   "ఈ చిన్న application లో user input, type conversion, variables, string formatting అన్నీ కలిశాయి.",
+   "ఈ program లో age, marks కి valid numerical input ఇవ్వాలని గమనించండి.",
+   "Invalid input, errors ని ఎలా handle చేయాలో తర్వాతి lesson లో నేర్చుకుందాం."
+  ]
+ },
+ {
+  "id": "f12",
+  "title": "Summary & Homework",
+  "lines": [
+   "ఈ రోజు lesson ని quickly revise చేద్దాం.",
+   "Input function తో user information ఎలా తీసుకోవాలో నేర్చుకున్నాం.",
+   "Input ఎప్పుడూ string return చేస్తుందని అర్థం చేసుకున్నాం.",
+   "తర్వాత int, float, str తో type conversion నేర్చుకున్నాం.",
+   "Strings, indexing, slicing గురించి తెలుసుకున్నాం.",
+   "upper, lower, title, strip, replace లాంటి useful string methods కూడా నేర్చుకున్నాం.",
+   "చివరగా, string concatenation, f-strings నేర్చుకున్నాం.",
+   "అలాగే ఒక student details program కూడా create చేశాం.",
+   "ఇప్పుడు మీ homework.",
+   "User ని వాళ్ళ name, age, favourite programming language enter చేయమని అడిగే ఒక program create చేయండి.",
+   "ఆ information ని f-string తో display చేయండి.",
+   "తర్వాత, user ని రెండు numbers enter చేయమని అడిగి, వాటి sum display చేయండి.",
+   "ఈ program ని మీరే try చేయండి.",
+   "మన next video లో, if, elif, else statements తో Python decision-making నేర్చుకుందాం.",
+   "చూసినందుకు ధన్యవాదాలు!",
+   "మళ్ళీ next video లో కలుద్దాం."
+  ]
+ }
+]

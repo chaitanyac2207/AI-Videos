@@ -1,0 +1,199 @@
+[
+ {
+  "id": "d01",
+  "title": "Previous Video Recap",
+  "lines": [
+   "అందరికీ నమస్కారం!",
+   "మన AI Engineering course కి మళ్ళీ స్వాగతం.",
+   "ముందు video లో, Artificial Intelligence అంటే ఏమిటో, AI Engineer ఏం చేస్తారో తెలుసుకున్నాం.",
+   "అలాగే Machine Learning, Deep Learning, Generative AI, ఇంకా complete 45-video learning roadmap గురించి మాట్లాడుకున్నాం.",
+   "AI development లో వాడే main programming languages లో Python ఒకటని కూడా తెలుసుకున్నాం.",
+   "కాబట్టి, Python నేర్చుకునే ముందు, మన computer ని సిద్ధం చేసుకోవాలి.",
+   "ఈ రోజు video లో, అవసరమైన software install చేసి, మన first Python program ని create చేద్దాం.",
+   "సరే, మొదలుపెడదాం!"
+  ]
+ },
+ {
+  "id": "d02",
+  "title": "What Software Do We Need?",
+  "lines": [
+   "ముందుగా, మనకు ఏ software కావాలో తెలుసుకుందాం.",
+   "మనం ముఖ్యంగా నాలుగు tools వాడతాం.",
+   "మొదటిది, Python.",
+   "AI programs రాయడానికి వాడే programming language ఇదే.",
+   "రెండోది, Visual Studio Code, లేదా VS Code.",
+   "ఇది ఒక code editor. ఇందులో మన programs రాయొచ్చు, edit చేయొచ్చు, run చేయొచ్చు.",
+   "మూడోది, Git.",
+   "మన code లో వచ్చే changes ని track చేయడానికి, projects యొక్క వేర్వేరు versions ని manage చేయడానికి Git సహాయపడుతుంది.",
+   "నాలుగోది, GitHub.",
+   "మన code ని online లో store చేయడానికి, share చేయడానికి వాడే platform ఇది.",
+   "ఈ video లో Python, VS Code, Git install చేస్తాం.",
+   "GitHub account ని, online repositories తో పని చేసేటప్పుడు create చేద్దాం.",
+   "ఒక important point: Git, GitHub రెండూ వేరు వేరు. ఆ తేడాని తర్వాత వివరంగా చూద్దాం.",
+   "ఇప్పుడు, Python తో start చేద్దాం."
+  ]
+ },
+ {
+  "id": "d03",
+  "title": "Installing Python",
+  "lines": [
+   "Python మన మొదటి, చాలా important installation.",
+   "మీ web browser ఓపెన్ చేయండి.",
+   "Windows కోసం Python downloads అని search చేయండి, లేదా screen మీద కనిపిస్తున్న official Python website ఓపెన్ చేయండి.",
+   "Programming software ని ఎప్పుడూ trusted sources నుంచే download చేయాలి, అందుకే official Python website వాడుతున్నాం.",
+   "ఈ course కోసం, Python 3.13, 64-bit తో start చేద్దాం.",
+   "Windows 64-bit installer ని ఎంచుకుని, download చేసి, download పూర్తయ్యే వరకు wait చేయండి.",
+   "ఇప్పుడు download అయిన installer ని ఓపెన్ చేయండి.",
+   "Install Now క్లిక్ చేయడానికి ముందు, installation window కింద భాగం చూడండి.",
+   "అక్కడ ‘Add python.exe to PATH’ అనే option ఉంటుంది.",
+   "ఈ option select అయి ఉందో లేదో తప్పకుండా చూడండి.",
+   "దీని అర్థం ఏమిటి?",
+   "PATH అనేది Windows లో ఒక setting. Terminal లో commands type చేసినప్పుడు, install అయిన programs ని మీ computer కనుక్కోవడానికి ఇది సహాయపడుతుంది.",
+   "ఈ option enable చేస్తే, Python install అయిన location ని manual గా ఇవ్వకుండానే, ఏ folder నుంచైనా Python run చేయొచ్చు.",
+   "ఇప్పుడు Install Now క్లిక్ చేయండి.",
+   "Installation పూర్తయ్యే వరకు wait చేయండి.",
+   "Windows permission అడిగితే, allow చేయండి.",
+   "ఇప్పుడు Python సరిగ్గా install అయిందో లేదో check చేద్దాం.",
+   "Windows PowerShell ఓపెన్ చేయండి.",
+   "python --version అని type చేసి, Enter నొక్కండి.",
+   "Install అయిన Python version కనిపించాలి.",
+   "తర్వాత, py --version అని type చేయండి.",
+   "Windows లో Python ని launch చేయడానికి వాడే మరొక command ఇది.",
+   "ఇప్పుడు pip --version అని type చేయండి.",
+   "Pip అనేది Python యొక్క package installer.",
+   "AI development కి కావాల్సిన extra Python libraries, tools ని install చేయడానికి ఇది సహాయపడుతుంది.",
+   "ఈ course అంతటా libraries install చేయడానికి pip వాడతాం.",
+   "ఈ commands అన్నిటికీ version information కనిపిస్తే, Python విజయవంతంగా install అయినట్టే.",
+   "ఏదైనా command recognize కాకపోతే, ముందు terminal ని close చేసి మళ్ళీ ఓపెన్ చేయండి. అయినా పని చేయకపోతే, PATH setting check చేయండి, లేదా Python installation ని repair చేయండి."
+  ]
+ },
+ {
+  "id": "d04",
+  "title": "Installing Visual Studio Code",
+  "lines": [
+   "ఇప్పుడు మన code editor ని install చేద్దాం.",
+   "మనం Visual Studio Code వాడబోతున్నాం.",
+   "మీ browser ఓపెన్ చేసి, official Visual Studio Code website కి వెళ్ళండి.",
+   "Windows User Installer ని download చేయండి.",
+   "Download అయిన తర్వాత, installer ఓపెన్ చేయండి.",
+   "Agreement accept చేసి, continue చేయండి.",
+   "Recommended installation settings అలాగే ఉంచొచ్చు.",
+   "‘Add to PATH’, ‘Open with Code’ లాంటి additional options కనిపిస్తే, వాటిని select చేయొచ్చు.",
+   "Installation పూర్తి చేయండి.",
+   "ఇప్పుడు Visual Studio Code ఓపెన్ చేయండి.",
+   "ఇప్పుడు రెండు important extensions install చేయాలి.",
+   "Extension అంటే VS Code కి extra features add చేసేది.",
+   "Extensions panel ఓపెన్ చేయండి.",
+   "Python అని search చేయండి.",
+   "Microsoft publish చేసిన Python extension ని install చేయండి.",
+   "VS Code కి Python code అర్థం చేసుకోవడానికి, run చేయడానికి ఈ extension సహాయపడుతుంది.",
+   "తర్వాత, Pylance అని search చేయండి.",
+   "Pylance extension ని install చేయండి.",
+   "ఇది code suggestions, error checking, code navigation ఇస్తుంది.",
+   "అంతే. మన code editor సిద్ధం."
+  ]
+ },
+ {
+  "id": "d05",
+  "title": "Installing Git",
+  "lines": [
+   "తర్వాత, Git install చేద్దాం.",
+   "ముందే చెప్పినట్టు, Git మన projects లో changes ని track చేయడానికి సహాయపడుతుంది.",
+   "ఉదాహరణకు, మీరు ఒక AI application develop చేస్తున్నారు అనుకోండి.",
+   "ఈ రోజు కొంత code రాస్తారు, రేపు ఇంకొన్ని changes చేస్తారు.",
+   "ఒక్కోసారి, ఒక కొత్త change వల్ల error రావచ్చు.",
+   "అప్పుడు, మీ code యొక్క పాత versions ని చూడటానికి, అవసరమైతే previous version కి తిరిగి వెళ్ళడానికి Git సహాయపడుతుంది.",
+   "Official Git website ఓపెన్ చేయండి.",
+   "Windows installer ని ఎంచుకుని, download చేయండి.",
+   "Download అయిన setup file ఓపెన్ చేయండి.",
+   "Installation wizard ని follow అవ్వండి.",
+   "Beginners కి recommended default options సరిపోతాయి.",
+   "Continue చేస్తూ, Install క్లిక్ చేయండి.",
+   "Installation తర్వాత, మళ్ళీ PowerShell ఓపెన్ చేయండి.",
+   "git --version అని type చేసి, Enter నొక్కండి.",
+   "Install అయిన Git version కనిపించాలి.",
+   "అంటే Git సిద్ధం.",
+   "Git commands, GitHub repositories, branches, collaboration ఇవన్నీ ఈ course లో తర్వాత వివరంగా నేర్చుకుందాం."
+  ]
+ },
+ {
+  "id": "d06",
+  "title": "Creating Our First Project Folder",
+  "lines": [
+   "Software install అయ్యాయి కదా, ఇప్పుడు మన course programs కోసం ఒక folder create చేద్దాం.",
+   "File Explorer ఓపెన్ చేయండి.",
+   "మీ programming projects store చేయాలనుకునే location ఎంచుకోండి.",
+   "ఉదాహరణకు, C drive వాడొచ్చు.",
+   "AI-Engineer-Course అనే పేరుతో ఒక కొత్త folder create చేయండి.",
+   "ఈ folder లో మన practice programs, projects అన్నీ ఉంటాయి.",
+   "ఇప్పుడు Visual Studio Code ఓపెన్ చేయండి.",
+   "File క్లిక్ చేయండి.",
+   "Open Folder ఎంచుకోండి.",
+   "AI-Engineer-Course folder ని select చేయండి.",
+   "Select Folder క్లిక్ చేయండి.",
+   "ఇప్పుడు VS Code ఎడమ వైపు మీ project folder కనిపిస్తుంది.",
+   "మన Python files ని ఇక్కడే create చేసి, manage చేస్తాం."
+  ]
+ },
+ {
+  "id": "d07",
+  "title": "Creating Our First Python File",
+  "lines": [
+   "ఇప్పుడు మన first practical step.",
+   "మన మొదటి Python file ని create చేద్దాం.",
+   "ఎడమ వైపు, New File icon క్లిక్ చేయండి.",
+   "File name గా hello.py అని ఇవ్వండి.",
+   "ఇక్కడ .py extension గమనించండి.",
+   "Python files కి .py extension ఉంటుంది.",
+   "ఇప్పుడు మన first Python program రాద్దాం.",
+   "ఈ code ని అర్థం చేసుకుందాం.",
+   "మొదటి line: print(\"Hello, World!\")",
+   "print function, screen మీద information ని display చేస్తుంది.",
+   "ఇక్కడ మనం Hello, World! అనే message display చేస్తున్నాం.",
+   "రెండో line, Welcome to AI Engineering! అని display చేస్తుంది.",
+   "మూడో line, This is my first Python program. అని display చేస్తుంది.",
+   "ప్రస్తుతానికి, output display చేయడానికి print function వాడతారని మాత్రం అర్థం చేసుకుంటే చాలు.",
+   "Functions, Python syntax గురించి రాబోయే videos లో వివరంగా నేర్చుకుందాం.",
+   "ఇప్పుడు file ని save చేద్దాం.",
+   "Ctrl, S నొక్కండి.",
+   "మన Python program సిద్ధం."
+  ]
+ },
+ {
+  "id": "d08",
+  "title": "Running Our First Python Program",
+  "lines": [
+   "ఇప్పుడు మన program ని execute చేద్దాం.",
+   "VS Code లో, Terminal క్లిక్ చేయండి.",
+   "New Terminal ఎంచుకోండి.",
+   "కింద ఒక terminal కనిపిస్తుంది.",
+   "Terminal అంటే, మన computer తో మాట్లాడటానికి commands enter చేసే చోటు.",
+   "ఇప్పుడు python hello.py అని type చేయండి.",
+   "Enter నొక్కండి.",
+   "Output చూడండి!",
+   "మన మూడు messages విజయవంతంగా display అయ్యాయి.",
+   "అభినందనలు!",
+   "మీరు Python install చేశారు, VS Code configure చేశారు, మీ first Python program ని execute చేశారు.",
+   "Python command పని చేయకపోతే, py hello.py try చేయండి.",
+   "సాధారణ Windows setup లో ఈ రెండు commands తోనూ Python programs run చేయొచ్చు."
+  ]
+ },
+ {
+  "id": "d09",
+  "title": "Final Verification & Conclusion",
+  "lines": [
+   "ఈ రోజు మనం పూర్తి చేసినవి ఒకసారి quickly revise చేద్దాం.",
+   "Python install చేసి, దాని version check చేశాం.",
+   "Visual Studio Code install చేసి, Python, Pylance extensions add చేశాం.",
+   "Git install చేసి, అది పని చేస్తోందో లేదో check చేశాం.",
+   "మన AI Engineer course folder create చేశాం.",
+   "చివరగా, మన first Python program ని create చేసి, execute చేశాం.",
+   "తర్వాత video కి వెళ్ళే ముందు, ఈ steps అన్నీ మీ సొంత computer లో పూర్తి చేశారో లేదో చూసుకోండి.",
+   "ఏదైనా installation error వస్తే, video pause చేసి, ముందుకు వెళ్ళే ముందు దాన్ని solve చేయడానికి try చేయండి.",
+   "మన next video లో, Python programming ని basics నుంచి నేర్చుకోవడం మొదలుపెడదాం.",
+   "Variables, data types, operators ని practical examples, code తో అర్థం చేసుకుందాం.",
+   "చూసినందుకు ధన్యవాదాలు!",
+   "మళ్ళీ next video లో కలుద్దాం."
+  ]
+ }
+]

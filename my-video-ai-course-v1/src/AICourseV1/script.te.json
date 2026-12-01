@@ -1,0 +1,203 @@
+[
+ {
+  "id": "c01",
+  "title": "Introduction",
+  "lines": [
+   "అందరికీ నమస్కారం!",
+   "మన complete AI Engineer learning series కి స్వాగతం.",
+   "ఈ series లో, Artificial Intelligence ని అసలు మొదటి నుంచి నేర్చుకుని, క్రమంగా advanced AI development వైపు వెళ్దాం.",
+   "మీకు programming, mathematics, లేదా Artificial Intelligence గురించి ఏమీ తెలియకపోయినా, అస్సలు కంగారు పడకండి.",
+   "మనం basics నుంచే start చేసి, ప్రతి important concept ని simple గా వివరిస్తాను.",
+   "ఇది కేవలం theory తో నిండిన course కాదు.",
+   "మనం code రాస్తాం, programs execute చేస్తాం, వాటి outputs అర్థం చేసుకుంటాం, ఇంకా real-world AI projects కూడా build చేస్తాం.",
+   "ఈ series పూర్తయ్యే నాటికి, AI applications ఎలా develop చేయాలో, AI Engineer job opportunities కి ఎలా prepare అవ్వాలో మీకు స్పష్టమైన అవగాహన వస్తుంది.",
+   "సరే, మొదలుపెడదాం!"
+  ]
+ },
+ {
+  "id": "c02",
+  "title": "What is Artificial Intelligence?",
+  "lines": [
+   "ముందుగా, Artificial Intelligence అంటే అసలు ఏమిటో అర్థం చేసుకుందాం.",
+   "Artificial Intelligence, అంటే AI, అనేది మనుషుల intelligence అవసరమయ్యే పనులను computers చేయగలిగేలా చేసే technology.",
+   "ఉదాహరణకు, మీ mobile phone గురించి ఆలోచించండి.",
+   "మీ ముఖంతో phone ని unlock చేసినప్పుడు, మీ face ని గుర్తించడానికి AI-based technology సహాయపడుతుంది.",
+   "AI chatbot ని ఒక question అడిగినప్పుడు, అది మీ question ని అర్థం చేసుకుని answer generate చేస్తుంది.",
+   "YouTube మీ interests ని బట్టి videos recommend చేసినప్పుడు, ఆ videos ని ఎంచుకోవడానికి AI-based recommendation systems సహాయపడతాయి.",
+   "మన daily life లో Artificial Intelligence కి ఇవి కొన్ని ఉదాహరణలు.",
+   "Simple గా చెప్పాలంటే, AI computers కి information నుంచి నేర్చుకోవడం, patterns గుర్తించడం, predictions చేయడం, intelligent tasks perform చేయడంలో సహాయపడుతుంది."
+  ]
+ },
+ {
+  "id": "c03",
+  "title": "AI, ML, Deep Learning & Generative AI",
+  "lines": [
+   "ఇప్పుడు, మీరు తప్పకుండా అర్థం చేసుకోవాల్సిన నాలుగు important terms ఉన్నాయి.",
+   "మొదటిది, Artificial Intelligence.",
+   "AI అనేది machines తో intelligent tasks చేయించే విస్తృతమైన field.",
+   "రెండోది, Machine Learning.",
+   "Machine Learning, లేదా ML, AI లో ఒక భాగం.",
+   "ప్రతి situation కి instructions రాయడానికి బదులుగా, computer ని data తో train చేస్తాం, అప్పుడు అది patterns నేర్చుకుని predictions చేయగలదు.",
+   "ఉదాహరణకు, house prices, locations, house sizes ఉన్న data తో ఒక model ని train చేసి, మరొక house price ని predict చేయవచ్చు.",
+   "మూడోది, Deep Learning.",
+   "Deep Learning అనేది Machine Learning లో ఒక భాగం.",
+   "ఇది చాలా layers ఉన్న neural networks ని ఉపయోగించి complex patterns నేర్చుకుంటుంది.",
+   "ఉదాహరణకు, computers images ని గుర్తించడానికి, speech అర్థం చేసుకోవడానికి, language process చేయడానికి ఇది సహాయపడుతుంది.",
+   "నాలుగోది, Generative AI.",
+   "Generative AI, text, images, audio, code లాంటి కొత్త content ని create చేస్తుంది.",
+   "ఉదాహరణకు, ChatGPT text generate చేయగలదు, AI image generators రాసిన descriptions నుంచి images create చేయగలవు.",
+   "ఈ relationships గుర్తుంచుకోండి:",
+   "AI అనేది పెద్ద field.",
+   "Machine Learning, AI లో ఒక భాగం.",
+   "Deep Learning, Machine Learning లో ఒక భాగం.",
+   "Generative AI అనేది, deep learning లాంటి techniques ఉపయోగించి కొత్త content generate చేసే AI field.",
+   "ఈ topics ని ఇప్పుడే master చేయాల్సిన అవసరం లేదు. ఈ course లో వీటిని ఒక్కొక్కటిగా నేర్చుకుందాం."
+  ]
+ },
+ {
+  "id": "c04",
+  "title": "Who is an AI Engineer?",
+  "lines": [
+   "ఇప్పుడు, ఈ course యొక్క main career goal అర్థం చేసుకుందాం.",
+   "AI Engineer అంటే ఎవరు?",
+   "AI Engineer అంటే Artificial Intelligence ఉపయోగించి applications, systems develop చేసే వ్యక్తి.",
+   "Real-world problems solve చేయడానికి AI Engineer programming languages, data, AI models, రకరకాల tools తో పని చేస్తారు.",
+   "ఉదాహరణకు, ఒక company AI Resume Analyzer develop చేయాలనుకుంటోంది అనుకోండి.",
+   "ఆ application, candidate resume ని చదివి, important skills గుర్తించి, job requirements తో compare చేసి, useful results ఇవ్వాలి.",
+   "ఈ application లోని వేర్వేరు parts మీద AI Engineer పని చేయవచ్చు.",
+   "వారు ఇవి చేయవచ్చు:",
+   "Python code రాయడం.",
+   "Resume information ని process చేయడం.",
+   "AI లేదా machine learning models ఉపయోగించడం.",
+   "Models ని backend applications కి connect చేయడం.",
+   "APIs build చేయడం.",
+   "Application ని test చేయడం.",
+   "ప్రజలు ఉపయోగించగలిగేలా దాన్ని deploy చేయడం.",
+   "కాబట్టి, AI Engineer కేవలం AI tools ని ఉపయోగించడమే కాదు.",
+   "అవి ఎలా పని చేస్తాయో అర్థం చేసుకుని, వాటితో useful applications ఎలా build చేయాలో తెలిసిన వాళ్లే AI Engineer."
+  ]
+ },
+ {
+  "id": "c05",
+  "title": "Skills Required",
+  "lines": [
+   "AI Engineer అవ్వాలంటే, మనం చాలా skills develop చేసుకోవాలి.",
+   "వాటిని క్లుప్తంగా అర్థం చేసుకుందాం.",
+   "మొదటిది, programming.",
+   "Artificial Intelligence, Machine Learning లో ఎక్కువగా వాడతారు కాబట్టి, మనం ముఖ్యంగా Python ఉపయోగిస్తాం.",
+   "రెండోది, mathematics.",
+   "మనకు basic linear algebra, probability, statistics, కొంత calculus అవసరం.",
+   "కంగారు పడకండి. AI కి అవసరమైన important concepts మాత్రమే నేర్చుకుంటాం.",
+   "మూడోది, data science.",
+   "Data ని ఎలా collect చేయాలో, clean చేయాలో, process చేయాలో, analyse చేయాలో అర్థం చేసుకోవాలి.",
+   "నాలుగోది, Machine Learning.",
+   "ఇక్కడ computers ని data తో ఎలా train చేసి predictions చేయించాలో నేర్చుకుంటాం.",
+   "ఐదోది, Deep Learning.",
+   "Neural networks గురించి, complex problems solve చేయడానికి వాటిని ఎలా ఉపయోగిస్తారో అర్థం చేసుకుంటాం.",
+   "ఆరోది, Generative AI.",
+   "Large Language Models, prompt engineering, embeddings, vector databases, RAG గురించి నేర్చుకుంటాం.",
+   "ఏడోది, AI Agents.",
+   "Tools ఉపయోగించి, ఒకేసారి చాలా tasks చేయగల AI systems ని ఎలా create చేయాలో నేర్చుకుంటాం.",
+   "చివరిది, deployment.",
+   "AI models ని applications కి connect చేయడం, APIs create చేయడం, మన projects ని online లో available చేయడం నేర్చుకుంటాం.",
+   "ఈ skills అన్నీ మన course లో step by step cover అవుతాయి."
+  ]
+ },
+ {
+  "id": "c06",
+  "title": "Complete 45-Video Roadmap",
+  "lines": [
+   "ఇప్పుడు, మన complete learning journey చూద్దాం.",
+   "ఈ course ని 45 videos ఉన్న తొమ్మిది parts గా విభజించాం.",
+   "పార్ట్ 1 – Introduction and Software Installation.",
+   "మొదటి part లో, course ని అర్థం చేసుకుని, అవసరమైన software install చేస్తాం.",
+   "Programming, AI development కోసం మన computer ని సిద్ధం చేస్తాం.",
+   "పార్ట్ 2 – Python Programming.",
+   "రెండో part లో, Python ని basics నుంచి నేర్చుకుంటాం.",
+   "Programs రాస్తాం; conditions, loops, functions, data structures, object-oriented programming అర్థం చేసుకుంటాం.",
+   "Code రాసి, execute చేస్తూ practice చేస్తాం.",
+   "పార్ట్ 3 – Mathematics and Data Science.",
+   "మూడో part లో, AI కి అవసరమైన important mathematics నేర్చుకుంటాం.",
+   "అలాగే NumPy, Pandas, data cleaning, data visualization, SQL కూడా నేర్చుకుంటాం.",
+   "పార్ట్ 4 – Machine Learning.",
+   "నాలుగో part లో, రకరకాల machine learning algorithms నేర్చుకుంటాం.",
+   "Regression, classification, clustering, model training, model evaluation అర్థం చేసుకుంటాం.",
+   "అలాగే machine learning projects కూడా build చేస్తాం.",
+   "పార్ట్ 5 – Deep Learning.",
+   "ఐదో part లో, neural networks, forward propagation, backpropagation, CNNs, RNNs, Transformers, PyTorch fundamentals నేర్చుకుంటాం.",
+   "పార్ట్ 6 – Generative AI and Large Language Models.",
+   "ఆరో part లో Generative AI ని explore చేస్తాం.",
+   "Prompt engineering, AI APIs, embeddings, vector databases, RAG, fine-tuning basics నేర్చుకుంటాం.",
+   "పార్ట్ 7 – AI Agents.",
+   "ఏడో part లో, AI agents, tool calling, agent workflows అర్థం చేసుకుంటాం.",
+   "LangChain, LangGraph, MCP లాంటి popular tools, frameworks కూడా explore చేస్తాం.",
+   "పార్ట్ 8 – Backend, Deployment and MLOps.",
+   "ఎనిమిదో part లో, Flask, FastAPI తో AI backends ఎలా build చేయాలో నేర్చుకుంటాం.",
+   "AI models ని applications కి connect చేసి, Docker, deployment నేర్చుకుని, MLOps అర్థం చేసుకుంటాం.",
+   "పార్ట్ 9 – Projects and Job Preparation.",
+   "చివరగా, practical AI projects build చేస్తాం.",
+   "AI Resume Analyzer, RAG-based chatbot, ఒక AI Agent project మీద పని చేస్తాం.",
+   "అలాగే GitHub portfolio, resume, technical interview skills కూడా prepare చేసుకుంటాం.",
+   "ఇదే beginner నుంచి advanced AI development వరకు మన complete journey."
+  ]
+ },
+ {
+  "id": "c07",
+  "title": "How Will We Learn?",
+  "lines": [
+   "ఇప్పుడు ఒక important విషయం.",
+   "ఈ topics అన్నీ మనం ఎలా నేర్చుకోబోతున్నాం?",
+   "మనం కేవలం slides చూసి definitions ని బట్టీ పట్టం.",
+   "మన learning method practical గా ఉంటుంది.",
+   "ఏదైనా programming concept నేర్చుకునేటప్పుడు, ముందుగా దాని అర్థం ఏమిటో, అది ఎందుకు అవసరమో నేను వివరిస్తాను.",
+   "తర్వాత, coding అవసరమైనప్పుడు, code editor ఓపెన్ చేస్తాం.",
+   "Code ని step by step రాసి, important lines ని simple గా వివరిస్తాను.",
+   "Code రాసిన తర్వాత, దాన్ని execute చేసి, output అర్థం చేసుకుంటాం.",
+   "కొన్ని values మార్చి, program ని test చేస్తాం, అప్పుడే అది ఎలా పని చేస్తుందో మీకు అర్థమవుతుంది.",
+   "ఉదాహరణకు, Python functions నేర్చుకునేటప్పుడు, కేవలం theory లో function define చేయం.",
+   "ఒక Python file create చేసి, function రాసి, దాన్ని call చేసి, program run చేసి, output అర్థం చేసుకుంటాం.",
+   "ఈ video తర్వాత ప్రతి video మొదట్లో, ముందు video లోని important concepts ని revise చేయడానికి 30 seconds నుంచి ఒక minute వరకు సమయం తీసుకుంటాం.",
+   "ఇది మీరు నేర్చుకున్నది గుర్తుంచుకోవడానికి సహాయపడుతుంది.",
+   "ప్రతి topic చివర్లో, మీరే స్వయంగా practice చేయాలి.",
+   "గుర్తుంచుకోండి, ఎవరో code రాయడం చూడటం, మీరే code రాయడం ఒకటి కాదు.",
+   "మీరు తప్పకుండా practice చేయాలి."
+  ]
+ },
+ {
+  "id": "c08",
+  "title": "Software Required",
+  "lines": [
+   "Practical coding మొదలుపెట్టే ముందు, మన computer ని సిద్ధం చేసుకోవాలి.",
+   "మన code editor గా ప్రధానంగా Visual Studio Code ఉపయోగిస్తాం.",
+   "Programming కోసం Python install చేస్తాం.",
+   "మన projects ని manage చేయడానికి, store చేయడానికి Git, GitHub ఉపయోగిస్తాం.",
+   "Data science, machine learning practice కోసం Jupyter Notebook ఉపయోగిస్తాం.",
+   "తర్వాత, topic ని బట్టి database software, Postman, Docker, Ollama లాంటి additional tools install చేస్తాం.",
+   "అన్నీ ఇప్పుడే install చేయాల్సిన అవసరం లేదు.",
+   "ప్రతి tool అవసరమైనప్పుడు install చేసి, complete installation process ని step by step వివరిస్తాను.",
+   "మన next video లో, computer ని సిద్ధం చేయడం మొదలుపెడదాం."
+  ]
+ },
+ {
+  "id": "c09",
+  "title": "Final Motivation & Conclusion",
+  "lines": [
+   "ముగించే ముందు, మీరు గుర్తుంచుకోవాల్సిన మూడు important విషయాలు.",
+   "మొదటిది, మొదలుపెట్టడానికి ముందే మీకు అన్నీ తెలిసి ఉండాల్సిన అవసరం లేదు.",
+   "మనం basics నుంచే start చేస్తున్నాం, ప్రతి topic మీరు ముందు నేర్చుకున్న దాని మీదే build అవుతుంది.",
+   "రెండోది, practical exercises ని skip చేయకండి.",
+   "ప్రతి program ని మీరే రాయడానికి try చేయండి, అది ఎందుకు పని చేస్తుందో అర్థం చేసుకోండి.",
+   "మూడోది, consistent గా ఉండండి.",
+   "Artificial Intelligence నేర్చుకోవడానికి time, practice కావాలి.",
+   "మొదట్లో కొన్ని topics కష్టంగా అనిపించవచ్చు. అది పూర్తిగా సహజం.",
+   "మొత్తం 45 videos పూర్తి చేయాలనే తొందరలో course ని rush చేయకండి.",
+   "Concepts అర్థం చేసుకోవడం, projects build చేయడం మీద focus చేయండి.",
+   "మన goal కేవలం ఒక course పూర్తి చేయడం కాదు.",
+   "Real AI applications build చేయడానికి, AI Engineer opportunities కి prepare అవ్వడానికి అవసరమైన skills develop చేసుకోవడమే మన goal.",
+   "ఈ first video లో ఇంతే.",
+   "తర్వాతి video లో, అవసరమైన software install చేసి, Python programming కోసం మన computer ని set up చేద్దాం.",
+   "చూసినందుకు ధన్యవాదాలు.",
+   "మన AI Engineering journey ని మొదలుపెడదాం!"
+  ]
+ }
+]

@@ -1,0 +1,301 @@
+[
+  {
+    "id": "h01",
+    "title": "Introduction and Recap",
+    "lines": [
+      "హలో ఫ్రెండ్స్! మన Complete AI Engineer Course కి అందరికీ సాదర స్వాగతం.",
+      "మన previous video లో Python Conditional Statements గురించి చాలా వివరంగా నేర్చుకున్నాం.",
+      "if, elif, మరియు else తో మన program లో decisions ఎలా తీసుకోవాలో natural గా తెలుసుకున్నాం.",
+      "అలాగే conditional logic తో ఒక real-world Student Result System ప్రాజెక్ట్ ని కూడా మనం build చేశాం.",
+      "ఈ రోజు వీడియో లో ప్రోగ్రామింగ్ లో అత్యంత ముఖ్యమైన concept అయిన Loops గురించి నేర్చుకోబోతున్నాం.",
+      "ముందుగా loops ఎందుకు అవసరమో ఒక practical real-world example ద్వారా ఆలోచిద్దాం.",
+      "ఉదాహరణకు మీరు screen పై 'Hello' అనే పదాన్ని పది సార్లు వరుసగా print చేయాలి అనుకుంటున్నారు.",
+      "ఒకవేళ loops అనే concept లేకపోతే, మీరు పది సార్లు print('Hello') అని విడివిడిగా టైప్ చేయాల్సి వస్తుంది.",
+      "కానీ పది సార్లు కాకుండా, వంద సార్లు లేదా వెయ్యి సార్లు print చేయాల్సి వస్తే పరిస్థితి ఏమిటి?",
+      "ఒకే code ని మళ్ళీ మళ్ళీ వందల సార్లు copy paste చేయడం ఏ ప్రోగ్రామర్ కి కూడా మంచి పద్ధతి కాదు.",
+      "కంప్యూటర్ అంటేనే కష్టమైన repetitive పనులను చిటికెలో సులభంగా చేసే మిషన్, అందుకే మనం Loops ని ఉపయోగిస్తాం.",
+      "Loops సహాయంతో మనం రాసిన ఒకే చిన్న code block ని computer చేత automatically ఎన్నిసార్లయినా execute చేయించవచ్చు.",
+      "ఈ రోజు వీడియో లో మనం నేర్చుకోబోయే ముఖ్యమైన concept roadmap ఇది:",
+      "మొదటిది, Loops అంటే ఏమిటి మరియు practical గా అవి ఎలా పనిచేస్తాయి.",
+      "రెండవది, Python లో మోస్ట్ పాపులర్ అయిన for loop యొక్క working structure.",
+      "మూడవది, range() function ని ఉపయోగించి numbers sequence ని ఎలా generate చేయాలి.",
+      "నాలుగవది, condition ఆధారంగా పనులను repeat చేసే while loop.",
+      "ఐదవది, loop execution flow ని control చేసే break మరియు continue keywords.",
+      "ఆరవది, ఒక loop లోపల మరొక loop రాసే Nested Loops concept.",
+      "ఏడవది, ఒక practical Multiplication Table Generator mini project ని లైవ్ గా build చేయడం.",
+      "మరి ఏమాత్రం ఆలస్యం చేయకుండా, రండి practical coding మొదలుపెడదాం!"
+    ]
+  },
+  {
+    "id": "h02",
+    "title": "What are Loops?",
+    "lines": [
+      "Loop అంటే, మనం ఇచ్చిన ఒక code block ని మనం నిర్దేశించినన్ని సార్లు మళ్ళీ మళ్ళీ execute చేసే సులువైన విధానం.",
+      "ఉదాహరణకు, 1 నుండి 5 వరకు numbers ని screen పై వరుసగా print చేయాలి అనుకుందాం.",
+      "Loop లేకుండా రాస్తే print(1), print(2), print(3), print(4), print(5) అని ప్రతి number కి విడివిడిగా రాయాలి.",
+      "ఇది కేవలం 5 numbers కాబట్టి సరిపోయింది, కానీ 1 నుండి 1,000 వరకు numbers ని print చేయాల్సి వస్తే?",
+      "1,000 సార్లు print statement రాయడం ఎంత కష్టమో మరియు ఎంత సమయం వృధా అవుతుందో ఆలోచించండి.",
+      "అందుకే smart developers ఎప్పుడూ Loops ని ఉపయోగించి కేవలం రెండే రెండు lines లో ఈ పనిని పూర్తి చేస్తారు.",
+      "Python లో repetitive tasks ని handle చేయడానికి మనకు ముఖ్యంగా రెండు రకాల loops అందుబాటులో ఉన్నాయి.",
+      "మొదటిది fixed sequence కోసం for loop, మరియు రెండవది condition-based repetition కోసం while loop.",
+      "రండి, ఇప్పుడు ఈ రెండింటిని practical coding examples తో line by line చాలా సులభంగా అర్థం చేసుకుందాం."
+    ]
+  },
+  {
+    "id": "h03",
+    "title": "The for Loop",
+    "lines": [
+      "ముందుగా, మన programming లో నిత్యం ఉపయోగించే for loop గురించి వివరంగా తెలుసుకుందాం.",
+      "For loop ని సాధారణంగా ఎన్నిసార్లు repeat చేయాలో ముందే తెలిసినప్పుడు, లేదా ఒక sequence పై iterate చేయడానికి వాడతాం.",
+      "ఉదాహరణకు 1 నుండి 5 వరకు numbers ని print చేయడం, లేదా list లోని items ని ఒక్కొక్కటిగా process చేయడం.",
+      "దీని basic syntax చాలా natural గా ఉంటుంది: for variable in sequence, followed by colon.",
+      "Sequence అనే పదం చూసి కంగారు పడకండి, Sequence అంటే ఒక క్రమ పద్ధతిలో ఉన్న values లేదా numbers వరుస.",
+      "రండి, విఎస్ కోడ్ లో for_loop.py అనే file ని open చేసి మన first loop program ని రాసి చూద్దాం.",
+      "ఇక్కడ మనం రాసిన code ని ఒక్కొక్క line చాలా స్పష్టంగా అర్థం చేసుకుందాం.",
+      "మొదట మనం for అనే keyword ని రాస్తాం, ఇది Python కి ఒక loop మొదలవుతోంది అని చెబుతుంది.",
+      "తర్వాత i అనే loop variable ని రాస్తాం, ఇది ప్రతి round లో కొత్త number ని తనలో store చేసుకుంటుంది.",
+      "తర్వాత in range(5) అని రాస్తాం, ఇది loop కి కావలసిన values ని అందిస్తుంది.",
+      "ఈ range(5) function, 0 నుండి మొదలుపెట్టి 4 వరకు మొత్తం 5 numbers ని generate చేస్తుంది.",
+      "ఈ loop ఒక్కొక్క number ని వరుసగా తీసుకుని, i అనే variable లో పెట్టి లోపలి code ని run చేస్తుంది.",
+      "లోపల ఉన్న print(i) statement, ఆ iteration లో i లో ఏ number ఉందో దాన్ని screen పై print చేస్తుంది.",
+      "ఇప్పుడు ఈ program ని terminal లో run చేసి, ప్రతి round లో i value ఎలా మారుతుందో గమనిద్దాం.",
+      "ఇక్కడ మీరు ఒక చాలా important విషయాన్ని ఖచ్చితంగా గమనించాలి.",
+      "మనం code లో range(5) అని రాశాం, కానీ output లో 0, 1, 2, 3, 4 వచ్చి 4 దగ్గరే ఆగిపోయింది.",
+      "ఎందుకంటే Python లో range() ఎల్లప్పుడూ default గా 0 తో మొదలవుతుంది, మరియు చివరి stop number ని include చేయదు.",
+      "మరి మనకు 1 నుండి 5 వరకు numbers కావాలంటే ఏం చేయాలో ఇప్పుడు చూద్దాం.",
+      "దానికోసం మనం range(1, 6) అని రాయాలి, ఇక్కడ 1 అనేది start number, మరియు 6 అనేది stop number.",
+      "ఎప్పుడూ గుర్తుంచుకోండి, Python లో stop number ఎప్పటికీ result లో include అవ్వదు, దానికి ముందే ఆగుతుంది.",
+      "ఇప్పుడు run చేస్తే loop 1, 2, 3, 4, మరియు 5 ని perfectly screen పై print చేస్తుంది!"
+    ]
+  },
+  {
+    "id": "h04",
+    "title": "Understanding range()",
+    "lines": [
+      "ఇప్పుడు Python లో loop రాయడానికి ఎంతో అవసరమైన range() function ని పూర్తిగా master చేద్దాం.",
+      "Python లో range() function ని మనం 3 రకాలుగా చాలా flexibile గా ఉపయోగించవచ్చు.",
+      "మొదటి రూపం: range(stop). కేవలం ఒకే number ఇస్తే అది stop value గా పనిచేస్తుంది.",
+      "ఉదాహరణకు range(5) అని రాస్తే, అది 0 నుండి మొదలై 0, 1, 2, 3, 4 వరకు numbers ని ఇస్తుంది.",
+      "గుర్తుంచుకోండి: ఇది default గా 0 తో మొదలై, సరిగ్గా 5 కంటే ముందే ఒక number తక్కువతో ఆగిపోతుంది.",
+      "రెండవ రూపం: range(start, stop). ఇక్కడ మనం ఎక్కడి నుండి మొదలుపెట్టాలో, ఎక్కడ ఆపాలో రెండూ చెబుతాం.",
+      "ఉదాహరణకు range(2, 7) అని రాస్తే, loop 2 తో మొదలై 2, 3, 4, 5, 6 వరకు values ని ఇస్తుంది.",
+      "ఇక్కడ loop ఖచ్చితంగా 2 తో మొదలవుతుంది, మరియు 7 కి ముందే అంటే 6 దగ్గర పూర్తవుతుంది.",
+      "మూడవ రూపం: range(start, stop, step). ఇక్కడ మనం మూడవ value గా step ని కూడా ఇవ్వవచ్చు.",
+      "ఈ మూడవ value ని programming లో STEP అంటారు, అంటే ప్రతి round కి ఎంత దూరం ముందుకు వెళ్ళాలో చెబుతుంది.",
+      "ప్రతి iteration లో number ని ఎంత పెంచాలి లేదా ఎంత తగ్గించాలి అనేది ఈ step value నిర్ణయిస్తుంది.",
+      "ఉదాహరణకు range(2, 11, 2) అని రాస్తే, Python 2, 4, 6, 8, 10 అని 2 చొప్పున జంప్ చేస్తూ ఇస్తుంది.",
+      "ఇక్కడ step 2 కాబట్టి, ప్రతి iteration లో పాత number కి 2 add అవుతూ ముందడుగు వేస్తుంది.",
+      "Step విలువను బట్టి మనం odd numbers ని గానీ, even numbers ని గానీ సులభంగా generate చేసుకోవచ్చు.",
+      "ఇంతే కాకుండా, మనం negative step ని ఉపయోగించి వెనక్కి reverse countdown కూడా చేయవచ్చు.",
+      "ఉదాహరణకు range of 5, 0, మైనస్ 1 అని రాస్తే, 5 నుండి మొదలై 5, 4, 3, 2, 1 వరకు వెనక్కి తగ్గుతూ వస్తుంది.",
+      "ఇక్కడ step మైనస్ ఒకటి ఇచ్చాం కాబట్టి, ప్రతి round లో సంఖ్య 1 చొప్పున తగ్గుతూ reverse counting చేస్తుంది.",
+      "range() యొక్క ఈ 3 forms ని ఎల్లప్పుడూ గుర్తుంచుకోండి, Python లో ఇవి చాలా చోట్ల ఉపయోగపడతాయి!"
+    ]
+  },
+  {
+    "id": "h05",
+    "title": "Practical for Loop Examples",
+    "lines": [
+      "ఇప్పుడు మనం నేర్చుకున్న for loop తో రెండు practical programming examples ని solve చేద్దాం.",
+      "మొదటి Example: 1 నుండి 10 వరకు ఉన్న కేవలం Even Numbers ని మాత్రమే screen పై print చేయడం.",
+      "దానికోసం విఎస్ కోడ్ లో even_numbers.py అనే file ని create చేసి code రాద్దాం.",
+      "రండి, ఈ logic ని step by step పరిశీలిద్దాం: loop 1 నుండి 10 వరకు వెళ్తూ ప్రతి number ని test చేస్తుంది.",
+      "For loop లో range(1, 11) రాశాం, కాబట్టి ఇది 1 నుండి 10 వరకు వరుసగా numbers ని అందిస్తుంది.",
+      "Loop లోపల if i % 2 == 0 condition రాశాం, అంటే ఆ number ని 2 తో భాగిస్తే remainder సున్నా వస్తుందా అని చూస్తుంది.",
+      "Remainder సున్నా వస్తే ఆ number ఖచ్చితంగా even number అని అర్థం, అప్పుడు condition true అవుతుంది.",
+      "కాబట్టి మన program కేవలం 2, 4, 6, 8, 10 అనే even numbers ని మాత్రమే screen పై display చేస్తుంది.",
+      "ఇప్పుడు రెండవ Example చూద్దాం: 1 నుండి 5 వరకు ఉన్న numbers అన్నింటి Total Sum ని calculate చేయడం.",
+      "దీనికోసం sum_numbers.py అనే file ని create చేసి లైవ్ గా code రాసి execute చేద్దాం.",
+      "ఈ accumulator pattern programming లో చాలా ముఖ్యం, దీన్ని step by step వివరంగా అర్థం చేసుకుందాం.",
+      "మొదట total = 0 అని ఒక accumulator variable ని create చేసుకుని ప్రారంభ విలువ 0 గా సెట్ చేస్తాం.",
+      "తర్వాత for loop range(1, 6) తో 1 నుండి 5 వరకు ఒక్కొక్క సంఖ్యను వరుసగా బయటకు తీస్తుంది.",
+      "ప్రతి round లో total = total + i ద్వారా ఆ సంఖ్య పాత total కి add అవుతూ కొత్త మొత్తాన్ని నిల్వ చేస్తుంది.",
+      "ఈ iteration table ని గమనించండి: 1 add అయితే 1, 2 add అయితే 3, 3 add అయితే 6, 4 add అయితే 10, 5 add అయితే 15 అవుతుంది.",
+      "Loop పూర్తయ్యాక, చివర్లో print(Total, total) run అయి screen పై Total: 15 అని display చేస్తుంది.",
+      "ఒక variable ని loop లో మళ్ళీ మళ్ళీ update చేసే ఈ accumulator pattern ని software development లో విస్తృతంగా వాడతారు."
+    ]
+  },
+  {
+    "id": "h06",
+    "title": "The while Loop",
+    "lines": [
+      "ఇప్పుడు మనం Python లో రెండవ ముఖ్యమైన loop అయిన while loop గురించి లోతుగా నేర్చుకుందాం.",
+      "While loop అనేది, మనం ఇచ్చిన condition TRUE గా ఉన్నంత సేపు ఆ code block ని మళ్ళీ మళ్ళీ repeat చేస్తూనే ఉంటుంది.",
+      "దీని syntax చాలా clean గా ఉంటుంది: while condition, followed by colon, and indented statements.",
+      "రండి, ఒక practical counting program ద్వారా while loop execution cycle ని క్లియర్ గా చూద్దాం.",
+      "విఎస్ కోడ్ లో while_loop.py అనే file ని create చేసి 1 నుండి 5 వరకు numbers print చేసే program రాద్దాం.",
+      "ఈ code ని line by line జాగ్రత్తగా అర్థం చేసుకుందాం.",
+      "మొదట i = 1 అని ఒక counter variable ని initialize చేసి starting value 1 గా పెట్టాం.",
+      "తర్వాత while i <= 5 అని రాశాం, అంటే i విలువ 5 లేదా అంతకంటే తక్కువగా ఉన్నంతవరకు loop రన్ అవ్వాలి.",
+      "Condition true అయిన ప్రతిసారి లోపలికి వెళ్లి print(i) ద్వారా ఆ number ని display చేస్తుంది.",
+      "ఆ తర్వాత i = i + 1 ద్వారా counter ని 1 పెంచుతాం, ఇది చాలా ముఖ్యమైన అడుగు.",
+      "Condition false అయ్యేంతవరకు ఈ cycle ఆగకుండా వరుసగా తిరుగుతూనే ఉంటుంది.",
+      "రండి, ప్రతి iteration లో ఏం జరుగుతుందో step by step trace చేద్దాం.",
+      "మొదట i = 1, condition true కాబట్టి 1 print అవుతుంది, తర్వాత i విలువ 2 గా మారుతుంది.",
+      "రెండవ round లో i = 2, condition true కాబట్టి 2 print అవుతుంది, తర్వాత i విలువ 3 అవుతుంది.",
+      "మూడవ round లో i = 3, condition true కాబట్టి 3 print అవుతుంది, తర్వాత i విలువ 4 అవుతుంది.",
+      "నాలుగవ round లో i = 4, condition true కాబట్టి 4 print అవుతుంది, తర్వాత i విలువ 5 అవుతుంది.",
+      "ఐదవ round లో i = 5, 5 <= 5 true కాబట్టి 5 print అవుతుంది, తర్వాత i విలువ 6 గా మారుతుంది.",
+      "చివరగా i = 6 అయినప్పుడు 6 <= 5 condition FALSE అవుతుంది, వెంటనే while loop ఆగిపోతుంది.",
+      "ఇక్కడ మీరు ప్రాణప్రదంగా గుర్తుంచుకోవాల్సిన ఒక అత్యంత కీలకమైన warning పాయింట్ ఉంది.",
+      "While loop లో counter variable ని ఎప్పుడూ సరైన రీతిలో update చేయడం మర్చిపోకూడదు.",
+      "ఒకవేళ variable ని update చేయకపోతే, condition ఎప్పటికీ false అవ్వదు, ఎల్లప్పుడూ true గానే ఉండిపోతుంది.",
+      "అప్పుడు మన program లో INFINITE LOOP అనే భయంకరమైన పరిస్థితి ఏర్పడుతుంది.",
+      "రండి, infinite.py అనే file లో ఈ தவറുని స్వయంగా చూసి అర్థం చేసుకుందాం.",
+      "చూడండి, ఇక్కడ మనం i = i + 1 రాయడం పొరపాటున పూర్తిగా మర్చిపోయాం!",
+      "దీనివల్ల i విలువ ఎల్లప్పుడూ 1 గానే ఉండిపోతుంది, ఎప్పటికీ పెరగదు.",
+      "ఫలితంగా i <= 5 అనే condition ఎల్లప్పుడూ TRUE గానే ఉండిపోతుంది, ఎప్పటికీ false అవ్వదు.",
+      "దీనివల్ల loop ఆగకుండా నిరంతరం 1, 1, 1 అని వేలసార్లు screen పై print అవుతూనే ఉంటుంది.",
+      "దీన్నే programming ప్రపంచంలో Infinite Loop అంటారు, ఇది computer memory ని full చేస్తుంది.",
+      "ఒకవేళ మీ program infinite loop లో ఇరుక్కుంటే, terminal లో Ctrl + C నొక్కి వెంటనే ఆపేయవచ్చు.",
+      "కాబట్టి ప్రతి while loop కి ఖచ్చితంగా ఒక సరైన stopping condition ఉండేలా ఎల్లప్పుడూ జాగ్రత్తపడండి!"
+    ]
+  },
+  {
+    "id": "h07",
+    "title": "for vs while",
+    "lines": [
+      "ఇప్పుడు చాలామంది learners కి వచ్చే common doubt: for loop ఎప్పుడు వాడాలి, while loop ఎప్పుడు వాడాలి?",
+      "For loop ని సాధారణంగా ఎన్ని iterations చేయాలో ముందే తెలిసినప్పుడు, లేదా fixed sequences కోసం ఉపయోగిస్తాం.",
+      "While loop ని repetition అనేది ఒక dynamic condition మీద ఆధారపడినప్పుడు, ఎన్నిసార్లు తిరగాలో తెలియనప్పుడు వాడతాం.",
+      "రెండు realistic examples తో ఈ తేడాని స్పష్టంగా చూద్దాం.",
+      "ఉదాహరణకు 1 నుండి 10 వరకు numbers print చేయాలంటే ఖచ్చితంగా 10 iterations కాబట్టి for loop బెస్ట్ ఛాయిస్.",
+      "కానీ user సరైన password type చేసేవరకు మళ్ళీ మళ్ళీ input అడగాలంటే while loop ఖచ్చితమైన ఛాయిస్.",
+      "మీ code ని ఏ loop అయితే సులభంగా, స్పష్టంగా చదవడానికి అనువుగా చేస్తుందో ఆ loop ని ఎంచుకోండి!"
+    ]
+  },
+  {
+    "id": "h08",
+    "title": "break Statement",
+    "lines": [
+      "ఇప్పుడు loop ప్రవాహాన్ని నియంత్రించే అత్యంత శక్తివంతమైన keyword అయిన break గురించి నేర్చుకుందాం.",
+      "Break statement అనేది, ఏదైనా ప్రత్యేక సందర్భంలో loop ని వెంటనే పూర్తిగా ఆపేయడానికి ఉపయోగపడుతుంది.",
+      "విఎస్ కోడ్ లో break_example.py అనే file ని open చేసి code రాసి పరిశీలిద్దాం.",
+      "ఈ program లో 1 నుండి 10 వరకు loop రాశాం, కానీ మధ్యలోనే break చేయబోతున్నాం.",
+      "రండి, ఈ program execution flow ని step by step గమనిద్దాం.",
+      "Loop 1 తో మొదలై వరుసగా numbers ని scan చేయడం ప్రారంభిస్తుంది.",
+      "మొదట 1, 2, 3, 4 వరకు values normal గా print అవుతూ ముందుకు సాగుతాయి.",
+      "కానీ i విలువ 5 అయిన క్షణంలో, if i == 5 condition TRUE అవుతుంది.",
+      "వెంటనే Python break statement ని execute చేసి loop నుండి బయటకు వచ్చేస్తుంది.",
+      "Loop అక్కడితోనే వెంటనే ఆగిపోతుంది, 5 లేదా ఆ తర్వాత ఉన్న numbers ఏవీ print కావు.",
+      "ఎల్లప్పుడూ గుర్తుంచుకోండి: break keyword loop ని అర్ధాంతరంగా ఆపేసే అత్యవసర ఎమర్జెన్సీ బ్రేక్ లాంటిది.",
+      "Break అనేది అది ఏ loop లోపల ఉందో, ఆ nearest loop ని పూర్తిగా ముగించేస్తుంది!"
+    ]
+  },
+  {
+    "id": "h09",
+    "title": "continue Statement",
+    "lines": [
+      "ఇప్పుడు break కి తోబుట్టువు లాంటి మరొక ముఖ్యమైన keyword: continue గురించి నేర్చుకుందాం.",
+      "Continue statement, current round లోని మిగతా code ని skip చేసి, వెంటనే తర్వాతి round కి దూకుతుంది.",
+      "విఎస్ కోడ్ లో continue_example.py అనే file ని create చేసి లైవ్ గా code రాసి చూద్దాం.",
+      "రండి, ఈ code ని step by step trace చేసి output ని పరిశీలిద్దాం.",
+      "Loop 1 నుండి 5 వరకు ఒక్కొక్క సంఖ్యను వరుసగా తీసుకుంటూ రన్ అవుతుంది.",
+      "i విలువ 3 అయినప్పుడు, if i == 3 condition TRUE అవుతుంది.",
+      "వెంటనే Python continue statement ని execute చేస్తుంది.",
+      "దానివల్ల కింద ఉన్న print(i) statement ని పూర్తిగా skip చేసి, వెంటనే i = 4 కి జంప్ చేస్తుంది.",
+      "Output screen ని గమనించండి: 1, 2, 4, 5 మాత్రమే print అయ్యాయి.",
+      "ఇక్కడ 3 కనపడదు, ఎందుకంటే 3 వచ్చిన ఆ ఒక్క round ని మనం continue తో skip చేసేశాం.",
+      "ఈ రెండింటి మధ్య ఉన్న కీలకమైన తేడాని ఎప్పుడూ గుండెల్లో గుర్తుపెట్టుకోండి:",
+      "Break అనేది loop మొత్తాన్ని అక్కడితోనే శాశ్వతంగా ఆపేస్తుంది.",
+      "కానీ Continue కేవలం ఆ ఒక్క ప్రస్తుత iteration ని మాత్రమే skip చేసి, తర్వాతి iteration కి వెళ్తుంది!"
+    ]
+  },
+  {
+    "id": "h10",
+    "title": "Nested Loops",
+    "lines": [
+      "ఇప్పుడు programming లో ఎంతో ఆసక్తికరమైన topic అయిన Nested Loops గురించి తెలుసుకుందాం.",
+      "Nested loops అంటే, ఒక loop లోపల మరొక loop ని రాయడం, అంటే loop లోపల loop అన్నమాట.",
+      "విఎస్ కోడ్ లో nested_loops.py అనే file ని create చేసి ఒక practical code రాసి చూద్దాం.",
+      "రండి, ఈ nested loop architecture ని step by step అర్థం చేసుకుందాం.",
+      "ఇక్కడ మనం ఒక outer for loop లోపల మరొక inner for loop ని అమర్చాం.",
+      "బయట ఉన్న Outer loop i విలువని control చేస్తూ ఒక్కొక్క round నడుస్తుంది.",
+      "లోపల ఉన్న Inner loop j విలువని control చేస్తూ తన rounds ని పూర్తి చేస్తుంది.",
+      "Outer loop లోని ప్రతి ఒక్క iteration కి, Inner loop తన అన్ని iterations ని పూర్తిగా finish చేస్తుంది.",
+      "రండి, terminal లో run చేసి output pattern ని లైవ్ గా పరిశీలిద్దాం.",
+      "i = 1 ఉన్నప్పుడు, inner loop (1,1), (1,2), (1,3) అని 3 సార్లు print చేస్తుంది.",
+      "i = 2 కి మారినప్పుడు, inner loop మళ్ళీ మొదటినుండి (2,1), (2,2), (2,3) అని 3 సార్లు run అవుతుంది.",
+      "i = 3 కి మారినప్పుడు, inner loop మళ్ళీ (3,1), (3,2), (3,3) అని 3 సార్లు run అవుతుంది.",
+      "మొత్తంగా చూస్తే 3 into 3, అంటే 9 lines of output screen పై స్పష్టంగా కనిపిస్తుంది.",
+      "Nested loops ని patterns, 2D grids, tables, మరియు multi-dimensional data processing కోసం విరివిగా వాడతారు!"
+    ]
+  },
+  {
+    "id": "h11",
+    "title": "Mini Project: Multiplication Table",
+    "lines": [
+      "ఇప్పుడు మనం నేర్చుకున్న loop concepts అన్నింటిని ఉపయోగించి ఒక super practical mini project ని build చేద్దాం.",
+      "మనం ఒక Dynamic Multiplication Table Generator ని తయారు చేయబోతున్నాం.",
+      "ఈ program user నుండి ఏదైనా number ని input గా తీసుకుని, దాని multiplication table ని 1 నుండి 10 వరకు generate చేస్తుంది.",
+      "విఎస్ కోడ్ లో multiplication_table.py అనే file ని create చేసి code మొదలుపెడదాం.",
+      "రండి, ఈ project code ని line by line ఎంతో professional గా రాద్దాం.",
+      "మొదట user నుండి ఒక number ని input() ద్వారా అడిగి స్వీకరిస్తాం.",
+      "ఆ input ని int() function ద్వారా integer గా convert చేసి num అనే variable లో భద్రపరుస్తాం.",
+      "తర్వాత for i in range(1, 11) అని for loop ని create చేస్తాం.",
+      "ఈ range(1, 11) loop 1 నుండి 10 వరకు వరుసగా 10 numbers ని అందిస్తుంది.",
+      "Loop లోపల result = num * i ద్వారా user ఇచ్చిన number ని current i విలువతో multiply చేస్తాం.",
+      "తర్వాత print(num, 'x', i, '=', result) అని formatted table line ని screen పై display చేస్తాం.",
+      "రండి, ఇప్పుడు మన terminal లో ఈ program ని run చేసి test చేద్దాం.",
+      "Terminal లో Enter a number అన్నప్పుడు 5 అని ఇచ్చాం, వెంటనే 5th table screen పై క్షణంలో ప్రత్యక్షమైంది!",
+      "చూశారా, ఒకే ఒక్క for loop తో Multiplication Table Generator ని ఎంత విజయవంతంగా create చేశామో!",
+      "పది వేర్వేరు print statements రాయాల్సిన అవసరం లేకుండా, కేవలం మూడే lines of code తో ఈ పని పూర్తయ్యింది.",
+      "ఇదే programming లో loops ఇచ్చే అసలైన అద్భుతమైన superpower!"
+    ]
+  },
+  {
+    "id": "h12",
+    "title": "Common Mistakes",
+    "lines": [
+      "ఈ video ముగించే ముందు, beginners loops రాసేటప్పుడు తరచుగా చేసే 4 common mistakes చూద్దాం.",
+      "మిస్టేక్ ఒకటి: While loop లో counter variable ని update చేయడం మర్చిపోవడం.",
+      "Variable update కాకపోతే condition ఎప్పటికీ false అవ్వదు, ఫలితంగా infinite loop లో చిక్కుకుపోతుంది.",
+      "Mistake 2: Loops కింద Indentation సరిగ్గా ఇవ్వకపోవడం.",
+      "Loop లోపల execute అవ్వాల్సిన statements కి ఖచ్చితంగా 4 spaces indentation ఉండాలి.",
+      "Mistake 3: Break మరియు Continue keyword ల మధ్య తేడాని సరిగ్గా అర్థం చేసుకోకపోవడం.",
+      "Break అనేది loop మొత్తాన్ని అక్కడితోనే శాశ్వతంగా ఆపేస్తుంది.",
+      "కానీ Continue కేవలం ఆ ఒక్క ప్రస్తుత iteration ని మాత్రమే skip చేసి తర్వాతి రౌండ్ కి వెళ్తుంది.",
+      "Mistake 4: range() function యొక్క stop value ని result లో include చేయదని మర్చిపోవడం.",
+      "ఎల్లప్పుడూ గుర్తుంచుకోండి: range() stop value కి ముందే ఆగిపోతుంది.",
+      "ఉదాహరణకు range(1, 5) అనేది 1, 2, 3, 4 ని మాత్రమే generate చేస్తుంది, 5 ని ఎప్పటికీ include చేయదు."
+    ]
+  },
+  {
+    "id": "h13",
+    "title": "Summary and Homework",
+    "lines": [
+      "ఈ రోజు నేర్చుకున్న ముఖ్యమైన loops పాఠాన్ని ఒకసారి త్వరగా revise చేసుకుందాం.",
+      "ఈ రోజు మనం నేర్చుకున్న 7 ముఖ్యమైన core concepts ఇవే:",
+      "ఒకటి, repetitive tasks ని automatically repeat చేయడానికి Loops ని ఉపయోగిస్తాం.",
+      "రెండు, fixed sequences మరియు known count కోసం for loop ని వాడతాం.",
+      "మూడు, range() function మనకు కావాల్సిన సంఖ్యల వరుస క్రమాన్ని generate చేస్తుంది.",
+      "నాలుగు, ఒక condition true గా ఉన్నంతవరకు repeat అవ్వడానికి while loop ని ఉపయోగిస్తాం.",
+      "ఐదు, break statement loop ని వెంటనే శాశ్వతంగా ఆపేస్తుంది.",
+      "ఆరు, continue statement కేవలం current iteration ని మాత్రమే skip చేస్తుంది.",
+      "ఏడు, nested loops అంటే ఒక loop లోపల మరొక loop ని run చేయడం.",
+      "ఇప్పుడు మీరు స్వయంగా hands-on practice చేయడానికి 4 ఆసక్తికరమైన Homework Tasks ఇస్తున్నాను:",
+      "టాస్క్ ఒకటి: 1 నుండి 100 వరకు ఉన్న numbers ని screen పై print చేసే program రాయండి.",
+      "దీనికోసం for loop మరియు range() function ని ఉపయోగించండి.",
+      "Task 2: User నుండి ఒక number తీసుకుని, loop ద్వారా దాని Factorial ని calculate చేయండి.",
+      "ఉదాహరణకు 5 factorial అంటే 5 into 4 into 3 into 2 into 1, result 120 వస్తుంది.",
+      "ఒక accumulator variable ని పెట్టుకుని loop లో multiply చేస్తూ వెళ్ళండి.",
+      "Task 3: Reverse Countdown program రాయండి.",
+      "User ఇచ్చిన number నుండి 1 వరకు numbers ని reverse లో print చేయండి.",
+      "Task 4: Nested loops ని ఉపయోగించి screen పై ఒక Star Triangle Pattern ని print చేయండి.",
+      "మొదటి row లో ఒక star, రెండవ row లో రెండు stars, అలా 5 rows print అయ్యేలా code చేయండి.",
+      "ఈ నాలుగు practical programs ని మీరే స్వయంగా విఎస్ కోడ్ లో code చేసి practice చేయండి!"
+    ]
+  },
+  {
+    "id": "h14",
+    "title": "Outro and Next Video",
+    "lines": [
+      "చాలా అద్భుతంగా నేర్చుకున్నారు! ఈ రోజు lesson ని మీరు successfully complete చేశారు.",
+      "ఇప్పుడు మీకు Python loops తో పనులను ఎలా automate చేయాలో పూర్తి పట్టు లభించింది.",
+      "మన తర్వాతి video లో, Python లో అత్యంత కీలకమైన 'Python Collections' గురించి నేర్చుకోబోతున్నాం.",
+      "Lists, Tuples, Sets, మరియు Dictionaries ని real-world practical examples తో లోతుగా అర్థం చేసుకుందాం.",
+      "మళ్ళీ తర్వాతి వీడియో లో కలుద్దాం, అంతవరకు సెలవు!",
+      "Keep practicing, keep coding, and stay unstoppable!"
+    ]
+  }
+]

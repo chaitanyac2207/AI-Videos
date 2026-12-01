@@ -1,0 +1,224 @@
+[
+  {
+    "id": "g01",
+    "title": "Course Intro & Recap",
+    "accent": "#0284c7",
+    "lines": [
+      "Hello everyone! Welcome back to our Complete AI Engineer Course.",
+      "Previous video లో మనం user input ఎలా తీసుకోవాలో, numbers ని ఎలా convert చేయాలో, మరియు strings ని ఎలా slice చేయాలో చాలా వివరంగా నేర్చుకున్నాం.",
+      "Today, in Video 5, we are going to learn one of the most important building blocks of programming: Conditional Statements.",
+      "మనం నిజ జీవితంలో ప్రతి రోజూ ఎన్నో నిర్ణయాలు తీసుకుంటాం కదా.",
+      "వర్షం పడితే గొడుగు తీసుకెళ్తాం, ఎండగా ఉంటే సన్ గ్లాసెస్ పెట్టుకుంటాం.",
+      "అదేవిధంగా ఒక program కూడా పరిస్థితిని బట్టి స్వయంగా decision తీసుకోవాలి.",
+      "ఒక condition true అయితే ఒక పని చేయాలి, false అయితే వేరొక పని చేయాలి.",
+      "ఈ decision-making power ని Python మనకు if, elif, మరియు else statements ద్వారా అందిస్తుంది.",
+      "ఈ వీడియో లో మనం సంక్లిష్టమైన పదాలు ఏమీ లేకుండా, చాలా సింపుల్ గా, natural గా ప్రతి విషయాన్ని నేర్చుకుందాం.",
+      "if ఎలా రాయాలి, Python లో indentation ఎందుకు ముఖ్యం, elif మరియు else ఎప్పుడు వాడాలి?",
+      "చివర్లో, మనం నేర్చుకున్న concepts తో ఒక practical Smart ATM Cash Withdrawal program ని లైవ్ గా code చేద్దాం.",
+      "మీ విఎస్ కోడ్ open చేసి ready గా ఉండండి. Let's start!"
+    ]
+  },
+  {
+    "id": "g02",
+    "title": "What are Conditional Statements?",
+    "accent": "#0d9488",
+    "lines": [
+      "ముందుగా, Condition అంటే ఏమిటి? చాలా సింపుల్ గా అర్థం చేసుకుందాం.",
+      "Condition అంటే ఒక ప్రశ్న. దానికి సమాధానం ఎల్లప్పుడూ Yes లేదా No, అంటే True లేదా False మాత్రమే అవుతుంది.",
+      "ఉదాహరణకు: 'మీ వయస్సు 18 కంటే ఎక్కువా?'",
+      "దీనికి సమాధానం True అయినా అవుతుంది, లేదా False అయినా అవుతుంది.",
+      "ఒకవేళ True అయితే, 'మీరు vote వేయడానికి eligible'. ఒకవేళ False అయితే, 'మీరు eligible కాదు'.",
+      "మరొక ఉదాహరణ చూద్దాం: ఒక shopping app లో మీ cart value 500 దాటితే Free Delivery వస్తుంది, లేకపోతే 50 రూపాయలు delivery charge పడుతుంది.",
+      "ఇలాంటి decisions ని programs లో రాయడానికే మనం Conditional Statements ని ఉపయోగిస్తాం.",
+      "Python లో ఈ decisions తీసుకోవడానికి ముఖ్యంగా 3 keywords ఉన్నాయి:",
+      "1. if — అంటే ఒకవేళ ఈ condition true అయితే ఈ పని చెయ్.",
+      "2. elif — else if కి short form, అంటే పై condition false అయితే ఈ రెండవ condition check చెయ్.",
+      "3. else — పైవేవీ కాకపోతే చివరగా ఈ పని చెయ్.",
+      "ఇప్పుడు మనం మొదటి మరియు అత్యంత ముఖ్యమైన if statement ని లైవ్ కోడ్ లో చూద్దాం."
+    ]
+  },
+  {
+    "id": "g03",
+    "title": "The if Statement & Indentation",
+    "accent": "#6366f1",
+    "lines": [
+      "విఎస్ కోడ్ లో if_condition.py అనే file open చేద్దాం.",
+      "if statement syntax చాలా natural గా, మనం ఇంగ్లీష్ మాట్లాడినట్లే ఉంటుంది.",
+      "మనం age = 20 అని రాద్దాం.",
+      "ఇప్పుడు if condition రాద్దాం: if age >= 18:",
+      "ఇక్కడ చివర ఉన్న colon (:) గుర్తు చాలా ముఖ్యం. దీని అర్థం 'ఈ condition తర్వాత ఏం చేయాలో కింద చెప్తున్నాను' అని.",
+      "colon తర్వాత Enter కొట్టగానే, cursor కొంచెం లోపలికి జరిగి ఆగుతుంది.",
+      "దీన్నే Python లో Indentation అంటారు.",
+      "C, C++ లేదా Java లాంటి languages లో curly braces { } వాడతారు.",
+      "కానీ Python లో curly braces ఉండవు. కేవలం 4 spaces లోపలికి జరిపి రాయడం ద్వారా, ఈ line if లోపల ఉంది అని Python అర్థం చేసుకుంటుంది.",
+      "ఇప్పుడు లోపల print('You are eligible to vote!') అని రాద్దాం.",
+      "ఇప్పుడు if కి బయట, line మొదట్లో print('Program completed') అని రాద్దాం.",
+      "ఇప్పుడు run చేసి చూద్దాం. age 20 కాబట్టి, condition True అయ్యింది.",
+      "Screen పై 'You are eligible to vote!' మరియు 'Program completed' రెండూ print అయ్యాయి.",
+      "ఒకవేళ age = 15 అని మారిస్తే ఏమవుతుంది?",
+      "15 >= 18 అనేది False. కాబట్టి if లోపల ఉన్న line skip అయిపోయి, కేవలం 'Program completed' మాత్రమే print అవుతుంది.",
+      "చూశారా! Condition True అయితేనే if లోపలికి వెళ్తుంది, లేకపోతే direct గా దాటి ముందుకు వెళ్లిపోతుంది.",
+      "ఇప్పుడు condition False అయితే వేరే message ఎలా చూపించాలో else ద్వారా చూద్దాం."
+    ]
+  },
+  {
+    "id": "g04",
+    "title": "The if-else Statement",
+    "accent": "#10b981",
+    "lines": [
+      "కేవలం if రాస్తే, condition True అయినప్పుడు మాత్రమే పని జరుగుతుంది. False అయితే ఏమీ జరగదు.",
+      "కానీ నిజ జీవితంలో మనకు రెండు దారులు ఉంటాయి: పని జరిగితే ఒకటి, జరగకపోతే మరొకటి.",
+      "ఉదాహరణకు ఎగ్జామ్ లో marks 35 కంటే ఎక్కువ వస్తే 'Pass', తక్కువ వస్తే 'Fail'.",
+      "దీనికోసం మనం if తో పాటు else ని ఉపయోగిస్తాం.",
+      "code లో marks = int(input('Enter your marks: ')) అని రాద్దాం.",
+      "if marks >= 35: అని రాసి, లోపల print('Congratulations! You passed the exam.') రాద్దాం.",
+      "ఇప్పుడు line మొదట్లోకి వచ్చి else: అని రాసి colon పెట్టాలి.",
+      "else కింద print('Sorry, you failed. Better luck next time.') అని రాద్దాం.",
+      "గమనించండి: else పక్కన ఎటువంటి condition రాయకూడదు. if condition False అయితే automatically else లోపలికి వెళ్ళిపోతుంది.",
+      "ఇప్పుడు program run చేసి 50 enter చేయండి. 'Congratulations! You passed' అని వస్తుంది.",
+      "మళ్ళీ run చేసి 28 enter చేయండి. వెంటనే else block execute అయ్యి 'Sorry, you failed' అని వస్తుంది.",
+      "if-else అనేది ఒక two-way road లాంటిది. ఏదో ఒక దారి మాత్రమే ఎంచుకోబడుతుంది, రెండు ఎప్పటికీ ఒకేసారి run అవ్వవు.",
+      "కానీ మనకు 2 కంటే ఎక్కువ conditions ఉంటే ఏం చేయాలి? అప్పుడే మనకు elif వస్తుంది!"
+    ]
+  },
+  {
+    "id": "g05",
+    "title": "Multiple Choices with if-elif-else",
+    "accent": "#f59e0b",
+    "lines": [
+      "చాలా సందర్భాల్లో మనకు రెండే ఆప్షన్స్ ఉండవు, చాలా ఆప్షన్స్ ఉంటాయి.",
+      "ఉదాహరణకు ట్రాఫిక్ సిగ్నల్ తీసుకుంటే: Red అయితే ఆగాలి, Yellow అయితే ready అవ్వాలి, Green అయితే వెళ్ళాలి.",
+      "ఇలాంటి చోట మనం elif ని ఉపయోగిస్తాం. elif అంటే else if అని అర్థం.",
+      "traffic.py అనే file లో light = input('Enter traffic light color: ').lower() అని రాద్దాం.",
+      "if light == 'red': print('STOP! The light is Red.')",
+      "elif light == 'yellow': print('GET READY! The light is Yellow.')",
+      "elif light == 'green': print('GO! The light is Green.')",
+      "else: print('Invalid traffic light color entered!')",
+      "ఇది ఎలా పనిచేస్తుందో గమనించండి:",
+      "Python మొదట if check చేస్తుంది. అది Red కాకపోతే, రెండవ elif check చేస్తుంది. అదీ కాకపోతే మూడవ elif check చేస్తుంది.",
+      "ఎక్కడైతే condition match అవుతుందో, ఆ ఒక్క block run చేసి, మిగిలిన వాటన్నింటినీ skip చేసి బయటకు వచ్చేస్తుంది.",
+      "ఏ condition match కాకపోతే, చివరగా ఉన్న else execute అవుతుంది.",
+      "మరొక practical example: Student Grading System.",
+      "marks >= 90 అయితే 'Grade A', >= 75 అయితే 'Grade B', >= 50 అయితే 'Grade C', లేకపోతే 'Grade D'.",
+      "ఇక్కడ మనం ఎన్ని elif statements అయినా రాసుకోవచ్చు. Python line by line top to bottom evaluate చేసుకుంటూ వెళ్తుంది.",
+      "ఇప్పుడు ఒక condition లోపల మరొక condition ఎలా పెట్టాలో చూద్దాం."
+    ]
+  },
+  {
+    "id": "g06",
+    "title": "Nested if Statements",
+    "accent": "#8b5cf6",
+    "lines": [
+      "ఒక if condition లోపల ఇంకొక if condition రాయడాన్నే Nested if అంటారు.",
+      "ఇది నిజ జీవితంలో చాలా natural గా జరుగుతుంది.",
+      "ఉదాహరణకు మీరు ఒక movie కి వెళ్లారు అనుకుందాం. మొదట మీ దగ్గర ticket ఉందో లేదో చూస్తారు.",
+      "Ticket ఉంటేనే లోపలికి రానిస్తారు. లోపలికి వచ్చాక, మీ seat నెంబర్ ని బట్టి మీరు balcony లో కూర్చోవాలా లేక normal seat లో కూర్చోవాలా అని రెండవ decision తీసుకుంటారు.",
+      "అంటే మొదటి decision pass అయితేనే రెండవ decision check చేస్తారు.",
+      "ATM machine లో కూడా exact గా ఇదే జరుగుతుంది.",
+      "user PIN enter చేయగానే, మొదట PIN correct కాదా అని check చేస్తుంది. PIN correct అయితేనే, డబ్బులు ఉన్నాయా లేదా అని రెండవ check చేస్తుంది.",
+      "code లో చూద్దాం: is_pin_correct = True, account_balance = 5000, withdraw_amount = 2000.",
+      "if is_pin_correct: print('PIN Verified successfully!')",
+      "దాని లోపల ఇంకొంచెం indent చేసి: if withdraw_amount <= account_balance: print('Please collect your cash.')",
+      "else: print('Insufficient balance in your account.')",
+      "మొదటి if కి else: print('Incorrect PIN. Card blocked!')",
+      "చూశారా! Indentation levels ని బట్టి ఏ else ఏ if కి సంబంధించిందో Python చాలా clean గా గుర్తుపడుతుంది.",
+      "Nested if రాసేటప్పుడు spaces జాగ్రత్తగా ఇవ్వాలి, లేకపోతే IndentationError వస్తుంది."
+    ]
+  },
+  {
+    "id": "g07",
+    "title": "Logical Operators in Conditions (and, or, not)",
+    "accent": "#0ea5e9",
+    "lines": [
+      "కొన్నిసార్లు మనం ఒకేసారి రెండు లేదా మూడు conditions ని check చేయాల్సి వస్తుంది.",
+      "దానికోసం మనం Logical Operators అయిన and, or, not ని ఉపయోగిస్తాం.",
+      "మొదటిది and operator: రెండు conditions ఖచ్చితంగా True అయితేనే మొత్తం result True అవుతుంది.",
+      "ఉదాహరణకు ఒక కంపెనీ లో job apply చేయాలంటే: degree == 'BTech' and marks >= 70.",
+      "రెండు ఉంటేనే eligible, ఏ ఒక్కటి లేకపోయినా ineligible.",
+      "రెండవది or operator: ఇచ్చిన conditions లో ఏ ఒక్కటి True అయినా చాలు, మొత్తం True అవుతుంది.",
+      "ఉదాహరణకు shopping discount: is_weekend or is_festival.",
+      "శని-ఆదివారాలు అయినా లేదా పండుగ రోజు అయినా discount వస్తుంది.",
+      "మూడవది not operator: ఇది True ని False గా, False ని True గా తిప్పి వేస్తుంది.",
+      "if not is_logged_in: print('Please login first to view this page.')",
+      "Logical operators వాడటం వల్ల మన code చాలా short గా, clean గా మారుతుంది.",
+      "చాలా nested if లు రాయాల్సిన అవసరం లేకుండా, ఒకే line లో if age >= 18 and has_license: అని రాసేయవచ్చు.",
+      "ఇది code readability ని చాలా పెంచుతుంది."
+    ]
+  },
+  {
+    "id": "g08",
+    "title": "The pass Statement & Truthy Checks",
+    "accent": "#ec4899",
+    "lines": [
+      "ఇప్పుడు Python లో చాలా useful అయిన ఒక చిన్న keyword గురించి తెలుసుకుందాం: pass statement.",
+      "మనం code రాస్తున్నప్పుడు కొన్నిసార్లు ఒక if condition రాస్తాం, కానీ లోపల ఏం code రయ్యాలో తర్వాత ఆలోచిద్దాం అనుకుంటాం.",
+      "ఒకవేళ if condition రాసి లోపల ఏమీ రాయకుండా ఖాళీగా వదిలేస్తే, Python వెంటనే IndentationError syntax error ఇస్తుంది.",
+      "ఎందుకంటే Python ఎప్పుడూ if కింద కనీసం ఒక్క line అయినా ఉండాలని expect చేస్తుంది.",
+      "అలాంటి సమయంలో మనం లోపల pass అని రాస్తే చాలు.",
+      "pass అంటే 'ప్రస్తుతానికి ఏమీ చేయకు, ముందుకు వెళ్ళు' అని ఒక placeholder గా పనిచేస్తుంది.",
+      "ఇది program crash అవ్వకుండా కాపాడుతుంది.",
+      "అలాగే Python లో Truthy and Falsy values ని direct గా if లో వాడవచ్చు.",
+      "username = input('Enter username: ')",
+      "if username: print('Welcome', username), else: print('Username cannot be empty!')",
+      "గమనించారా! username != '' అని రాయాల్సిన అవసరం లేదు. user ఏమీ enter చేయకపోతే empty string వస్తుంది, empty string ని Python naturally False గా తీసుకుంటుంది.",
+      "ఈ natural style Python code ని చాలా beautiful గా మారుస్తుంది."
+    ]
+  },
+  {
+    "id": "g09",
+    "title": "Mini-Project: Smart ATM System",
+    "accent": "#14b8a6",
+    "lines": [
+      "ఇప్పుడు మనం నేర్చుకున్న if, elif, else, nested if, మరియు logical operators అన్నీ ఉపయోగించి ఒక real-world project చేద్దాం.",
+      "Project పేరు: Smart ATM Cash Withdrawal & Pin Verification System!",
+      "విఎస్ కోడ్ లో atm_system.py అనే file open చేద్దాం.",
+      "మొదట account details set చేద్దాం: correct_pin = '4321', account_balance = 10000.0.",
+      "print('=' * 40), print('     WELCOME TO STATE BANK ATM'), print('=' * 40).",
+      "user నుండి PIN తీసుకుందాం: entered_pin = input('Please enter your 4-digit PIN: ').strip().",
+      "ఇప్పుడు condition మొదలవుతుంది: if entered_pin == correct_pin:",
+      "PIN సరిపోయింది! ఇప్పుడు withdrawal amount తీసుకుందాం: amount = float(input('Enter amount to withdraw (INR): ')).",
+      "ఇప్పుడు nested conditions check చేద్దాం:",
+      "if amount <= 0: print('Error: Amount must be greater than zero!')",
+      "elif amount > account_balance: print(f'Insufficient funds! Available balance is Rs. {account_balance:,.2f}')",
+      "else: account_balance -= amount, print('Please collect your cash: Rs.', amount), print(f'Remaining Balance: Rs. {account_balance:,.2f}')",
+      "మొదటి if కి else రాద్దాం: else: print('Security Alert: Incorrect PIN entered! Card temporarily locked.')",
+      "print('Thank you for banking with us!').",
+      "ఇప్పుడు program ని test చేద్దాం: wrong PIN ఇస్తే వెంటనే security alert వస్తుంది.",
+      "correct PIN ఇచ్చి balance కంటే ఎక్కువ అడిగితే Insufficient funds వస్తుంది.",
+      "correct amount ఇస్తే cash dispense అయ్యి remaining balance display అవుతుంది!",
+      "చూశారా! ఒక real ATM ఎలా పనిచేస్తుందో మనం కేవలం 20 lines of Python code తో perfectly build చేసేశాం."
+    ]
+  },
+  {
+    "id": "g10",
+    "title": "Common Mistakes & Best Practices",
+    "accent": "#ef4444",
+    "lines": [
+      "Conditionals రాసేటప్పుడు beginners చేసే 3 common mistakes ని ఎప్పుడూ గుర్తుంచుకోండి.",
+      "Mistake 1: Missing Colon (:). if, elif, else రాసిన తర్వాత చివర colon పెట్టడం మర్చిపోతే SyntaxError వస్తుంది. ఎప్పుడూ colon గుర్తుంచుకోండి.",
+      "Mistake 2: Indentation Spaces సరిగ్గా ఇవ్వకపోవడం. if కింద ఉన్న lines అన్నీ exact గా 4 spaces తో ఒకే line లో align అవ్వాలి.",
+      "ఒక line 4 spaces, ఇంకో line 2 spaces ఇస్తే IndentationError వస్తుంది.",
+      "Mistake 3: Comparison లో single equal (=) వాడటం.",
+      "if age = 18 అని రాస్తే error వస్తుంది. single equal assign చేయడానికి, compare చేయడానికి ఎప్పుడూ double equals (==) వాడాలి.",
+      "Best Practice: Boolean variables ని compare చేసేటప్పుడు if is_valid == True: అని రాయకండి.",
+      "Direct గా if is_valid: అని రాస్తే చాలు. ఇది చాలా clean మరియు natural Pythonic style.",
+      "ఈ చిన్న జాగ్రత్తలు తీసుకుంటే మీ programs ఎప్పుడూ crash అవ్వకుండా smooth గా run అవుతాయి."
+    ]
+  },
+  {
+    "id": "g11",
+    "title": "Summary & Homework Challenges",
+    "accent": "#3b82f6",
+    "lines": [
+      "Congratulations! ఈ రోజు మీరు Python లో Decision Making ని completely master చేశారు.",
+      "మనం if, if-else, if-elif-else, nested if, logical operators, మరియు pass keyword ని practical గా చూశాం.",
+      "ఇప్పుడు మీ Homework Tasks:",
+      "టాస్క్ ఒకటి: Even or Odd Checker — User నుండి ఒక number తీసుకుని, అది Even number లేదా Odd number అని చెప్పే program రాయండి. (Hint: num % 2 == 0 వాడండి).",
+      "Task 2: Leap Year Checker — User నుండి ఒక year తీసుకుని, అది Leap Year అవునా కాదా అని if-else తో check చేయండి.",
+      "Task 3: Movie Ticket Pricing — User age తీసుకుని: 5 కంటే తక్కువ ఉంటే Free, 5 నుండి 18 మధ్య ఉంటే Rs. 150, 18 కంటే ఎక్కువ ఉంటే Rs. 250 print చేయండి.",
+      "ఈ మూడు programs ని మీ విఎస్ కోడ్ లో తప్పకుండా code చేసి practice చేయండి.",
+      "Next video లో మనం ప్రోగ్రామింగ్ లో మోస్ట్ exciting topic అయిన 'Python Loops — for and while loops' గురించి నేర్చుకోబోతున్నాం.",
+      "Keep practicing, keep coding, and see you in Video 6!"
+    ]
+  }
+]

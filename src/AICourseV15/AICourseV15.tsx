@@ -1,0 +1,114 @@
+import React from "react";
+import { AbsoluteFill, Audio, CalculateMetadataFunction, Composition, Sequence, interpolate, interpolateColors, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
+import { SCENES } from "./script";
+import { C, FONT, FPS, H, W } from "./theme";
+import { GAP, LEAD, RoadmapProps, TAIL, cuesFor, defaultDurations, lineSpans, setLineTiming } from "./timing";
+import { Background, CL, SceneShell, Sfx } from "./ui";
+import { C01, C02, C03, C04, C05, C06, C07, C08, C09, C10, C11 } from "./scenes/all";
+import timingData from "./timingData.json";
+
+const SCENE_COMPONENTS: React.FC<{ dur: number }>[] = [
+  C01,
+  C02,
+  C03,
+  C04,
+  C05,
+  C06,
+  C07,
+  C08,
+  C09,
+  C10,
+  C11,
+];
+
+const defaultLineFrames: (number[] | null)[] = timingData.scenes.map((sc) =>
+  sc.lines.map((sec) => Math.ceil(sec * FPS))
+);
+const defaultComputedDurations = defaultLineFrames.map((lf, i) =>
+  lf ? LEAD + lf.reduce((a, b) => a + b + GAP, 0) + TAIL : defaultDurations()[i]
+);
+
+/* ----------------------- Telugu + English subtitles ----------------------- */
+const Subtitles: React.FC<{ starts: number[]; durations: number[] }> = ({ starts, durations }) => {
+  const f = useCurrentFrame();
+  const i = starts.reduce((m, s, k) => (f >= s ? k : m), 0);
+  const rel = f - starts[i];
+  const cue = cuesFor(SCENES[i].lines, durations[i]).find((c) => rel >= c.s && rel < c.e);
+  if (!cue) return null;
+  const fadeIn = Math.min(6, (cue.e - cue.s) / 4);
+  const fadeOut = Math.min(5, (cue.e - cue.s) / 4);
+  const op = cue.e - cue.s <= 4 ? 1 : interpolate(rel, [cue.s, cue.s + fadeIn, cue.e - fadeOut, cue.e], [0, 1, 1, 0], CL);
+  return (
+    <div style={{ position: "absolute", left: 0, right: 0, bottom: 44, display: "flex", justifyContent: "center", opacity: op, zIndex: 50 }}>
+      <div style={{ maxWidth: 1640, padding: "14px 40px", borderRadius: 24, textAlign: "center", fontFamily: FONT, fontSize: 38, fontWeight: 700, lineHeight: 1.45, color: C.ink, background: "rgba(255,255,255,0.94)", border: `3px solid ${C.cyan}`, boxShadow: "0 14px 40px rgba(20,70,160,0.22)" }}>
+        {cue.t}
+      </div>
+    </div>
+  );
+};
+
+/* Optional soft background music — OFF by default (enable with --props="{\"music\":true}") */
+/* Background music disabled */
+/* Background music disabled */
+const Bgm: React.FC = () => {
+  useVideoConfig();
+  return null;
+};
+
+export const AICourseV15: React.FC<RoadmapProps> = ({ durations, lineFrames, voiceReady, subtitles, music }) => {
+  const frame = useCurrentFrame();
+  setLineTiming(voiceReady ? lineFrames : defaultLineFrames); // exact per-line timing for subtitles + visuals
+  const starts = durations.reduce<number[]>((a, d, i) => [...a, i === 0 ? 0 : a[i - 1] + durations[i - 1]], []);
+  const accent = interpolateColors(frame, starts, SCENES.map((s) => s.accent));
+  return (
+    <AbsoluteFill style={{ fontFamily: FONT }}>
+      <Background accent={accent} />
+      {SCENES.map((s, i) => {
+        const Comp = SCENE_COMPONENTS[i];
+        return (
+          <Sequence key={s.id} from={starts[i]} durationInFrames={durations[i]}>
+            <SceneShell dur={durations[i]}>
+              <Comp dur={durations[i]} />
+            </SceneShell>
+            {i > 0 && <Sfx name="whoosh" at={0} vol={0.35} />}
+            {voiceReady && lineFrames[i] && lineSpans(s.lines, durations[i]).map((sp, k) => (
+              <Sequence key={k} from={sp.s} durationInFrames={sp.e - sp.s + GAP} layout="none">
+                <Audio src={staticFile(`audio/course15/vo/${s.id}_${String(k).padStart(2, "0")}.mp3`)} volume={1} />
+              </Sequence>
+            ))}
+          </Sequence>
+        );
+      })}
+      {music && <Bgm />}
+      {subtitles && <Subtitles starts={starts} durations={durations} />}
+    </AbsoluteFill>
+  );
+};
+
+/* --------------- Composition: duration comes from the real voice-over --------------- */
+const calc: CalculateMetadataFunction<RoadmapProps> = async ({ props }) => {
+  const data = timingData;
+  const ok = Boolean(data?.voiceReady && data.scenes && data.scenes.length === SCENES.length && data.scenes.every((sc, i) => sc.lines.length === SCENES[i].lines.length));
+  const lineFrames: (number[] | null)[] = ok && data?.scenes ? data.scenes.map((sc) => sc.lines.map((sec) => Math.ceil(sec * FPS))) : defaultLineFrames;
+  const durations = lineFrames.map((lf, i) => (lf ? LEAD + lf.reduce((a, b) => a + b + GAP, 0) + TAIL : defaultComputedDurations[i]));
+  return { durationInFrames: durations.reduce((a, b) => a + b, 0), props: { ...props, durations, lineFrames, voiceReady: ok } };
+};
+
+export const AICourseV15Root: React.FC = () => (
+  <Composition
+    id="AICourseV15"
+    component={AICourseV15}
+    width={W}
+    height={H}
+    fps={FPS}
+    durationInFrames={defaultComputedDurations.reduce((a, b) => a + b, 0)}
+    calculateMetadata={calc}
+    defaultProps={{
+      durations: defaultComputedDurations,
+      lineFrames: defaultLineFrames,
+      voiceReady: true,
+      subtitles: true,
+      music: false,
+    }}
+  />
+);
