@@ -34,8 +34,8 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
-      - name: Bundle Remotion project
-        run: npx remotion bundle --out-dir=build --public-path="./"
+      - name: Build mobile-friendly Remotion web player
+        run: npm run build
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3

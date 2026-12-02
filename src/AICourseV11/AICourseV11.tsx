@@ -74,7 +74,7 @@ export const AICourseV11: React.FC<RoadmapProps> = ({ durations, lineFrames, voi
             </SceneShell>
             {i > 0 && <Sfx name="whoosh" at={0} vol={0.35} />}
             {voiceReady && lineFrames[i] && lineSpans(s.lines, durations[i]).map((sp, k) => (
-              <Sequence key={k} from={sp.s} durationInFrames={sp.e - sp.s + GAP} layout="none">
+              <Sequence key={k} from={sp.s} durationInFrames={sp.e - sp.s + GAP} premountFor={90} style={{ pointerEvents: "none" }}>
                 <Audio src={staticFile(`audio/course11/vo/${s.id}_${String(k).padStart(2, "0")}.mp3`)} volume={1} />
               </Sequence>
             ))}
@@ -88,7 +88,7 @@ export const AICourseV11: React.FC<RoadmapProps> = ({ durations, lineFrames, voi
 };
 
 /* --------------- Composition: duration comes from the real voice-over --------------- */
-const calc: CalculateMetadataFunction<RoadmapProps> = async ({ props }) => {
+export const calc: CalculateMetadataFunction<RoadmapProps> = async ({ props }) => {
   let data = timingData;
   try {
     const r = await fetch(staticFile("audio/course11/timing.json"));
@@ -102,6 +102,16 @@ const calc: CalculateMetadataFunction<RoadmapProps> = async ({ props }) => {
   const lineFrames: (number[] | null)[] = ok && data?.scenes ? data.scenes.map((sc) => sc.lines.map((sec) => Math.ceil(sec * FPS))) : defaultLineFrames;
   const durations = lineFrames.map((lf, i) => (lf ? LEAD + lf.reduce((a, b) => a + b + GAP, 0) + TAIL : defaultComputedDurations[i]));
   return { durationInFrames: durations.reduce((a, b) => a + b, 0), props: { ...props, durations, lineFrames, voiceReady: ok } };
+};
+
+
+export const DEFAULT_DURATION = defaultComputedDurations.reduce((a, b) => a + b, 0);
+export const DEFAULT_PROPS: RoadmapProps = {
+  durations: defaultComputedDurations,
+  lineFrames: defaultLineFrames,
+  voiceReady: true,
+  subtitles: true,
+  music: false,
 };
 
 export const AICourseV11Root: React.FC = () => (

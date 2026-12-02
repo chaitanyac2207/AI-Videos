@@ -107,7 +107,7 @@ export const AIRoadmap: React.FC<RoadmapProps> = ({ durations, lineFrames, voice
             {voiceReady &&
               lineFrames[i] &&
               lineSpans(s.lines, durations[i]).map((sp, k) => (
-                <Sequence key={k} from={sp.s} durationInFrames={sp.e - sp.s + GAP} layout="none">
+                <Sequence key={k} from={sp.s} durationInFrames={sp.e - sp.s + GAP} premountFor={90} style={{ pointerEvents: "none" }}>
                   <Audio src={staticFile(`audio/roadmap/vo/${s.id}_${String(k).padStart(2, "0")}.mp3`)} volume={1} />
                 </Sequence>
               ))}
@@ -120,7 +120,7 @@ export const AIRoadmap: React.FC<RoadmapProps> = ({ durations, lineFrames, voice
   );
 };
 
-const calc: CalculateMetadataFunction<RoadmapProps> = async ({ props }) => {
+export const calc: CalculateMetadataFunction<RoadmapProps> = async ({ props }) => {
   const data = timingData;
   const ok = Boolean(
     data?.voiceReady &&
@@ -137,6 +137,16 @@ const calc: CalculateMetadataFunction<RoadmapProps> = async ({ props }) => {
     durationInFrames: durations.reduce((a, b) => a + b, 0),
     props: { ...props, durations, lineFrames, voiceReady: ok },
   };
+};
+
+
+export const DEFAULT_DURATION = defaultComputedDurations.reduce((a, b) => a + b, 0);
+export const DEFAULT_PROPS: RoadmapProps = {
+  durations: defaultComputedDurations,
+  lineFrames: defaultLineFrames,
+  voiceReady: true,
+  subtitles: true,
+  music: false,
 };
 
 export const AIRoadmapRoot: React.FC = () => (

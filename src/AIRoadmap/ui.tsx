@@ -20,7 +20,7 @@ export const easeOut = (x: number) => Easing.out(Easing.cubic)(Math.max(0, Math.
 
 /* ----------------------------- SFX ----------------------------- */
 export const Sfx: React.FC<{ name: string; at: number; vol?: number }> = ({ name, at, vol = 0.4 }) => (
-  <Sequence from={Math.max(0, Math.round(at))} durationInFrames={90} layout="none">
+  <Sequence from={Math.max(0, Math.round(at))} durationInFrames={90} premountFor={90} style={{ pointerEvents: "none" }}>
     <Audio src={staticFile(`audio/sfx/${name}.wav`)} volume={vol} />
   </Sequence>
 );

@@ -11,7 +11,7 @@ export const easeOut = (x: number) => Easing.out(Easing.cubic)(Math.max(0, Math.
 
 /* ----------------------------- SFX ----------------------------- */
 export const Sfx: React.FC<{ name: string; at: number; vol?: number }> = ({ name, at, vol = 0.5 }) => (
-  <Sequence from={Math.max(0, Math.round(at))} durationInFrames={90} layout="none">
+  <Sequence from={Math.max(0, Math.round(at))} durationInFrames={90} premountFor={90} style={{ pointerEvents: "none" }}>
     <Audio src={staticFile(`audio/sfx/${name}.wav`)} volume={vol} />
   </Sequence>
 );
@@ -85,10 +85,9 @@ export const Card: React.FC<{ w?: number; h?: number; pad?: number; style?: Reac
   <div
     style={{
       width: w, height: h, padding: pad, boxSizing: "border-box", borderRadius: 28,
-      background: "rgba(255,255,255,0.84)",
+      background: "rgba(255,255,255,0.95)",
       border: `2px solid ${ring ?? "rgba(31,107,255,0.14)"}`,
-      boxShadow: ring ? `0 0 0 6px ${ring}22, 0 18px 50px rgba(20,70,160,0.16)` : "0 18px 50px rgba(20,70,160,0.14), 0 2px 0 rgba(255,255,255,0.9) inset",
-      backdropFilter: "blur(10px)", ...style,
+      boxShadow: ring ? `0 0 0 6px ${ring}22, 0 18px 50px rgba(20,70,160,0.16)` : "0 18px 50px rgba(20,70,160,0.14), 0 2px 0 rgba(255,255,255,0.9) inset", ...style,
     }}
   >
     {children}

@@ -11,7 +11,7 @@ export const easeOut = (x: number) => Easing.out(Easing.cubic)(Math.max(0, Math.
 
 /* ----------------------------- SFX ----------------------------- */
 export const Sfx: React.FC<{ name: string; at: number; vol?: number }> = ({ name, at, vol = 0.5 }) => (
-  <Sequence from={Math.max(0, Math.round(at))} durationInFrames={90} layout="none">
+  <Sequence from={Math.max(0, Math.round(at))} durationInFrames={90} premountFor={90} style={{ pointerEvents: "none" }}>
     <Audio src={staticFile(`audio/sfx/${name}.wav`)} volume={vol} />
   </Sequence>
 );
@@ -39,8 +39,7 @@ export const Background: React.FC<{ accent: string }> = ({ accent }) => {
           width: 800,
           height: 800,
           borderRadius: 400,
-          background: `radial-gradient(circle, ${accent}22 0%, transparent 70%)`,
-          filter: "blur(40px)",
+          background: `radial-gradient(circle, ${accent}20 0%, ${accent}0c 42%, transparent 72%)`,
         }}
       />
       <div
@@ -51,8 +50,7 @@ export const Background: React.FC<{ accent: string }> = ({ accent }) => {
           width: 700,
           height: 700,
           borderRadius: 350,
-          background: `radial-gradient(circle, ${C.cyan}18 0%, transparent 70%)`,
-          filter: "blur(40px)",
+          background: `radial-gradient(circle, ${C.cyan}18 0%, ${C.cyan}0a 42%, transparent 72%)`,
         }}
       />
     </AbsoluteFill>
@@ -103,11 +101,9 @@ export const Card: React.FC<{ w?: number; h?: number; pad?: number; style?: Reac
       padding: pad,
       boxSizing: "border-box",
       borderRadius: 28,
-      background: "rgba(255,255,255,0.88)",
+      background: "rgba(255,255,255,0.95)",
       border: `2px solid ${ring ?? "rgba(31,107,255,0.14)"}`,
-      boxShadow: ring ? `0 16px 48px ${ring}22` : "0 16px 40px rgba(10,31,68,0.06)",
-      backdropFilter: "blur(14px)",
-      ...style,
+      boxShadow: ring ? `0 16px 48px ${ring}22` : "0 16px 40px rgba(10,31,68,0.06)", ...style,
     }}
   >
     {children}
