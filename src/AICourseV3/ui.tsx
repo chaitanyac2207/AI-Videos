@@ -11,66 +11,51 @@ import {
   useVideoConfig,
   Easing,
 } from "remotion";
-import { C, FONT, MONO } from "./theme";
+import { C, FONT } from "./theme";
 
 export const CL = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
 export const prog = (f: number, a: number, b: number) =>
   b <= a ? (f >= b ? 1 : 0) : interpolate(f, [a, b], [0, 1], CL);
 export const easeOut = (x: number) => Easing.out(Easing.cubic)(Math.max(0, Math.min(1, x)));
-export const pulse = (f: number, period = 36) => 0.5 + 0.5 * Math.sin((f / period) * Math.PI * 2);
 
-/* ----------------------------- SFX ----------------------------- */
-export const Sfx: React.FC<{ name: string; at: number; vol?: number }> = ({ name, at, vol = 0.45 }) => (
+export const Sfx: React.FC<{ name: string; at: number; vol?: number }> = ({ name, at, vol = 0.4 }) => (
   <Sequence from={Math.max(0, Math.round(at))} durationInFrames={90} premountFor={90} style={{ pointerEvents: "none" }}>
     <Audio src={staticFile(`audio/sfx/${name}.wav`)} volume={vol} />
   </Sequence>
 );
 
-/* --------------------------- Light Background --------------------------- */
 export const Background: React.FC<{ accent: string }> = ({ accent }) => {
   const f = useCurrentFrame();
-  const drift = f * 0.22;
+  const drift = f * 0.16;
   return (
-    <AbsoluteFill style={{ background: `linear-gradient(155deg, #FFFFFF 0%, #F5F7FA 55%, #EFF6FF 100%)` }}>
+    <AbsoluteFill style={{ background: "linear-gradient(155deg, #FFFFFF 0%, #F5F7FA 60%, #EFF6FF 100%)" }}>
       <div
         style={{
           position: "absolute",
-          left: 1200 + Math.sin(f / 120) * 80,
+          left: 1220 + Math.sin(f / 140) * 70,
           top: -280,
-          width: 960,
-          height: 960,
+          width: 940,
+          height: 940,
           borderRadius: "50%",
           background: `radial-gradient(circle, ${accent}, transparent 68%)`,
-          opacity: 0.08,
-        }}
-      />
-      <div
-        style={{
-          position: "absolute",
-          left: -260 + Math.cos(f / 140) * 60,
-          top: 600,
-          width: 860,
-          height: 860,
-          borderRadius: "50%",
-          background: `radial-gradient(circle, ${C.cyan}, transparent 68%)`,
           opacity: 0.07,
         }}
       />
       <AbsoluteFill
         style={{
-          backgroundImage: `linear-gradient(${C.border}44 1px, transparent 1px), linear-gradient(90deg, ${C.border}44 1px, transparent 1px)`,
+          backgroundImage: `linear-gradient(${C.border}33 1px, transparent 1px), linear-gradient(90deg, ${C.border}33 1px, transparent 1px)`,
           backgroundSize: "96px 96px",
           backgroundPosition: `${drift}px ${drift}px`,
-          WebkitMaskImage: "radial-gradient(ellipse at 50% 45%, #000 30%, transparent 82%)",
-          maskImage: "radial-gradient(ellipse at 50% 45%, #000 30%, transparent 82%)",
+          WebkitMaskImage: "radial-gradient(ellipse at 50% 45%, #000 28%, transparent 82%)",
+          maskImage: "radial-gradient(ellipse at 50% 45%, #000 28%, transparent 82%)",
         }}
       />
-      {Array.from({ length: 20 }, (_, i) => {
+      {Array.from({ length: 16 }, (_, i) => {
         const x = random(`x${i}`) * 1920;
         const y0 = random(`y${i}`) * 1080;
-        const sp = 0.12 + random(`s${i}`) * 0.28;
+        const sp = 0.08 + random(`s${i}`) * 0.22;
         const y = (((y0 - f * sp * 2) % 1080) + 1080) % 1080;
-        const r = 2 + random(`r${i}`) * 3.5;
+        const r = 2 + random(`r${i}`) * 3;
         return (
           <div
             key={i}
@@ -82,7 +67,7 @@ export const Background: React.FC<{ accent: string }> = ({ accent }) => {
               height: r,
               borderRadius: "50%",
               background: i % 3 ? C.blue : C.violet,
-              opacity: 0.14 + random(`o${i}`) * 0.15,
+              opacity: 0.12 + random(`o${i}`) * 0.12,
             }}
           />
         );
@@ -91,23 +76,16 @@ export const Background: React.FC<{ accent: string }> = ({ accent }) => {
   );
 };
 
-/* ---------------------- Scene shell ---------------------- */
 export const SceneShell: React.FC<{ dur: number; children: React.ReactNode }> = ({ dur, children }) => {
   const f = useCurrentFrame();
-  const op = interpolate(f, [0, 12, dur - 12, dur], [0, 1, 1, 0], CL);
-  const sc =
-    interpolate(f, [0, 15], [1.02, 1], { ...CL, easing: Easing.out(Easing.cubic) }) *
-    interpolate(f, [dur - 12, dur], [1, 0.98], CL);
+  const op = interpolate(f, [0, 14, dur - 14, dur], [0, 1, 1, 0], CL);
   return (
     <AbsoluteFill>
-      <AbsoluteFill style={{ opacity: op, transform: `scale(${sc})`, fontFamily: FONT, color: C.ink }}>
-        {children}
-      </AbsoluteFill>
+      <AbsoluteFill style={{ opacity: op, fontFamily: FONT, color: C.ink }}>{children}</AbsoluteFill>
     </AbsoluteFill>
   );
 };
 
-/* ------------------------------ Reveal & Pop ------------------------------ */
 type Dir = "up" | "down" | "left" | "right" | "scale" | "none";
 export const Reveal: React.FC<{
   at: number;
@@ -116,21 +94,19 @@ export const Reveal: React.FC<{
   dist?: number;
   style?: React.CSSProperties;
   children?: React.ReactNode;
-}> = ({ at, out, dir = "up", dist = 36, style, children }) => {
+}> = ({ at, out, dir = "up", dist = 32, style, children }) => {
   const f = useCurrentFrame();
   const { fps } = useVideoConfig();
   if (f < at) return null;
   if (out !== undefined && f > out + 12) return null;
-  const s = spring({ frame: f - at, fps, config: { damping: 18, stiffness: 120, mass: 0.7 } });
+  const s = spring({ frame: f - at, fps, config: { damping: 20, stiffness: 110, mass: 0.7 } });
   const o = Math.min(1, (f - at) / 10) * (out !== undefined ? interpolate(f, [out, out + 12], [1, 0], CL) : 1);
-  let tx = 0,
-    ty = 0,
-    sc = 1;
+  let tx = 0, ty = 0, sc = 1;
   if (dir === "up") ty = (1 - s) * dist;
   if (dir === "down") ty = -(1 - s) * dist;
   if (dir === "left") tx = (1 - s) * dist;
   if (dir === "right") tx = -(1 - s) * dist;
-  if (dir === "scale") sc = 0.78 + 0.22 * s;
+  if (dir === "scale") sc = 0.82 + 0.18 * s;
   return (
     <div style={{ position: "absolute", ...style, opacity: o, transform: `translate(${tx}px,${ty}px) scale(${sc})` }}>
       {children}
@@ -142,11 +118,10 @@ export const Pop: React.FC<{ at: number; children: React.ReactNode }> = ({ at, c
   const f = useCurrentFrame();
   const { fps } = useVideoConfig();
   if (f < at) return null;
-  const s = spring({ frame: f - at, fps, config: { damping: 14, stiffness: 150, mass: 0.6 } });
-  return <div style={{ opacity: Math.min(1, (f - at) / 6), transform: `scale(${0.82 + 0.18 * s})` }}>{children}</div>;
+  const s = spring({ frame: f - at, fps, config: { damping: 16, stiffness: 140, mass: 0.65 } });
+  return <div style={{ opacity: Math.min(1, (f - at) / 8), transform: `scale(${0.86 + 0.14 * s})` }}>{children}</div>;
 };
 
-/* ------------------------------ Card ------------------------------ */
 export const Card: React.FC<{
   w?: number;
   h?: number;
@@ -155,19 +130,17 @@ export const Card: React.FC<{
   children?: React.ReactNode;
   ring?: string;
   bg?: string;
-}> = ({ w, h, pad = 22, style, children, ring, bg }) => (
+}> = ({ w, h, pad = 26, style, children, ring, bg }) => (
   <div
     style={{
       width: w,
       height: h,
       padding: pad,
       boxSizing: "border-box",
-      borderRadius: 16,
+      borderRadius: 18,
       background: bg ?? C.white,
-      border: `2px solid ${ring ?? C.border}`,
-      boxShadow: ring
-        ? `0 0 0 4px ${ring}18, 0 12px 28px rgba(15, 23, 42, 0.08)`
-        : "0 8px 22px rgba(15, 23, 42, 0.05)",
+      border: `2.5px solid ${ring ?? C.border}`,
+      boxShadow: ring ? `0 0 0 4px ${ring}18, 0 12px 28px rgba(15, 23, 42, 0.07)` : "0 8px 22px rgba(15, 23, 42, 0.05)",
       ...style,
     }}
   >
@@ -175,16 +148,77 @@ export const Card: React.FC<{
   </div>
 );
 
-/* ------------------------------ Callout ------------------------------ */
+export const Pill: React.FC<{ text: string; color?: string; size?: number; solid?: boolean }> = ({
+  text,
+  color = C.blue,
+  size = 24,
+  solid,
+}) => (
+  <div
+    style={{
+      display: "inline-block",
+      padding: `${Math.round(size * 0.28)}px ${Math.round(size * 0.72)}px`,
+      borderRadius: 999,
+      fontSize: size,
+      fontWeight: 800,
+      whiteSpace: "nowrap",
+      color: solid ? "#FFFFFF" : color,
+      background: solid ? color : `${color}14`,
+      border: `2px solid ${color}${solid ? "" : "44"}`,
+    }}
+  >
+    {text}
+  </div>
+);
+
+export const StageHeading: React.FC<{ no?: string; title: string; accent: string; right?: string }> = ({
+  no,
+  title,
+  accent,
+  right,
+}) => (
+  <Reveal at={2} dir="right" dist={42} style={{ left: 96, top: 44, width: 1728 }}>
+    <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: 24 }}>
+      <div style={{ display: "flex", alignItems: "center", gap: 20, minWidth: 0, flex: 1 }}>
+        {no && (
+          <div
+            style={{
+              padding: "10px 22px",
+              borderRadius: 14,
+              background: accent,
+              color: "#FFFFFF",
+              fontWeight: 900,
+              fontSize: 24,
+              letterSpacing: 1.2,
+              whiteSpace: "nowrap",
+              flex: "none",
+            }}
+          >
+            {no}
+          </div>
+        )}
+        <div style={{ fontSize: title.length > 34 ? 44 : 54, fontWeight: 900, letterSpacing: -0.8, lineHeight: 1.12, color: C.ink }}>
+          {title}
+        </div>
+      </div>
+      {right && (
+        <div style={{ flex: "none" }}>
+          <Pill text={right} color={accent} size={22} />
+        </div>
+      )}
+    </div>
+  </Reveal>
+);
+
 type CalloutKind = "idea" | "predict" | "try" | "trap" | "check" | "remember" | "advanced";
 const CALLOUT_MAP: Record<CalloutKind, { icon: string; label: string; bg: string; ink: string; border: string }> = {
   idea: { icon: "💡", label: "IDEA", bg: C.tintInfoBg, ink: C.tintInfoInk, border: C.blue },
-  predict: { icon: "🧠", label: "PAUSE & PREDICT", bg: C.tintVioletBg, ink: C.tintVioletInk, border: C.violet },
-  try: { icon: "🔧", label: "TRY IT", bg: C.tintInfoBg, ink: C.tintInfoInk, border: C.cyan },
-  trap: { icon: "⚠", label: "TRAP", bg: C.tintWarnBg, ink: C.tintWarnInk, border: C.amber },
+  predict: { icon: "🧠", label: "PREDICT", bg: C.tintVioletBg, ink: C.tintVioletInk, border: C.violet },
+  try: { icon: "⏸️", label: "TRY IT", bg: C.tintWarnBg, ink: C.tintWarnInk, border: C.amber },
+  trap: { icon: "⚠", label: "CAREFUL", bg: C.tintWarnBg, ink: C.tintWarnInk, border: C.amber },
   check: { icon: "✅", label: "CHECK", bg: C.tintOkBg, ink: C.tintOkInk, border: C.green },
-  remember: { icon: "📌", label: "REMEMBER", bg: C.tintWarnBg, ink: C.tintWarnInk, border: C.amber },
-  advanced: { icon: "🚀", label: "ADVANCED", bg: C.tintVioletBg, ink: C.tintVioletInk, border: C.violet },
+  remember: { icon: "📌", label: "REMEMBER", bg: C.tintInfoBg, ink: C.tintInfoInk, border: C.blue },
+  advanced: { icon: "🚀", label: "GO DEEPER", bg: C.tintVioletBg, ink: C.tintVioletInk, border: C.violet },
 };
 
 export const Callout: React.FC<{
@@ -196,227 +230,101 @@ export const Callout: React.FC<{
 }> = ({ kind, title, children, w, style }) => {
   const m = CALLOUT_MAP[kind];
   return (
-    <div
-      style={{
-        width: w,
-        padding: "15px 20px",
-        borderRadius: 12,
-        background: m.bg,
-        border: `2px solid ${m.border}`,
-        color: m.ink,
-        boxSizing: "border-box",
-        ...style,
-      }}
-    >
-      <div style={{ display: "flex", alignItems: "center", gap: 10, fontSize: 20, fontWeight: 800, letterSpacing: 0.5, marginBottom: 4 }}>
+    <div style={{ width: w, padding: "20px 26px", borderRadius: 14, background: m.bg, border: `2.5px solid ${m.border}`, color: m.ink, boxSizing: "border-box", ...style }}>
+      <div style={{ display: "flex", alignItems: "center", gap: 10, fontSize: 22, fontWeight: 900, letterSpacing: 0.5, marginBottom: 6 }}>
         <span>{m.icon}</span>
         <span>{title ? `${m.label}: ${title}` : m.label}</span>
       </div>
-      <div style={{ fontSize: 21, fontWeight: 600, lineHeight: 1.38 }}>{children}</div>
+      <div style={{ fontSize: 32, fontWeight: 700, lineHeight: 1.38 }}>{children}</div>
     </div>
   );
 };
 
-export const Pill: React.FC<{ text: string; color?: string; size?: number; solid?: boolean }> = ({
-  text,
-  color = C.blue,
-  size = 22,
-  solid,
-}) => (
-  <div
-    style={{
-      display: "inline-block",
-      padding: `${Math.round(size * 0.28)}px ${Math.round(size * 0.72)}px`,
-      borderRadius: 999,
-      fontSize: size,
-      fontWeight: 700,
-      whiteSpace: "nowrap",
-      color: solid ? "#FFFFFF" : color,
-      background: solid ? color : `${color}12`,
-      border: `2px solid ${color}${solid ? "" : "44"}`,
-    }}
-  >
-    {text}
-  </div>
-);
+export type BuildStepItem = {
+  at: number;
+  icon: string;
+  text: string;
+  tag?: string;
+};
 
-/* ------------------------- Single-line Locked StageHeading ------------------------- */
-export const StageHeading: React.FC<{ no?: string; title: string; te: string; accent: string; right?: string }> = ({
-  no,
-  title,
-  te,
-  accent,
-  right,
-}) => {
-  const titleSize = title.length > 42 ? 42 : title.length > 34 ? 46 : 52;
+export const BuildList: React.FC<{
+  items: BuildStepItem[];
+  accent?: string;
+  w?: number;
+  compact?: boolean;
+}> = ({ items, accent = C.blue, w = 1728, compact = false }) => {
+  const f = useCurrentFrame();
+  let activeIdx = -1;
+  items.forEach((it, idx) => {
+    if (f >= it.at) activeIdx = idx;
+  });
+
   return (
-    <Reveal at={2} dir="right" dist={48} style={{ left: 96, top: 42, width: 1728 }}>
-      <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: 20 }}>
-        <div style={{ display: "flex", alignItems: "center", gap: 18, minWidth: 0 }}>
-          {no && (
+    <div style={{ width: w, display: "grid", gap: compact ? 14 : 20 }}>
+      {items.map((it, idx) => {
+        if (f < it.at) return null;
+        const isCurrent = idx === activeIdx;
+        return (
+          <Pop key={it.text} at={it.at}>
             <div
               style={{
-                padding: "8px 20px",
-                borderRadius: 12,
-                background: accent,
-                color: "#FFFFFF",
-                fontWeight: 800,
-                fontSize: 22,
-                letterSpacing: 1.4,
-                whiteSpace: "nowrap",
-                flex: "none",
+                padding: compact ? "18px 26px" : "24px 32px",
+                borderRadius: 18,
+                background: isCurrent ? C.hlBg : C.white,
+                border: `3px solid ${isCurrent ? C.amber : C.border}`,
+                boxShadow: isCurrent ? "0 12px 30px rgba(180, 83, 9, 0.14)" : "0 4px 12px rgba(15, 23, 42, 0.04)",
+                opacity: isCurrent ? 1 : 0.65,
+                display: "flex",
+                alignItems: "center",
+                justifyContent: "space-between",
+                gap: 20,
               }}
             >
-              {no}
+              <div style={{ display: "flex", alignItems: "center", gap: 18 }}>
+                <span style={{ fontSize: compact ? 32 : 38 }}>{it.icon}</span>
+                <span style={{ fontSize: compact ? 34 : 38, fontWeight: 800, color: isCurrent ? C.ink : C.sub, lineHeight: 1.3 }}>
+                  {it.text}
+                </span>
+              </div>
+              {it.tag && <Pill text={it.tag} color={isCurrent ? C.amber : accent} size={22} />}
             </div>
-          )}
-          <div style={{ minWidth: 0 }}>
-            <div style={{ fontSize: titleSize, fontWeight: 800, letterSpacing: -0.8, lineHeight: 1.08, color: C.ink, whiteSpace: "nowrap" }}>
-              {title}
-            </div>
-            <div style={{ fontSize: 25, fontWeight: 600, color: C.sub, marginTop: 4, whiteSpace: "nowrap" }}>{te}</div>
-          </div>
-        </div>
-        {right && (
-          <div style={{ flex: "none" }}>
-            <Pill text={right} color={accent} size={22} />
-          </div>
-        )}
-      </div>
-    </Reveal>
+          </Pop>
+        );
+      })}
+    </div>
   );
 };
 
-/* ------------------------- Term Box Component ------------------------- */
-export const TermBox: React.FC<{
-  term: string;
-  meaning: string;
-  analogy: string;
-  limit: string;
-  example: string;
-  again: string;
-  w?: number;
-}> = ({ term, meaning, analogy, limit, example, again, w = 820 }) => (
-  <Card w={w} ring={C.blue} pad={18} bg={C.white}>
-    <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", borderBottom: `2px solid ${C.border}`, paddingBottom: 8, marginBottom: 10 }}>
-      <div style={{ fontSize: 25, fontWeight: 800, color: C.blue }}>📘 TERM: {term}</div>
-      <Pill text="Plain Words" color={C.cyan} size={17} />
-    </div>
-    <div style={{ display: "grid", gap: 8, fontSize: 20, lineHeight: 1.35, color: C.ink }}>
-      <div>
-        <strong style={{ color: C.blue }}>Meaning:</strong> {meaning}
-      </div>
-      <div>
-        <strong style={{ color: C.cyan }}>Everyday Picture:</strong> {analogy}
-      </div>
-      <div style={{ background: C.tintWarnBg, color: C.tintWarnInk, padding: "6px 10px", borderRadius: 8, fontSize: 18 }}>
-        <strong>⚠ Key Note:</strong> {limit}
-      </div>
-      <div style={{ background: C.codeBg, padding: "6px 10px", borderRadius: 8, fontFamily: MONO, fontSize: 18, color: C.ink }}>
-        <strong>Example:</strong> {example}
-      </div>
-      <div style={{ fontSize: 18, color: C.sub }}>
-        <strong>🔁 Meet Again:</strong> {again}
-      </div>
-    </div>
-  </Card>
-);
+/* ------------------------- Zero-Timer Try-It Card (v4 Rule A5) ------------------------- */
+export const TryItCard: React.FC<{
+  at: number;
+  label: string;
+  prompt: string;
+  hint?: string;
+}> = ({ at, label, prompt, hint }) => {
+  const f = useCurrentFrame();
+  if (f < at) return null;
 
-/* ------------------------- Light Modern VS Code / Terminal Block ------------------------- */
-export const LightCodeBox: React.FC<{
-  file: string;
-  lines: string[];
-  activeLine?: number;
-  terminal?: string[];
-  termHeader?: string;
-  badge?: string;
-  w?: number;
-  fs?: number;
-}> = ({ file, lines, activeLine, terminal, termHeader = "TERMINAL — REAL OUTPUT", badge = "VS Code: Light Modern", w = 840, fs = 20 }) => (
-  <Card w={w} pad={0} ring={C.border} style={{ overflow: "hidden" }}>
-    <div style={{ background: C.surface, borderBottom: `2px solid ${C.border}`, padding: "8px 16px", display: "flex", alignItems: "center", justifyContent: "space-between" }}>
-      <div style={{ display: "flex", alignItems: "center", gap: 8 }}>
-        <span style={{ width: 11, height: 11, borderRadius: 6, background: "#EF4444", display: "inline-block" }} />
-        <span style={{ width: 11, height: 11, borderRadius: 6, background: "#F59E0B", display: "inline-block" }} />
-        <span style={{ width: 11, height: 11, borderRadius: 6, background: "#10B981", display: "inline-block" }} />
-        <span style={{ marginLeft: 8, fontFamily: MONO, fontSize: 19, fontWeight: 700, color: C.ink, whiteSpace: "nowrap" }}>{file}</span>
-      </div>
-      <Pill text={badge} size={16} color={C.sub} />
-    </div>
-    {lines.length > 0 && (
-      <div style={{ background: C.white, padding: "8px 0", fontFamily: MONO, fontVariantLigatures: "none", fontSize: fs, lineHeight: 1.42 }}>
-        {lines.map((ln, idx) => {
-          const lineNo = idx + 1;
-          const hl = activeLine === lineNo;
-          return (
-            <div key={idx} style={{ display: "flex", alignItems: "center", background: hl ? "#FEF3C7" : "transparent", borderLeft: `5px solid ${hl ? C.amber : "transparent"}`, padding: "1px 14px" }}>
-              <span style={{ width: 34, color: hl ? C.amber : C.sub, fontWeight: hl ? 800 : 500, userSelect: "none", fontSize: fs - 3 }}>{hl ? "▶" : lineNo}</span>
-              <span style={{ color: C.ink, fontWeight: hl ? 700 : 500, whiteSpace: "pre" }}>{ln}</span>
-            </div>
-          );
-        })}
-      </div>
-    )}
-    {terminal && (
-      <div style={{ background: C.codeBg, borderTop: lines.length > 0 ? `2px solid ${C.border}` : "none", padding: "9px 16px", fontFamily: MONO, fontVariantLigatures: "none", fontSize: fs - 1.5, color: C.ink, lineHeight: 1.38 }}>
-        <div style={{ fontSize: 15, fontWeight: 800, color: C.sub, marginBottom: 4 }}>{termHeader}</div>
-        {terminal.map((tl, idx) => (
-          <div
-            key={idx}
-            style={{
-              color:
-                tl.includes("Error") || tl.includes("Traceback") || tl.includes("^") || tl.includes("Did you mean")
-                  ? C.rose
-                  : tl.startsWith("OK:") || tl.includes("True")
-                    ? C.green
-                    : C.ink,
-              fontWeight: 600,
-              whiteSpace: "pre",
-            }}
-          >
-            {tl}
+  return (
+    <Pop at={at}>
+      <Card w={1728} ring={C.amber} bg={C.hlBg} pad={42}>
+        <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", marginBottom: 22 }}>
+          <Pill text={`⏸️ ${label} · TRY IT`} size={28} color={C.amber} solid />
+          <div style={{ display: "flex", alignItems: "center", gap: 14 }}>
+            <Pill text="Show Answer" size={24} color={C.blue} />
+            <Pill text="Next" size={24} color={C.green} />
+            <Pill text="NO TIMER" size={24} color={C.amber} />
           </div>
-        ))}
-      </div>
-    )}
-  </Card>
-);
-
-/* ------------------------- Step-by-Step Trace Table ------------------------- */
-export const TraceTable: React.FC<{
-  title?: string;
-  headers: string[];
-  rows: (string | number)[][];
-  activeRow?: number;
-  w?: number;
-  fs?: number;
-}> = ({ title = "🔍 Step-by-Step Trace Table", headers, rows, activeRow, w = 880, fs = 18 }) => (
-  <Card w={w} pad={14} bg={C.white}>
-    <div style={{ fontSize: 22, fontWeight: 800, color: C.blue, marginBottom: 8 }}>{title}</div>
-    <table style={{ width: "100%", borderCollapse: "collapse", fontSize: fs, fontFamily: FONT }}>
-      <thead>
-        <tr style={{ background: C.surface, color: C.ink, textAlign: "left" }}>
-          {headers.map((h) => (
-            <th key={h} style={{ padding: "6px 10px", borderBottom: `2px solid ${C.border}` }}>
-              {h}
-            </th>
-          ))}
-        </tr>
-      </thead>
-      <tbody>
-        {rows.map((r, ridx) => {
-          const hl = activeRow === ridx;
-          return (
-            <tr key={ridx} style={{ background: hl ? "#FEF3C7" : "transparent", fontWeight: hl ? 700 : 500, color: C.ink }}>
-              {r.map((cell, cidx) => (
-                <td key={cidx} style={{ padding: "6px 10px", borderBottom: `1px solid ${C.border}`, fontFamily: cidx >= headers.length - 1 ? MONO : FONT, fontVariantLigatures: "none" }}>
-                  {cell}
-                </td>
-              ))}
-            </tr>
-          );
-        })}
-      </tbody>
-    </table>
-  </Card>
-);
+        </div>
+        <div style={{ fontSize: 44, fontWeight: 900, color: C.ink, lineHeight: 1.35, marginBottom: hint ? 20 : 0 }}>
+          {prompt}
+        </div>
+        {hint && (
+          <div style={{ fontSize: 30, fontWeight: 700, color: C.tintWarnInk }}>
+            💡 {hint}
+          </div>
+        )}
+      </Card>
+    </Pop>
+  );
+};

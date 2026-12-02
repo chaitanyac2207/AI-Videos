@@ -15,26 +15,42 @@ import { SCENES } from "./script";
 import { C, FONT, FPS, H, W } from "./theme";
 import { GAP, LEAD, RoadmapProps, TAIL, cuesFor, defaultDurations, lineSpans, setLineTiming } from "./timing";
 import { Background, CL, SceneShell, Sfx } from "./ui";
-import { K01, K02, K03, K04, K05, K06, K07, K08, K09, K10, K11 } from "./scenes";
+import { Video3Scene } from "./scenes";
 import timingData from "./timingData.json";
 
-const SCENE_COMPONENTS: React.FC<{ dur: number }>[] = [
-  K01, K02, K03, K04, K05, K06, K07, K08, K09, K10, K11,
-];
+const rawScenes = (timingData?.scenes ?? []) as Array<{
+  id: string;
+  lines: number[];
+  speechLines?: number[];
+}>;
 
-const defaultLineFrames: (number[] | null)[] = timingData.scenes.map((sc) =>
-  sc.lines.map((sec) => Math.ceil(sec * FPS))
-);
+const defaultLineFrames: (number[] | null)[] = SCENES.map((sc, i) => {
+  const row = rawScenes[i];
+  return row && row.lines.length === sc.lines.length ? row.lines.map((sec) => Math.ceil(sec * FPS)) : null;
+});
+
+const defaultSpeechFrames: (number[] | null)[] = SCENES.map((sc, i) => {
+  const row = rawScenes[i];
+  if (row?.speechLines && row.speechLines.length === sc.lines.length) {
+    return row.speechLines.map((sec) => Math.ceil(sec * FPS));
+  }
+  return defaultLineFrames[i];
+});
+
 const defaultComputedDurations = defaultLineFrames.map((lf, i) =>
   lf ? LEAD + lf.reduce((a, b) => a + b + GAP, 0) + TAIL : defaultDurations()[i]
 );
 
-/* ----------------------- Natural Tenglish Subtitles ----------------------- */
-const Subtitles: React.FC<{ starts: number[]; durations: number[] }> = ({ starts, durations }) => {
+/* ----------------------- Telugu + English SAY Subtitles (WCAG High Contrast) ----------------------- */
+const Subtitles: React.FC<{
+  starts: number[];
+  durations: number[];
+  speechFrames: (number[] | null)[];
+}> = ({ starts, durations, speechFrames }) => {
   const f = useCurrentFrame();
   const i = starts.reduce((m, s, k) => (f >= s ? k : m), 0);
   const rel = f - starts[i];
-  const cue = cuesFor(SCENES[i].lines, durations[i]).find((c) => rel >= c.s && rel < c.e);
+  const cue = cuesFor(SCENES[i].lines, durations[i], speechFrames[i]).find((c) => rel >= c.s && rel < c.e);
   if (!cue) return null;
   const fadeIn = Math.min(6, (cue.e - cue.s) / 4);
   const fadeOut = Math.min(5, (cue.e - cue.s) / 4);
@@ -83,7 +99,14 @@ const Bgm: React.FC = () => {
   return null;
 };
 
-export const AICourseV3: React.FC<RoadmapProps> = ({ durations, lineFrames, voiceReady, subtitles, music }) => {
+export const AICourseV3: React.FC<RoadmapProps> = ({
+  durations,
+  lineFrames,
+  speechFrames,
+  voiceReady,
+  subtitles,
+  music,
+}) => {
   const frame = useCurrentFrame();
   setLineTiming(voiceReady ? lineFrames : defaultLineFrames);
   const starts = durations.reduce<number[]>((a, d, i) => [...a, i === 0 ? 0 : a[i - 1] + durations[i - 1]], []);
@@ -92,32 +115,32 @@ export const AICourseV3: React.FC<RoadmapProps> = ({ durations, lineFrames, voic
   return (
     <AbsoluteFill style={{ fontFamily: FONT }}>
       <Background accent={accent} />
-      {SCENES.map((s, i) => {
-        const Comp = SCENE_COMPONENTS[i];
-        return (
-          <Sequence key={s.id} from={starts[i]} durationInFrames={durations[i]}>
-            <SceneShell dur={durations[i]}>
-              <Comp dur={durations[i]} />
-            </SceneShell>
-            {i > 0 && <Sfx name="whoosh" at={0} vol={0.35} />}
-            {voiceReady &&
-              lineFrames[i] &&
-              lineSpans(s.lines, durations[i]).map((sp, k) => (
-                <Sequence key={k} from={sp.s} durationInFrames={sp.e - sp.s + GAP} premountFor={90} style={{ pointerEvents: "none" }}>
-                  <Audio src={staticFile(`audio/course3/vo/${s.id}_${String(k).padStart(2, "0")}.mp3`)} volume={1} />
-                </Sequence>
-              ))}
-          </Sequence>
-        );
-      })}
+      {SCENES.map((s, i) => (
+        <Sequence key={s.id} from={starts[i]} durationInFrames={durations[i]}>
+          <SceneShell dur={durations[i]}>
+            <Video3Scene scene={s} dur={durations[i]} speechFrames={speechFrames[i]} />
+          </SceneShell>
+          {i > 0 && <Sfx name="whoosh" at={0} vol={0.35} />}
+          {voiceReady &&
+            lineFrames[i] &&
+            lineSpans(s.lines, durations[i]).map((sp, k) => (
+              <Sequence key={k} from={sp.s} durationInFrames={sp.e - sp.s + GAP} premountFor={90} style={{ pointerEvents: "none" }}>
+                <Audio src={staticFile(`audio/course3/vo/${s.id}_${String(k).padStart(2, "0")}.mp3`)} volume={1} />
+              </Sequence>
+            ))}
+        </Sequence>
+      ))}
       {music && <Bgm />}
-      {subtitles && <Subtitles starts={starts} durations={durations} />}
+      {subtitles && <Subtitles starts={starts} durations={durations} speechFrames={speechFrames} />}
     </AbsoluteFill>
   );
 };
 
 export const calc: CalculateMetadataFunction<RoadmapProps> = async ({ props }) => {
-  const data = timingData;
+  const data = timingData as {
+    voiceReady?: boolean;
+    scenes?: Array<{ id: string; lines: number[]; speechLines?: number[] }>;
+  };
   const ok = Boolean(
     data?.voiceReady &&
       data.scenes &&
@@ -126,20 +149,28 @@ export const calc: CalculateMetadataFunction<RoadmapProps> = async ({ props }) =
   );
   const lineFrames: (number[] | null)[] =
     ok && data?.scenes ? data.scenes.map((sc) => sc.lines.map((sec) => Math.ceil(sec * FPS))) : defaultLineFrames;
+  const speechFrames: (number[] | null)[] =
+    ok && data?.scenes
+      ? data.scenes.map((sc, i) =>
+          sc.speechLines && sc.speechLines.length === SCENES[i].lines.length
+            ? sc.speechLines.map((sec) => Math.ceil(sec * FPS))
+            : lineFrames[i]
+        )
+      : defaultSpeechFrames;
   const durations = lineFrames.map((lf, i) =>
     lf ? LEAD + lf.reduce((a, b) => a + b + GAP, 0) + TAIL : defaultComputedDurations[i]
   );
   return {
     durationInFrames: durations.reduce((a, b) => a + b, 0),
-    props: { ...props, durations, lineFrames, voiceReady: ok },
+    props: { ...props, durations, lineFrames, speechFrames, voiceReady: ok },
   };
 };
-
 
 export const DEFAULT_DURATION = defaultComputedDurations.reduce((a, b) => a + b, 0);
 export const DEFAULT_PROPS: RoadmapProps = {
   durations: defaultComputedDurations,
   lineFrames: defaultLineFrames,
+  speechFrames: defaultSpeechFrames,
   voiceReady: true,
   subtitles: true,
   music: false,
@@ -157,6 +188,7 @@ export const AICourseV3Root: React.FC = () => (
     defaultProps={{
       durations: defaultComputedDurations,
       lineFrames: defaultLineFrames,
+      speechFrames: defaultSpeechFrames,
       voiceReady: true,
       subtitles: true,
       music: false,

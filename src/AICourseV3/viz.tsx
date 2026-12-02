@@ -1,102 +1,320 @@
 import React from "react";
 import { C, MONO } from "./theme";
-import { easeOut, prog } from "./ui";
+import { Pill } from "./ui";
 
-/* ==================== 4 Basic Data Types Cards ==================== */
-export const TypesGalleryViz: React.FC<{ t: number }> = ({ t }) => {
-  const p = easeOut(prog(t, 0, 20));
-  const cards = [
-    { badge: "int", title: "Integer (Whole Number)", ex: "42, -7, 0", pic: "Counting discrete items", c: C.blue },
-    { badge: "float", title: "Float (Decimal)", ex: "3.14, 249.5, 4.0", pic: "Measurement on a scale", c: C.cyan },
-    { badge: "str", title: "String (Text)", ex: '"Asha", "42"', pic: "Written note in quotes", c: C.violet },
-    { badge: "bool", title: "Boolean (Switch)", ex: "True, False", pic: "Light switch (only 2 states)", c: C.green },
+export const RolesMapViz: React.FC = () => {
+  const roles = [
+    { role: "Data Analyst", sub: "What happened & why (SQL, charts)", c: C.blue },
+    { role: "Data Scientist", sub: "Patterns, stats & experiments", c: C.cyan },
+    { role: "ML Engineer", sub: "Builds & runs ML systems", c: C.violet },
+    { role: "AI Engineer", sub: "Builds AI & LLM products", c: C.green },
   ];
   return (
-    <div style={{ display: "grid", gridTemplateColumns: "repeat(4, 1fr)", gap: 20, width: "100%", opacity: p }}>
-      {cards.map((b) => (
-        <div key={b.badge} style={{ background: C.white, border: `2.5px solid ${b.c}`, borderRadius: 16, padding: 20 }}>
-          <div style={{ display: "inline-block", padding: "5px 14px", borderRadius: 999, background: b.c, color: C.white, fontFamily: MONO, fontWeight: 900, fontSize: 22 }}>
-            {b.badge}
-          </div>
-          <div style={{ fontSize: 22, fontWeight: 800, color: C.ink, marginTop: 12 }}>{b.title}</div>
-          <div style={{ marginTop: 10, padding: "8px 12px", borderRadius: 10, background: C.codeBg, fontFamily: MONO, fontSize: 21, fontWeight: 800, color: b.c }}>
-            {b.ex}
-          </div>
-          <div style={{ fontSize: 18, fontWeight: 600, color: C.sub, marginTop: 10 }}>{b.pic}</div>
+    <div style={{ width: 1728, display: "grid", gridTemplateColumns: "repeat(4, 1fr)", gap: 18 }}>
+      {roles.map((r) => (
+        <div
+          key={r.role}
+          style={{
+            minHeight: 165,
+            padding: "20px 22px",
+            borderRadius: 18,
+            boxSizing: "border-box",
+            background: C.white,
+            border: `3px solid ${r.c}`,
+            display: "grid",
+            alignContent: "space-between",
+            gap: 10,
+          }}
+        >
+          <Pill text={r.role} color={r.c} size={22} solid />
+          <div style={{ fontSize: 27, fontWeight: 800, color: C.ink, lineHeight: 1.25 }}>{r.sub}</div>
         </div>
       ))}
     </div>
   );
 };
 
-/* ==================== Step-by-Step Name Tag Memory Diagram ==================== */
-export const NameTagMemoryViz: React.FC<{ step: number }> = ({ step }) => {
-  // step 1: a -> 5 ; step 2: b -> 5 too ; step 3: b -> 6, a stays on 5!
-  const bMoves = step >= 3;
+export const UsStatsViz: React.FC<{ step: number }> = ({ step }) => (
+  <div
+    style={{
+      width: 1728,
+      padding: "22px 28px",
+      borderRadius: 18,
+      background: C.white,
+      border: `3px solid ${C.blue}`,
+      boxSizing: "border-box",
+      display: "grid",
+      gridTemplateColumns: "1fr 1fr 1fr",
+      gap: 20,
+    }}
+  >
+    <div
+      style={{
+        padding: "16px 20px",
+        borderRadius: 14,
+        background: step === 0 ? C.hlBg : C.tintInfoBg,
+        border: `2.5px solid ${step === 0 ? C.amber : C.blue}`,
+        display: "grid",
+        gap: 8,
+      }}
+    >
+      <Pill text="TOP SPECIALISED SKILL (2025)" color={step === 0 ? C.amber : C.blue} size={18} solid />
+      <div style={{ fontFamily: MONO, fontSize: 34, fontWeight: 900, color: C.ink }}>Python (#1)</div>
+    </div>
+    <div
+      style={{
+        padding: "16px 20px",
+        borderRadius: 14,
+        background: step === 1 ? C.hlBg : C.white,
+        border: `2.5px solid ${step === 1 ? C.amber : step > 1 ? C.blue : C.border}`,
+        opacity: step >= 1 ? 1 : 0.3,
+        display: "grid",
+        gap: 8,
+      }}
+    >
+      <Pill text="US AI JOB POSTINGS" color={step === 1 ? C.amber : C.blue} size={18} solid={step >= 1} />
+      <div style={{ fontFamily: MONO, fontSize: 34, fontWeight: 900, color: C.ink }}>
+        {step >= 1 ? "258,674" : "..."}
+      </div>
+    </div>
+    <div
+      style={{
+        padding: "16px 20px",
+        borderRadius: 14,
+        background: step >= 2 ? C.hlBg : C.surface,
+        border: `2.5px solid ${step >= 2 ? C.amber : C.border}`,
+        opacity: step >= 2 ? 1 : 0.3,
+        display: "grid",
+        gap: 8,
+      }}
+    >
+      <Pill text="SOURCE & SCOPE" color={C.amber} size={18} solid={step >= 2} />
+      <div style={{ fontSize: 25, fontWeight: 800, color: C.ink }}>
+        {step >= 2 ? "Lightcast / Stanford AI Index (Apr 2026) · US Data" : "..."}
+      </div>
+    </div>
+  </div>
+);
+
+export const IndiaFresherViz: React.FC<{ step: number }> = ({ step }) => (
+  <div style={{ width: 1728, display: "grid", gridTemplateColumns: "1fr 1fr 1fr", gap: 20 }}>
+    <div
+      style={{
+        minHeight: 145,
+        padding: "18px 22px",
+        borderRadius: 18,
+        background: step === 0 ? C.hlBg : C.white,
+        border: `3px solid ${step === 0 ? C.amber : C.rose}`,
+        display: "grid",
+        alignContent: "space-between",
+      }}
+    >
+      <Pill text="OVERALL FRESHER HIRING" color={C.rose} size={20} solid />
+      <div style={{ fontSize: 34, fontWeight: 900, color: C.ink }}>~10% fall (YoY to Jul 2026)</div>
+    </div>
+    <div
+      style={{
+        minHeight: 145,
+        padding: "18px 22px",
+        borderRadius: 18,
+        background: step === 1 ? C.hlBg : C.tintOkBg,
+        border: `3px solid ${step === 1 ? C.amber : C.green}`,
+        opacity: step >= 1 ? 1 : 0.3,
+        display: "grid",
+        alignContent: "space-between",
+      }}
+    >
+      <Pill text="AI-LED FRESHER SHARE" color={C.green} size={20} solid={step >= 1} />
+      <div style={{ fontSize: 34, fontWeight: 900, color: C.ink }}>
+        {step >= 1 ? "~1% ➔ ~4% of postings" : "..."}
+      </div>
+    </div>
+    <div
+      style={{
+        minHeight: 145,
+        padding: "18px 22px",
+        borderRadius: 18,
+        background: step >= 2 ? C.hlBg : C.surface,
+        border: `3px solid ${step >= 2 ? C.amber : C.border}`,
+        opacity: step >= 2 ? 1 : 0.3,
+        display: "grid",
+        alignContent: "space-between",
+      }}
+    >
+      <Pill text="SOURCE (READ 27 NOV 2026)" color={C.violet} size={20} solid={step >= 2} />
+      <div style={{ fontSize: 26, fontWeight: 800, color: C.ink }}>
+        {step >= 2 ? "foundit tracker via Masai School (India)" : "..."}
+      </div>
+    </div>
+  </div>
+);
+
+export const AiLedSplitViz: React.FC<{ step: number }> = ({ step }) => {
+  const rows = [
+    { role: "AI / ML Engineer", pct: "~28%", c: C.blue },
+    { role: "Data Analyst", pct: "~24%", c: C.cyan },
+    { role: "Prompt Engineer", pct: "~12%", c: C.violet },
+  ];
   return (
-    <svg width="780" height="430" viewBox="0 0 780 430" style={{ background: C.white, borderRadius: 16, border: `2px solid ${C.border}` }}>
-      {/* Header */}
-      <text x="28" y="38" fill={C.blue} fontSize="22" fontWeight="800" fontFamily="Inter, sans-serif">
-        Name Tags vs Values in Memory
-      </text>
+    <div style={{ width: 1728, display: "grid", gridTemplateColumns: "repeat(3, 1fr)", gap: 20 }}>
+      {rows.map((r, idx) => {
+        const shown = step >= idx;
+        const isCur = step === idx;
+        return (
+          <div
+            key={r.role}
+            style={{
+              minHeight: 145,
+              padding: "18px 24px",
+              borderRadius: 18,
+              background: !shown ? C.surface : isCur ? C.hlBg : C.white,
+              border: `3px solid ${!shown ? C.border : isCur ? C.amber : r.c}`,
+              opacity: !shown ? 0.25 : 1,
+              display: "grid",
+              alignContent: "space-between",
+            }}
+          >
+            <Pill text={r.role} color={isCur ? C.amber : r.c} size={22} solid={shown} />
+            <div style={{ fontFamily: MONO, fontSize: 42, fontWeight: 900, color: C.ink }}>
+              {shown ? r.pct : "..."}
+            </div>
+          </div>
+        );
+      })}
+    </div>
+  );
+};
 
-      {/* Value 5 */}
-      <g transform="translate(510, 95)">
-        <rect x="0" y="0" width="170" height="90" rx="18" fill={C.tintInfoBg} stroke={C.blue} strokeWidth="3" />
-        <text x="85" y="56" textAnchor="middle" fill={C.blue} fontSize="42" fontWeight="900" fontFamily={MONO}>
-          5
-        </text>
-      </g>
+export const CognizantEstViz: React.FC<{ step: number }> = ({ step }) => (
+  <div style={{ width: 1728, display: "grid", gridTemplateColumns: "1fr 1fr 1fr", gap: 20 }}>
+    <div
+      style={{
+        minHeight: 145,
+        padding: "18px 22px",
+        borderRadius: 18,
+        background: step === 0 ? C.hlBg : C.white,
+        border: `3px solid ${step === 0 ? C.amber : C.blue}`,
+        display: "grid",
+        alignContent: "space-between",
+      }}
+    >
+      <Pill text="ENTRY-LEVEL TASKS BY AI" color={C.blue} size={20} solid />
+      <div style={{ fontFamily: MONO, fontSize: 38, fontWeight: 900, color: C.ink }}>~37% (Estimate)</div>
+    </div>
+    <div
+      style={{
+        minHeight: 145,
+        padding: "18px 22px",
+        borderRadius: 18,
+        background: step === 1 ? C.hlBg : C.tintOkBg,
+        border: `3px solid ${step === 1 ? C.amber : C.green}`,
+        opacity: step >= 1 ? 1 : 0.3,
+        display: "grid",
+        alignContent: "space-between",
+      }}
+    >
+      <Pill text="HR LEADERS EXPECT NEW ROLES" color={C.green} size={20} solid={step >= 1} />
+      <div style={{ fontFamily: MONO, fontSize: 38, fontWeight: 900, color: C.ink }}>
+        {step >= 1 ? "94% (Estimate)" : "..."}
+      </div>
+    </div>
+    <div
+      style={{
+        minHeight: 145,
+        padding: "18px 22px",
+        borderRadius: 18,
+        background: step >= 2 ? C.hlBg : C.surface,
+        border: `3px solid ${step >= 2 ? C.amber : C.border}`,
+        opacity: step >= 2 ? 1 : 0.3,
+        display: "grid",
+        alignContent: "space-between",
+      }}
+    >
+      <Pill text="SOURCE & DATE" color={C.violet} size={20} solid={step >= 2} />
+      <div style={{ fontSize: 25, fontWeight: 800, color: C.ink }}>
+        {step >= 2 ? "Cognizant & Pearson (Jun 2026) via BusinessToday (16 Nov 2026)" : "..."}
+      </div>
+    </div>
+  </div>
+);
 
-      {/* Value 6 (appears in step 3) */}
-      {bMoves && (
-        <g transform="translate(510, 265)">
-          <rect x="0" y="0" width="170" height="90" rx="18" fill={C.tintOkBg} stroke={C.green} strokeWidth="3" />
-          <text x="85" y="56" textAnchor="middle" fill={C.green} fontSize="42" fontWeight="900" fontFamily={MONO}>
-            6
-          </text>
-        </g>
-      )}
+export const PostingPartsViz: React.FC<{ step: number }> = ({ step }) => {
+  const items = [
+    { k: "1. TASKS FIRST", v: "What work you actually do", c: C.blue },
+    { k: "2. MUST vs NICE", v: "Core needs vs bonus extras", c: C.amber },
+    { k: "3. CALM CHECK", v: "Nobody ticks every bullet", c: C.green },
+  ];
+  return (
+    <div style={{ width: 1728, display: "grid", gridTemplateColumns: "1fr 60px 1fr 60px 1fr", alignItems: "center", gap: 12 }}>
+      {items.map((it, idx) => {
+        const shown = step >= idx;
+        const isCur = step === idx;
+        return (
+          <React.Fragment key={it.k}>
+            <div
+              style={{
+                minHeight: 145,
+                padding: "18px 22px",
+                borderRadius: 18,
+                background: !shown ? C.surface : isCur ? C.hlBg : C.white,
+                border: `3px solid ${!shown ? C.border : isCur ? C.amber : it.c}`,
+                opacity: !shown ? 0.25 : 1,
+                display: "grid",
+                alignContent: "space-between",
+              }}
+            >
+              <Pill text={it.k} color={isCur ? C.amber : it.c} size={20} solid={shown} />
+              <div style={{ fontSize: 28, fontWeight: 800, color: C.ink }}>{shown ? it.v : "..."}</div>
+            </div>
+            {idx < 2 && (
+              <div style={{ textAlign: "center", fontSize: 40, fontWeight: 900, color: step > idx ? C.blue : C.border }}>
+                ➔
+              </div>
+            )}
+          </React.Fragment>
+        );
+      })}
+    </div>
+  );
+};
 
-      {/* Tag a */}
-      <g transform="translate(80, 105)">
-        <rect x="0" y="0" width="150" height="70" rx="12" fill={C.tintWarnBg} stroke={C.amber} strokeWidth="3" />
-        <text x="75" y="44" textAnchor="middle" fill={C.tintWarnInk} fontSize="28" fontWeight="900" fontFamily={MONO}>
-          tag: a
-        </text>
-      </g>
-      {/* Arrow a -> 5 */}
-      <line x1="230" y1="140" x2="500" y2="140" stroke={C.amber} strokeWidth="4" />
-      <polygon points="505,140 490,132 490,148" fill={C.amber} />
-
-      {/* Tag b */}
-      {step >= 2 && (
-        <>
-          <g transform="translate(80, 275)">
-            <rect x="0" y="0" width="150" height="70" rx="12" fill={bMoves ? C.tintOkBg : C.tintWarnBg} stroke={bMoves ? C.green : C.amber} strokeWidth="3" />
-            <text x="75" y="44" textAnchor="middle" fill={bMoves ? C.tintOkInk : C.tintWarnInk} fontSize="28" fontWeight="900" fontFamily={MONO}>
-              tag: b
-            </text>
-          </g>
-          {!bMoves ? (
-            <>
-              <line x1="230" y1="310" x2="500" y2="165" stroke={C.blue} strokeWidth="4" strokeDasharray="8 5" />
-              <polygon points="505,162 488,162 496,176" fill={C.blue} />
-              <text x="390" y="400" textAnchor="middle" fill={C.blue} fontSize="20" fontWeight="800">
-                Both tags point to the SAME 5!
-              </text>
-            </>
-          ) : (
-            <>
-              <line x1="230" y1="310" x2="500" y2="310" stroke={C.green} strokeWidth="4" />
-              <polygon points="505,310 490,302 490,318" fill={C.green} />
-              <text x="390" y="400" textAnchor="middle" fill={C.green} fontSize="20" fontWeight="800">
-                Only tag b moved — tag a stayed on 5!
-              </text>
-            </>
-          )}
-        </>
-      )}
-    </svg>
+export const RolePhasesViz: React.FC<{ pair: 1 | 2; step: number }> = ({ pair, step }) => {
+  const rows =
+    pair === 1
+      ? [
+          { role: "Data Analyst", phases: "Phases 0, 1, 4 (+ Phase 3 Stats)", c: C.blue },
+          { role: "Data Scientist", phases: "Phases 1, 3, 4, 5", c: C.cyan },
+        ]
+      : [
+          { role: "ML Engineer", phases: "Phases 1, 2, 5, 6, 8", c: C.violet },
+          { role: "AI Engineer", phases: "Phases 1, 2, 4, 7, 8", c: C.green },
+        ];
+  return (
+    <div style={{ width: 1728, display: "grid", gridTemplateColumns: "1fr 1fr", gap: 22 }}>
+      {rows.map((r, idx) => {
+        const isCur = (idx === 0 && step < (pair === 1 ? 2 : 1)) || (idx === 1 && step >= (pair === 1 ? 2 : 1));
+        const shown = idx === 0 || step >= (pair === 1 ? 2 : 1);
+        return (
+          <div
+            key={r.role}
+            style={{
+              minHeight: 145,
+              padding: "20px 26px",
+              borderRadius: 18,
+              background: !shown ? C.surface : isCur ? C.hlBg : C.white,
+              border: `3px solid ${!shown ? C.border : isCur ? C.amber : r.c}`,
+              opacity: !shown ? 0.3 : 1,
+              display: "grid",
+              alignContent: "space-between",
+            }}
+          >
+            <Pill text={`${r.role} (Suggested)`} color={isCur ? C.amber : r.c} size={22} solid={shown} />
+            <div style={{ fontFamily: MONO, fontSize: 30, fontWeight: 900, color: C.ink }}>
+              {shown ? r.phases : "..."}
+            </div>
+          </div>
+        );
+      })}
+    </div>
   );
 };
