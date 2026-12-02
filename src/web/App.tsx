@@ -560,7 +560,7 @@ export const App: React.FC = () => {
     }
   };
 
-  const showOverlay = controlsVisible || !isPlaying;
+  const showOverlay = controlsVisible;
 
   return (
     <div className="app-shell">
@@ -745,7 +745,7 @@ export const App: React.FC = () => {
                         </button>
                         <button
                           type="button"
-                          className="ctrl-btn"
+                          className="ctrl-btn ctrl-btn-seek"
                           onClick={(e) => {
                             e.stopPropagation();
                             triggerSeekDelta("left");
@@ -756,7 +756,7 @@ export const App: React.FC = () => {
                         </button>
                         <button
                           type="button"
-                          className="ctrl-btn"
+                          className="ctrl-btn ctrl-btn-seek"
                           onClick={(e) => {
                             e.stopPropagation();
                             triggerSeekDelta("right");
@@ -778,7 +778,7 @@ export const App: React.FC = () => {
                           onClick={handleToggleMute}
                           aria-label={isMuted ? "Unmute" : "Mute"}
                         >
-                          {isMuted ? "Muted" : "Sound"}
+                          {isMuted ? "🔇" : "🔊"}
                         </button>
                         <button
                           type="button"
@@ -806,7 +806,7 @@ export const App: React.FC = () => {
                           onClick={handleToggleFullscreen}
                           aria-label={isFullscreen ? "Exit fullscreen" : "Enter landscape fullscreen"}
                         >
-                          {isFullscreen ? "✕ Exit" : "⛶ Full"}
+                          {isFullscreen ? "✕" : "⛶"}
                         </button>
                       </div>
                     </div>
