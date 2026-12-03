@@ -1,228 +1,1392 @@
 [
   {
-    "id": "p01",
-    "no": 1,
-    "title": "Welcome, Course Goals & Video 3 Warm-Up",
-    "te": "యూజర్‌తో మాట్లాడే ప్రోగ్రామ్స్ · వీడియో 3 నుండి 5 రీక్యాప్ ప్రశ్నలు",
-    "accent": "#1D4ED8",
-    "estSec": 150,
+    "id": "s01",
+    "sceneNo": 1,
+    "chapter": "Chapter 1 - Welcome and warm-up",
+    "kind": "EXPLAIN",
+    "title": "Welcome",
+    "diagram": null,
+    "check": "I know what today's video is about.",
+    "steps": [
+      {
+        "label": "STEP 01.1",
+        "type": "STEP",
+        "show": "Video 4: How to learn well",
+        "say": "నమస్కారం! Video four కి welcome. ఈ రోజు ఎలా నేర్చుకుంటే బాగా గుర్తుంటుందో నెమ్మదిగా చూద్దాం."
+      },
+      {
+        "label": "STEP 01.2",
+        "type": "STEP",
+        "show": "Four ideas: tests, spacing, notes, weekly plan",
+        "say": "ఈ రోజు self-tests, spacing, notes, మరియు weekly plan అనే four ideas నేర్చుకుందాం."
+      },
+      {
+        "label": "STEP 01.3",
+        "type": "STEP",
+        "show": "No code and no install today",
+        "say": "ఈ రోజు కూడా code లేదు, ఏమీ install చేయక్కర్లేదు."
+      }
+    ],
     "lines": [
-      "Welcome back! Complete AI Engineer Course లోని Video 4 కి స్వాగతం — Video 3 దాకా మనం ప్రతీ value ని code లోపలే ముందుగా రాసేవాళ్ళం.",
-      "కానీ real programs అలా పనిచేయవు! అవి user ని ప్రశ్నలు అడిగి, answers చదివి, వాటిని numbers గా మార్చి calculate చేసి, నీట్ గా formatted output చూపిస్తాయి.",
-      "అందుకే ఈ రోజు మీ programs అసలైన conversation మొదలుపెడతాయి: Input, Type Conversion, మరియు Strings — అంటే text తో smart గా పనిచేయడం!",
-      "ఈ 35-minute video పూర్తయ్యేసరికి మీరు 3 questions అడిగి, 20.5 లాంటి decimal age ఇచ్చినా crash అవ్వకుండా నీట్ గా ప్రింట్ చేసే Student Card program మరియు interactive Shop Bill నిర్మిస్తారు.",
-      "ఈ labs అన్నీ Linux Python 3.14.6, 3.13.14, 3.12.3 మీద interactive pseudo-terminal లోనూ, అలాగే మన Windows Python 3.13.7 లోనూ run చేసి verify చేశాము.",
-      "ఇవిగో Video 4 చివర మీరు సాధించే 5 outcomes: ఒకటి — input() తో user నుంచి text చదివి, user digits టైప్ చేసినా సరే input() ఎప్పుడూ string (str) ఎందుకు ఇస్తుందో explain చేయడం.",
-      "రెండు — str(), int(), float() తో types మార్చి, ఎప్పుడు ValueError తో fail అవుతుందో ముందే predict చేయడం · మూడు — positions (indexes) & slices (negative indexes & steps తో సహా) వాడి ఎందుకు end position వదిలేస్తారో చెప్పడం.",
-      "నాలుగు — upper, lower, title, strip, replace, len లాంటి common string methods వాడి, strings ఎందుకు in-place లో మారవో (immutable) explain చేయడం.",
-      "ఐదు — '+' joining మరియు f-strings (number formats తో!) వాడి student_card.py మరియు shop_bill_input.py పూర్తి చేయడం! ముందు Video 3 నుంచి 5 warm-up questions చూద్దాం.",
-      "Screen మీద Video 3 నుంచి 5 retrieval questions ఉన్నాయి — 20 seconds pause చేసి నోట్స్ చూడకుండా మీ paper మీద answers రాయండి! తప్పులు రాసినా పరవాలేదు, గుర్తుతెచ్చుకోవడం వల్ల concept బలంగా గుర్తుంటుంది.",
-      "ఇవిగో answers చెక్ చేసుకోండి: (1) a = 5, b = a, b = 6 తర్వాత tag 'b' మాత్రమే 6 కి వెళ్తుంది, tag 'a' 5 మీదే ఉంటుంది కాబట్టి a value 5!",
-      "(2) నాలుగు basic types: int (42), float (3.14), str ('Asha'), bool (True).",
-      "(3) 17 // 5 whole quotient 3 ఇస్తుంది; 17 % 5 division తర్వాత మిగిలిన remainder 2 ఇస్తుంది (5 * 3 + 2 = 17).",
-      "(4) 0.1 + 0.2 సరిగ్గా 0.3 కాదు ఎందుకంటే decimals binary fractions లో approx store అవుతాయి; చూపించడానికి round(), compare చేయడానికి math.isclose() వాడాలి.",
-      "(5) Single '=' name tag attach చేస్తుంది; double '==' రెండు values సమానమా అని compare చేసి True లేదా False ఇస్తుంది! ఇప్పుడు Video 4 concepts లోకి వెళ్దాం."
+      "నమస్కారం! Video four కి welcome. ఈ రోజు ఎలా నేర్చుకుంటే బాగా గుర్తుంటుందో నెమ్మదిగా చూద్దాం.",
+      "ఈ రోజు self-tests, spacing, notes, మరియు weekly plan అనే four ideas నేర్చుకుందాం.",
+      "ఈ రోజు కూడా code లేదు, ఏమీ install చేయక్కర్లేదు."
     ]
   },
   {
-    "id": "p02",
-    "no": 2,
-    "title": "Plain Words: input(), Conversion, Functions vs Methods & Strings",
-    "te": "input() ఎప్పుడూ టెక్స్ట్ ఇస్తుంది! కన్వర్షన్, ఫంక్షన్స్ vs మెథడ్స్ & స్ట్రింగ్స్",
-    "accent": "#0F766E",
-    "estSec": 265,
+    "id": "s02",
+    "sceneNo": 2,
+    "chapter": "Chapter 1 - Welcome and warm-up",
+    "kind": "EXPLAIN",
+    "title": "Why this video",
+    "diagram": null,
+    "check": "I know why a method matters.",
+    "steps": [
+      {
+        "label": "STEP 02.1",
+        "type": "STEP",
+        "show": "Good habits can save months",
+        "say": "మంచి learning habits మీకు నెలల సమయాన్ని ఆదా చేస్తాయి."
+      },
+      {
+        "label": "STEP 02.2",
+        "type": "STEP",
+        "show": "Many people watch and then forget",
+        "say": "చాలా మంది కేవలం videos చూసి వదిలేసి, తర్వాత మర్చిపోతుంటారు."
+      },
+      {
+        "label": "STEP 02.3",
+        "type": "STEP",
+        "show": "Today we build a method that works",
+        "say": "అందుకే ఈ రోజు నిజంగా పనిచేసే ఒక study method తయారు చేసుకుందాం."
+      }
+    ],
     "lines": [
-      "ముందుగా Function మరియు Argument అర్థం చూద్దాం: Function అంటే ఒక name ఉన్న kitchen appliance లాంటి tool (ఉదాహరణకు print('Hi'), len('AI')); దాని brackets లోపల మనం ఇచ్చే ingredient లాంటి value ని Argument అంటాం (దీన్ని Video 9 లో మనం సొంతంగా create చేస్తాం!).",
-      "User ని అడగడానికి వాడే built-in function 'input()' — ఇదొక shop assistant లాగా screen మీద question చూపించి, user టైప్ చేసి Enter కొట్టేదాకా wait చేసి, ఆ reply ని తిరిగి ఇస్తుంది.",
-      "Brackets లో మనం రాసే question message (ఉదాహరణకు 'Enter your name: ') ను Prompt అంటారు — Python ఆ prompt ని new line వేయకుండా screen మీద చూపించి user typing కోసం ఎదురుచూస్తుంది.",
-      "ఇక ఈ video లో అత్యంత ముఖ్యమైన big fact ఇదే: input() ALWAYS gives you text (str) — user keyboard మీద digits type చేసినా సరే! User 20 అని type చేస్తే Python '20' అనే 2-character text ఇస్తుంది, number twenty కాదు.",
-      "Text తో math చేయలేం! Text '10' కి '+' తో text '20' కలిపితే 30 రాదు — రెండూ glue లా అతుక్కుపోయి '1020' వస్తుంది!",
-      "అందుకే Type Conversion వాడాలి: నీళ్ళను వేరే jug లోకి పోసినట్టు str(100), int('20'), లేదా float('92.5') తో value type మార్చాలి — అప్పుడే calculate చేయగలం.",
-      "కానీ ఆ text లో సరిగ్గా number లేకపోతే Python ValueError చూపిస్తుంది — అంటే bag మీద label OK కానీ ఉప్పు bag లో స్వీట్ అడిగినట్టు: int('twenty') fail అవుతుంది!",
-      "ఇప్పుడు Function vs Method మధ్య difference గుర్తుంచుకోండి: Function అంటే పేరు + brackets ('len(word)'); Method అంటే ఒక value కే చెందిన button — dot తర్వాత రాస్తాం ('word.upper()', Video 7, 8, 11 లో lists/dicts తో మళ్ళీ వస్తాయి).",
-      "ఇక String & Terms: String అంటే characters row — ప్రతీ character కి 0 నుంచి మొదలయ్యే position (Index) ఉంటుంది ('PYTHON'[0] = P). Slice అంటే [start:end] తో ribbon లా మధ్యలో piece cut చేయడం.",
-      "Strings అనేవి Immutable — ఒకసారి print చేసిన paper లాగా, చేసిన తర్వాత అక్కడే edit చేస్తే error వస్తుంది, కాబట్టి ప్రతీ string method ఎప్పుడూ ఒక కొత్త string ని return చేస్తుంది!",
-      "మరో 4 చిన్న Terms గుర్తుంచుకోండి: Whitespace అంటే spaces, tabs, new lines ('  hi  ') · Escape sequence అంటే backslash shorthand (\\n అంటే new line) · Comment అంటే '#' తర్వాత రాసుకునే human note (Python ignore చేస్తుంది) · Code point అంటే Unicode text లోని ఒక్కో brick (len('AI') = 2)!",
-      "చివరగా Concatenation & f-strings: '+' తో texts అతకవచ్చు (రెండు ribbons glue చేసినట్టు), లేదా quote ముందు 'f' పెట్టి curly brackets లో variables & format specifiers ({price:.2f}) రాస్తే Python automatic గా numbers ని కూడా format చేసి print చేస్తుంది!",
-      "Analogy Limit: Shop assistant ఎప్పుడూ మీరు చెప్పింది రాసుకుంటారు కానీ మీరు తప్పు answer (ఉదాహరణకు age కి word) ఇచ్చారా అని check చెయ్యరు — ఆ checking Video 5 నుంచి మీరే చేయాలి!"
+      "మంచి learning habits మీకు నెలల సమయాన్ని ఆదా చేస్తాయి.",
+      "చాలా మంది కేవలం videos చూసి వదిలేసి, తర్వాత మర్చిపోతుంటారు.",
+      "అందుకే ఈ రోజు నిజంగా పనిచేసే ఒక study method తయారు చేసుకుందాం."
     ]
   },
   {
-    "id": "p03",
-    "no": 3,
-    "title": "Two Core Pictures: Input Pipeline & Slicing Cut Marks",
-    "te": "5-స్టెప్ ప్రోగ్రామ్ పైప్‌లైన్ & స్ట్రింగ్ స్లైసింగ్ కట్ మార్క్స్ చిత్రం",
-    "accent": "#2563EB",
-    "estSec": 180,
+    "id": "s03",
+    "sceneNo": 3,
+    "chapter": "Chapter 1 - Welcome and warm-up",
+    "kind": "TRY IT",
+    "title": "Warm-up 1",
+    "diagram": null,
+    "check": "",
+    "steps": [
+      {
+        "label": "QUESTION 03.1",
+        "type": "QUESTION",
+        "show": "Name two roles from Video 3",
+        "say": "Video three లో నుండి మూడు quick questions తో మొదలుపెడదాం. Question one. ఇక్కడ pause చేసి చెప్పండి. Video three లో విన్న two roles పేర్లు చెప్పండి."
+      },
+      {
+        "label": "ANSWER 03.2",
+        "type": "ANSWER",
+        "show": "For example: data analyst and AI engineer.",
+        "say": "ఉదాహరణకి, data analyst మరియు AI engineer."
+      }
+    ],
     "lines": [
-      "User తో మాట్లాడే ప్రతీ real program లో కనిపించే 5-step Pipeline picture ఇదే — దీన్ని ఎప్పుడూ మర్చిపోకండి:",
-      "Step 1 లో User keyboard మీద type చేస్తారు · Step 2 లో input() ఆ answer ని TEXT గా ఇస్తుంది · Step 3 లో int() లేదా float() దానిని Number గా మారుస్తుంది · Step 4 లో Calculate చేస్తాం · Step 5 లో f-string నీట్ గా sentence లో print చేస్తుంది!",
-      "ఇప్పుడు String Positions (Indexes) చూద్దాం: 'PYTHON' అనే 6-letter word లో ఎడమ నుంచి కుడికి 0, 1, 2, 3, 4, 5 indexes ఉంటాయి.",
-      "అలాగే కుడివైపు చివరి నుంచి వెనక్కి లెక్కపెట్టడానికి negative indexes ఉంటాయి: చివరి letter 'N' index -1, 'O' -2, 'H' -3, 'T' -4, 'Y' -5, మరియు మొదటి 'P' -6!",
-      "ఇక Slicing లో ఎందుకు ఎప్పుడూ END index వదిలేస్తారో పూర్తిగా అర్థమయ్యే ఒక super simple trick చూద్దాం: Cut Marks picture!",
-      "Characters కి పైన లేదా కింద కాదు, characters మధ్యలో 0, 1, 2, 3, 4, 5, 6 అని scissors cut marks ఉన్నాయని ఊహించుకోండి!",
-      "ఉదాహరణకు word[2:5] అంటే: cut mark 2 దగ్గర కట్ చేసి, cut mark 5 దగ్గర stop చేయండి — మధ్యలో మిగిలి ఉన్న characters T, H, O = 'THO'!",
-      "అందుకే end number 5 బయట ఉండిపోతుంది (cut ఆగిపోయే mark కాబట్టి!), మరియు slice లో ఎన్ని letters వస్తాయో ముందే చెప్పాలంటే simple గా 5 - 2 = 3 (end minus start)!",
-      "ఇప్పుడు 10 seconds pause చేసి predict చేయండి! ఇదే cut marks వాడి 'PYTHON' లో word[1:4] ఏమవుతుంది? Cut mark 1 నుంచి 4 మధ్యలో Y, T, H (4 - 1 = 3 letters) కాబట్టి answer 'YTH'!"
+      "Video three లో నుండి మూడు quick questions తో మొదలుపెడదాం. Question one. ఇక్కడ pause చేసి చెప్పండి. Video three లో విన్న two roles పేర్లు చెప్పండి.",
+      "ఉదాహరణకి, data analyst మరియు AI engineer."
     ]
   },
   {
-    "id": "p04",
-    "no": 4,
-    "title": "Live Lab 1: user_input.py, the '1020' Text Trap & EOFError",
-    "te": "లైవ్ ల్యాబ్ 1: input() టెక్స్ట్ ట్రాప్ ('10' + '20' = '1020') & EOFError",
-    "accent": "#1D4ED8",
-    "estSec": 310,
+    "id": "s04",
+    "sceneNo": 4,
+    "chapter": "Chapter 1 - Welcome and warm-up",
+    "kind": "TRY IT",
+    "title": "Warm-up 2",
+    "diagram": null,
+    "check": "",
+    "steps": [
+      {
+        "label": "QUESTION 04.1",
+        "type": "QUESTION",
+        "show": "Are the Lightcast numbers about India?",
+        "say": "Question two. ఇక్కడ pause చేసి చెప్పండి. Lightcast numbers India గురించా?"
+      },
+      {
+        "label": "ANSWER 04.2",
+        "type": "ANSWER",
+        "show": "No. They are about US job postings.",
+        "say": "Answer: కాదు, అవి US job postings కి సంబంధించిన numbers."
+      }
+    ],
     "lines": [
-      "Lab 1 కోసం terminal లో 'mkdir video-04-input-strings' మరియు 'cd video-04-input-strings' లోకి వెళ్లి Video 2 లా Python 3.14 .venv క్రియేట్ చేసి Open Folder + Select Interpreter చేయండి; file: 'user_input.py'.",
-      "Lines 1-6 టైప్ చేద్దాం: name = input('Enter your name: '), city = input('Enter your city: '), ఆపై Name, City, మరియు type(name) print చేస్తాం (typing 2x speed badge తో ఉంటుంది — run చేశాక terminal లోకి zoom చేసి click చేసి answers type చేయండి!).",
-      "Run చేయకముందే 8 seconds pause చేసి predict చేయండి: program wait చేస్తుంది కదా — ఆపై last line 'type(name)' screen మీద ఏం చూపిస్తుంది?",
-      "Real terminal output (presenter Asha మరియు Vijayawada టైప్ చేసి Enter నొక్కారు): Enter your name: Asha, Enter your city: Vijayawada, Name: Asha, City: Vijayawada, మరియు last line <class 'str'>!",
-      "గమనించండి: prompts screen మీదే ఉన్నాయి, మీరు type చేసిన answers పక్కనే కనిపిస్తున్నాయి! ఎప్పుడైనా program freeze అయినట్టు కనిపిస్తే అది మీ input కోసం wait చేస్తోంది అని అర్థం — మధ్యలో ఆపాలంటే Ctrl+C నొక్కండి.",
-      "6-Step Trace Table చూడండి: Step 1 లో Line 1 prompt చూపించి wait చేస్తుంది · Step 2 లో Asha టైప్ చేయగానే 'name -> \"Asha\"' tag అంటుకుంటుంది.",
-      "Steps 3-4 లో 'Enter your city: ' అడిగి Vijayawada చదివి 'city -> \"Vijayawada\"' tag అంటుకుంటుంది · Steps 5-6 లో values మరియు <class 'str'> print అవుతాయి!",
-      "ఇప్పుడు ప్రతీ Python beginner కనీసం ఒక్కసారైనా పడే famous trap చూద్దాం — కొత్త file 'add_text_numbers.py': a = input('Enter first number: '), b = input('Enter second number: '), print(a + b), print(type(a)).",
-      "10 seconds pause చేసి predict చేయండి! User 10 మరియు 20 అని type చేస్తే Python 30 ప్రింట్ చేస్తుందా లేక ఇంకేమైనా ప్రింట్ చేస్తుందా?",
-      "Real output చూడండి: 1020 మరియు <class 'str'>! 30 అస్సలు రాలేదు! ఎందుకంటే input() ఇచ్చిన '10' మరియు '20' రెండూ TEXT — text కి '+' పెడితే రెండూ glue లా అతుక్కుపోయి '1020' వస్తుంది (Python మీరు అడిగిందే చేసింది, మీరు అనుకున్నది కాదు!).",
-      "4-Step Trace & Table B చూడండి: '10' + '20' (str + str -> '1020'), 10 + 20 (int + int -> 30), int('10') + int('20') (30), '10' * 3 ('101010'), 'ab' * 3 ('ababab')!",
-      "చివరగా ఒక real error case: automated testing లో లాగా అసలు ఏ input ఇవ్వకుండానే input() run అయితే, input() final newline remove చేస్తుంది కానీ input లేనప్పుడు last line లో 'EOFError: EOF when reading a line' అని ఆగిపోతుంది."
+      "Question two. ఇక్కడ pause చేసి చెప్పండి. Lightcast numbers India గురించా?",
+      "Answer: కాదు, అవి US job postings కి సంబంధించిన numbers."
     ]
   },
   {
-    "id": "p05",
-    "no": 5,
-    "title": "Live Lab 2: Type Conversion, Cutting Decimals & ValueError",
-    "te": "లైవ్ ల్యాబ్ 2: int(), float(), str() కన్వర్షన్ & ValueError ట్రాప్స్",
-    "accent": "#0284C7",
-    "estSec": 320,
+    "id": "s05",
+    "sceneNo": 5,
+    "chapter": "Chapter 1 - Welcome and warm-up",
+    "kind": "TRY IT",
+    "title": "Warm-up 3",
+    "diagram": null,
+    "check": "",
+    "steps": [
+      {
+        "label": "QUESTION 05.1",
+        "type": "QUESTION",
+        "show": "Why do we check the source and date of a number?",
+        "say": "Question three. ఇక్కడ pause చేసి చెప్పండి. ఒక number యొక్క source మరియు date ఎందుకు check చేస్తాం?"
+      },
+      {
+        "label": "ANSWER 05.2",
+        "type": "ANSWER",
+        "show": "To check it ourselves and see how old it is.",
+        "say": "Answer: మనమే స్వయంగా check చేయడానికి, మరియు ఆ data ఎంత పాతదో తెలియడానికి."
+      }
+    ],
     "lines": [
-      "ఇప్పుడు Lab 2 — 'type_conversion.py': ముందు మూడు values తీసుకుని a = '20' ని x = int(a), b = '92.5' ని y = float(b), c = 100 ని z = str(c) గా మార్చి వాటి values & types print చేస్తున్నాం.",
-      "కింద మరో 4 special lines రాశాం: int(20.9), int(-20.9), float(7), మరియు int(float('20.5'))!",
-      "20 seconds pause చేసి ఆ చివరి 4 lines outputs ని predict చేయండి! ముఖ్యంగా int(20.9) మరియు int(-20.9) ఎంత ఇస్తాయో చాలా జాగ్రత్త!",
-      "Real outputs ఇవే: 20 <class 'int'>, 92.5 <class 'float'>, 100 <class 'str'>, మరియు ఆ చివరి 4 lines: 20, -20, 7.0, మరియు 20!",
-      "Trace చూడండి: int(20.9) 21 కి round చేయదు — decimal తర్వాత ఉన్నది మొత్తం కత్తిరించి 20 ఇస్తుంది! అలాగే int(-20.9) zero వైపుగా -20 ఇస్తుంది (Video 3 లో నేర్చుకున్న '//' కి భిన్నం!).",
-      "Line 15 లో float(7) 7.0 గా మారింది · మరియు Line 16 'int(float(\"20.5\"))' చూడండి: '20.5' ని ముందు float(20.5) గా మార్చి, ఆపై int(20.5) తో 20 తీసుకోవడం — మన main project లో ఈ pattern వాడతాం!",
-      "ఇప్పుడు 'add_numbers.py' లో a = int(input(...)), b = int(input(...)) రాసి 10 మరియు 20 ఇస్తే Total: 30 వచ్చింది! Line 1 ని inside-out చదవండి: ముందు input() text ఇస్తుంది, int() దానిని number చేస్తుంది, tag 'a' దానికి అంటుకుంటుంది.",
-      "అలాగే decimals కూడాలంటే 'add_decimals.py' లో float(input(...)) వాడి 10.5 మరియు 20.5 ఇస్తే real output Total: 31.0 వచ్చింది!",
-      "Planned Mistake 1A (Break It): add_numbers.py మళ్ళీ run చేసి second number దగ్గర 'twenty' అనే word టైప్ చేద్దాం.",
-      "Traceback last line చదవండి: ValueError: invalid literal for int() with base 10: 'twenty'! Quotes లో మనం టైప్ చేసిన 'twenty' చూపించి Python దాన్ని whole number చేయలేనని చెప్పింది.",
-      "Planned Mistake 1B (Sneakier one): మళ్ళీ run చేసి second number దగ్గర '20.5' type చేద్దాం — 20.5 నంబర్ లానే కనిపించినా మళ్ళీ ValueError: invalid literal for int() with base 10: '20.5' వచ్చింది!",
-      "int() decimal dot ఉన్న text ని తిరస్కరిస్తుంది! కాబట్టి user decimal ఇవ్వొచ్చనిపిస్తే float() లేదా int(float()) వాడండి — ముందుగా check చేయడం Video 5 లో, error ని catch చేసి friendly గా handle చేయడం Video 10 లో నేర్చుకుంటారు. [Fix]!"
+      "Question three. ఇక్కడ pause చేసి చెప్పండి. ఒక number యొక్క source మరియు date ఎందుకు check చేస్తాం?",
+      "Answer: మనమే స్వయంగా check చేయడానికి, మరియు ఆ data ఎంత పాతదో తెలియడానికి."
     ]
   },
   {
-    "id": "p06",
-    "no": 6,
-    "title": "Live Lab 3: Indexing, Slicing, String Methods & Immutability",
-    "te": "లైవ్ ల్యాబ్ 3: స్లైసింగ్, స్ట్రింగ్ మెథడ్స్ & స్ట్రింగ్స్ ఎందుకు మారవు (Immutable)",
-    "accent": "#0F766E",
-    "estSec": 330,
+    "id": "s06",
+    "sceneNo": 6,
+    "chapter": "Chapter 2 - Idea 1: Why watching is not enough",
+    "kind": "EXPLAIN",
+    "title": "Why: watching feels like learning",
+    "diagram": null,
+    "check": "I know feeling is not remembering.",
+    "steps": [
+      {
+        "label": "STEP 06.1",
+        "type": "STEP",
+        "show": "Watching feels like learning",
+        "say": "Video చూస్తున్నప్పుడు మనకు బాగా నేర్చుకున్నట్టు అనిపిస్తుంది."
+      },
+      {
+        "label": "STEP 06.2",
+        "type": "STEP",
+        "show": "But feeling is not remembering",
+        "say": "కానీ అలా అనిపించడం, నిజంగా గుర్తుండటం రెండూ ఒకటి కాదు."
+      },
+      {
+        "label": "STEP 06.3",
+        "type": "STEP",
+        "show": "Tests show what you really remember",
+        "say": "మనకు నిజంగా ఏం గుర్తుందో కేవలం small tests మాత్రమే చూపిస్తాయి."
+      }
+    ],
     "lines": [
-      "ఇప్పుడు Lab 3 — 'strings_lab.py' (word = 'PYTHON'): మొదట single indexes word[0], word[1], word[-1], ఆపై slices word[0:3], word[2:5], word[:3], word[3:], word[::-1], word[::2], మరియు len(word) run చేద్దాం.",
-      "20 seconds pause చేసి lines 7 నుంచి 13 దాకా output మన cut marks picture ఉపయోగించి paper మీద predict చేయండి!",
-      "Real output చూడండి: P, Y, N, PYT, THO, PYT, HON, NOHTYP (మొత్తం word reverse అయింది!), PTO (0, 2, 4 indexes మాత్రమే!), మరియు len = 6!",
-      "3 rules గుర్తుంచుకోండి: start వదిలేస్తే beginning నుంచి (:3 -> PYT) · end వదిలేస్తే చివరి వరకు (3: -> HON) · 3rd number step ('-1' వెనక్కి తిప్పి reverse చేస్తుంది, '2' ప్రతీ second character తీసుకుంటుంది); last index ఎప్పుడూ len - 1 (ఇక్కడ 5).",
-      "ఇప్పుడు 'string_methods.py': text = '  hello python  ' (రెండు చివరలా 2 spaces ఉన్నాయి; quotes స్పష్టంగా చూడటానికి మనం repr() వాడాం).",
-      "Real outputs చూడండి: repr(text) = '  hello python  ' · upper() -> '  HELLO PYTHON  ' · lower() -> '  hello python  ' · title() -> '  Hello Python  ' (ప్రతీ word first letter capital!).",
-      "strip() -> 'hello python' (రెండు చివరల extra spaces తీసేస్తుంది — user inputs కి ఇది gold!) · replace('python','AI') -> '  hello AI  ' · మరియు len(text) 16 (spaces ని కూడా కౌంట్ చేస్తుంది!), కానీ len(text.strip()) = 12!",
-      "Optional bonus 'string_extras.py' లో split(), join(), 'python' in clean, startswith(), count('l') -> 2, find('python') -> 6, మరియు కనిపించకపోతే find('java') -> -1 కూడా టెస్ట్ చేశాము.",
-      "Planned Mistake 2 (Break It - err_immutable.py): word = 'PYTHON' రాసి, Line 2 లో word[0] = 'J' అని direct గా మార్చడానికి try చేద్దాం.",
-      "Last line: TypeError: 'str' object does not support item assignment! ఎందుకంటే Strings Immutable — ఒక printed page మీద directly అక్షరం చెరిపి మార్చలేం, మార్చాలంటే కొత్త string తయారు చేసుకోవాలి!",
-      "దీని వల్లే జరిగే సాధారణ తప్పు 'immutable_methods.py' లో చూడండి: text = 'hello' రాసి Line 2 లో 'text.upper()' అని call చేసి Line 3 లో print(text) చేస్తే — ఇంకా 'hello' నే print అవుతుంది!",
-      "ఎందుకంటే upper() కొత్త 'HELLO' చేసింది కానీ మనం దానికి tag పెట్టక గాలిలో పారేశాం! Line 5 లో 'text = text.upper()' అని tag తిరిగి పెడితేనే [FIX] అయి 'HELLO' print అవుతుంది — ఎప్పుడూ method result ని save చేయండి!"
+      "Video చూస్తున్నప్పుడు మనకు బాగా నేర్చుకున్నట్టు అనిపిస్తుంది.",
+      "కానీ అలా అనిపించడం, నిజంగా గుర్తుండటం రెండూ ఒకటి కాదు.",
+      "మనకు నిజంగా ఏం గుర్తుందో కేవలం small tests మాత్రమే చూపిస్తాయి."
     ]
   },
   {
-    "id": "p07",
-    "no": 7,
-    "title": "Live Lab 4: Concatenation, f-Strings, Formatting & TypeError",
-    "te": "లైవ్ ల్యాబ్ 4: '+' జాయినింగ్ vs f-స్ట్రింగ్స్ ({:.1f}, {:,}) & TypeError",
-    "accent": "#2563EB",
-    "estSec": 230,
+    "id": "s07",
+    "sceneNo": 7,
+    "chapter": "Chapter 2 - Idea 1: Why watching is not enough",
+    "kind": "EXPLAIN",
+    "title": "What the research found",
+    "diagram": null,
+    "check": "I know the two best and two weakest methods.",
+    "steps": [
+      {
+        "label": "STEP 07.1",
+        "type": "STEP",
+        "show": "Researchers compared ten study methods",
+        "say": "Twenty thirteen లో Dunlosky మరియు ఇతర researchers కలిసి ten study methods ని compare చేశారు."
+      },
+      {
+        "label": "STEP 07.2",
+        "type": "STEP",
+        "show": "Best: practice testing and spaced practice",
+        "say": "అందులో అన్నిటికంటే ఎక్కువ ఉపయోగపడినవి practice testing మరియు spaced practice."
+      },
+      {
+        "label": "STEP 07.3",
+        "type": "STEP",
+        "show": "Weakest: rereading and highlighting",
+        "say": "అదే సమయంలో rereading మరియు highlighting చాలా తక్కువ help చేశాయి."
+      }
+    ],
     "lines": [
-      "ఇప్పుడు Lab 4 — 'concat_fstring.py': name = 'Asha', age = 19, percent = 72.456 తీసుకుని '+' concatenation, f-strings, format specifiers, అలాగే sep/end printing చూద్దాం.",
-      "10 seconds pause చేసి predict చేయండి! వీటిలో ఏ print lines f-strings వాడాయి మరియు Line 8 ('Total fees: Rs {1234567:,}') output ఎలా వస్తుంది?",
-      "Real outputs ఇవే: 'Name: Asha', 'Age: 19', 'Asha is 19 years old and scored 72.5%' (dot 1f తో 72.456 72.5 కి round అయ్యింది!), 'Total fees: Rs 1,234,567'!",
-      "Alignment కూడా చూడండి: {name:>10} 10 width లో right-align ('      Asha'), {name:<10} left-align ('Asha      '), {age:^7} center ('  19   ') · 'ab' * 3 = 'ababab'!",
-      "కింది 3 lines printing tricks: 'Line 1\\nLine 2' లో backslash n new line ఇస్తుంది · sep='' అంటే items మధ్య space తీసేసి 'Rs250' · end='...' next print ని అదే line లో 'Loading...done' అని కలిపేస్తుంది!",
-      "Format Specifier warning (Indian readers కోసం [E]): {1234567:,} international thousands grouping (1,234,567) ఇస్తుంది, Indian lakhs grouping (12,34,567) ఇవ్వదు!",
-      "Plus '+' తో number కలపాలంటే 'Age: ' + str(age) అని మనమే మార్చాలి; కానీ f-string లో curly brackets {age} పెడితే Python automatic గా convert చేస్తుంది కాబట్టే course అంతా f-strings వాడతాం!",
-      "Planned Mistake 3 (Break It - err_concat.py): age = 19 రాసి Line 2 లో print('Age: ' + age) run చేద్దాం.",
-      "Last line: TypeError: can only concatenate str (not 'int') to str! '+' రెండు texts కలపగలదు లేదా రెండు numbers కూడగలదు, కానీ text + number చేయలేదు. [Fix]: str(age) లేదా f'Age: {age}' వాడండి!"
+      "Twenty thirteen లో Dunlosky మరియు ఇతర researchers కలిసి ten study methods ని compare చేశారు.",
+      "అందులో అన్నిటికంటే ఎక్కువ ఉపయోగపడినవి practice testing మరియు spaced practice.",
+      "అదే సమయంలో rereading మరియు highlighting చాలా తక్కువ help చేశాయి."
     ]
   },
   {
-    "id": "p08",
-    "no": 8,
-    "title": "Live Lab 5: Student Card Program (20.5 -> 20 & 'nineteen' Error)",
-    "te": "లైవ్ ల్యాబ్ 5: స్టూడెంట్ కార్డ్ ప్రాజెక్ట్ (.title, .strip, 20.5 రన్ & Break It 4)",
-    "accent": "#1D4ED8",
-    "estSec": 240,
+    "id": "s08",
+    "sceneNo": 8,
+    "chapter": "Chapter 2 - Idea 1: Why watching is not enough",
+    "kind": "EXPLAIN",
+    "title": "Three words",
+    "diagram": null,
+    "check": "I can define the three words.",
+    "steps": [
+      {
+        "label": "STEP 08.1",
+        "type": "STEP",
+        "show": "Practice testing: quiz yourself",
+        "say": "Practice testing అంటే notes చూడకుండా మిమ్మల్ని మీరు quiz చేసుకోవడం."
+      },
+      {
+        "label": "STEP 08.2",
+        "type": "STEP",
+        "show": "Spaced practice: spread it over days",
+        "say": "Spaced practice అంటే ఒకేసారి కాకుండా practice ని చాలా రోజులకు పంచడం."
+      },
+      {
+        "label": "STEP 08.3",
+        "type": "STEP",
+        "show": "Rereading: reading the same thing again",
+        "say": "Rereading అంటే చదివిన విషయాన్నే ఊరికే మళ్లీ మళ్లీ చదవడం."
+      }
+    ],
     "lines": [
-      "ఇప్పుడు Lab 5 — Video 4 యొక్క main project 'student_card.py': పైన '#' తో human note comment రాసి, 3 blocks లో టైప్ చేద్దాం — ముందు 3 questions (name, age_text, percent_text), ఆపై conversions, చివర card print.",
-      "Lines 6-8: age = int(float(age_text)), percent = float(percent_text), clean_name = name.strip().",
-      "10 seconds pause చేసి predict చేయండి: user name ని ముందు వెనుక spaces మరియు small letters లో ('  ravi kumar  ') టైప్ చేస్తే Line 12 ({clean_name.title()}) ఏం print చేస్తుంది?",
-      "Normal run real output ('  ravi kumar  ', 19, 72.456): --- STUDENT CARD --- Name: Ravi Kumar, Age: 19, Percentage: 72.5%, Initial: R, మరియు Name length: 10 characters!",
-      "ఇప్పుడు '20.5' Run (asha rao, 20.5, 88): గమనించండి program అస్సలు crash అవ్వలేదు! int(float('20.5')) ముందు 20.5 float చేసి తర్వాత 20 గా cut చేసింది -> Name: Asha Rao, Age: 20, Percentage: 88.0%, Initial: A, Name length: 8!",
-      "Trace Table (first run): Lines 2-4 అన్నీ TEXT లా చదివి 3 tags ఇస్తాయి · Line 6 int(float('19')) -> 19 · Line 7 72.456 · Line 8 clean_name -> 'ravi kumar' (10 chars) · Line 12 .title() 'Ravi Kumar' చేస్తుంది · Line 14 .1f 72.5% చేస్తుంది · Line 15 clean_name[0].upper() 'R' ఇస్తుంది!",
-      "Planned Mistake 4 (Break It): student_card.py మళ్ళీ run చేసి 'ravi', age దగ్గర word 'nineteen', ఆపై '70' type చేద్దాం.",
-      "Traceback last line (Line 6 దగ్గర): ValueError: could not convert string to float: 'nineteen' — మన code user మంచిగా numbers ఇస్తారనే నమ్మకం మీదే నడుస్తుంది కాబట్టి percentage దగ్గరకు వెళ్ళకముందే stop అయింది! Video 5 (if) & Video 10 (try/except) లో దీన్ని friendly గా fix చేయడం నేర్చుకుంటారు!"
+      "Practice testing అంటే notes చూడకుండా మిమ్మల్ని మీరు quiz చేసుకోవడం.",
+      "Spaced practice అంటే ఒకేసారి కాకుండా practice ని చాలా రోజులకు పంచడం.",
+      "Rereading అంటే చదివిన విషయాన్నే ఊరికే మళ్లీ మళ్లీ చదవడం."
     ]
   },
   {
-    "id": "p09",
-    "no": 9,
-    "title": "Advanced Habits (eval Security, round, isdigit) & Tier 1–2 Practice",
-    "te": "అడ్వాన్స్‌డ్ అలవాట్లు (eval జాగ్రత్త, round/isdigit ట్రాప్స్) & టైర్ 1–2 ప్రాక్టీస్",
-    "accent": "#6D28D9",
-    "estSec": 230,
+    "id": "s09",
+    "sceneNo": 9,
+    "chapter": "Chapter 2 - Idea 1: Why watching is not enough",
+    "kind": "EXPLAIN",
+    "title": "Why rereading fools us",
+    "diagram": null,
+    "check": "I know why rereading fools us.",
+    "steps": [
+      {
+        "label": "STEP 09.1",
+        "type": "STEP",
+        "show": "Rereading feels easy",
+        "say": "Rereading చాలా easy గా, smooth గా సాగిపోతున్నట్టు అనిపిస్తుంది."
+      },
+      {
+        "label": "STEP 09.2",
+        "type": "STEP",
+        "show": "The easy feeling hides gaps",
+        "say": "ఆ easy feeling మీ memory లో ఉన్న gaps ని కనిపించకుండా దాచేస్తుంది."
+      },
+      {
+        "label": "STEP 09.3",
+        "type": "STEP",
+        "show": "Testing shows the real gaps",
+        "say": "కానీ testing అసలైన gaps ని బయటపెడుతుంది, అప్పుడే మనం వాటిని సరిచేసుకోగలం."
+      }
+    ],
     "lines": [
-      "ఇప్పుడు Violet [ADVANCED] Slide — 'Habits that stop bugs before they start' మరియు advanced_traps.py యొక్క real output (అందులోని try block Video 10 లో వస్తుంది, ప్రస్తుతానికి results చదవండి):",
-      "Habit 1: raw text కి age_text అని, converted number కి age అని వేర్వేరు names పెట్టండి — ఎప్పటికీ confuse అవ్వరు · Habit 2: ఎప్పుడూ ముందు strip(), ఆపై convert!",
-      "Habit 3: int(20.9) = 20, int(-20.9) = -20 (cut మాత్రమే); కానీ round() halves మీద EVEN neighbour కి వెళుతుంది! Real output: round(20.5) = 20, round(21.5) = 22, మరియు round(22.5) = 22! (Money rounding కి తర్వాత better tool నేర్చుకుంటాం.)",
-      "Habit 4: digits check చేయడానికి isdigit() మీద ఆధారపడకండి — '20.5'.isdigit() & '-5'.isdigit() False ఇస్తాయి, కానీ superscript '²'.isdigit() True ఇచ్చి int('²') దగ్గర ValueError తో crash చేస్తుంది! Real fix: Videos 5 (if) + 10 (try).",
-      "Habit 5 & Code points: bool('False') output True! ఎందుకంటే empty కాని ఏ string అయినా True · అలాగే len('नमस्ते') = 6 మరియు len('తెలుగు') = 6 (characters combined గా కనిపించినా len Unicode code points లెక్కపెడుతుంది!).",
-      "IMPORTANT SECURITY RULE [K]/[S]: user type చేసిన text ని ఎట్టి పరిస్థితుల్లోనూ 'eval()' అనే function కి ఇవ్వకండి — ఎందుకంటే user type చేసిన ఏ harmful code నైనా అది run చేసేస్తుంది!",
-      "ఇవే Video 4 లోని 10 Main Traps recap: input() always str · '10'+'20'='1020' · int('20.5') fails · int() cuts vs round() even · index 0..len-1 · slice end left out · immutable strings (text.upper() alone lost!) · 'Age: '+19 error · bool('False') True · never eval()!",
-      "Practice Tier 1 Walkthrough: 'ARTIFICIAL' (indexes 0..9) లో word[3:7] cut marks 3 నుంచి 7 వరకు I, F, I, C = 'IFIC'! Tier 1A answers: str, int, float, str, '55' (str), 10 (int), '555' (str), 6 (int); Tier 1B: A, L, ART, IFIC, CIAL, ATFCA, LAI (word[::-1] 'LAICIFITRA' లో మొదటి 3!); Tier 1C: litres = float(input('Litres: ')).",
-      "Tier 2 Fading Example: '  data science  '.strip().title() -> ముందు strip 'data science', ఆపై title 'Data Science' · Q1 'Python', Q2 2, Q3 'AIAIAI!', Q4 'gin', Q5 'eer', Q6 '3.14', Q7 '2,500,000', Q8 'abc', Q9 '105', Q10 15!"
+      "Rereading చాలా easy గా, smooth గా సాగిపోతున్నట్టు అనిపిస్తుంది.",
+      "ఆ easy feeling మీ memory లో ఉన్న gaps ని కనిపించకుండా దాచేస్తుంది.",
+      "కానీ testing అసలైన gaps ని బయటపెడుతుంది, అప్పుడే మనం వాటిని సరిచేసుకోగలం."
     ]
   },
   {
-    "id": "p10",
-    "no": 10,
-    "title": "Tier 3 Shop Bill, Error Table A, Interview Q&A & 8-Q Quiz",
-    "te": "టైర్ 3 బిల్లు ప్రాజెక్ట్, ఎర్రర్ టేబుల్ A, ఇంటర్వ్యూ ప్రశ్నలు & 8-క్విజ్",
-    "accent": "#6D28D9",
-    "estSec": 230,
+    "id": "s10",
+    "sceneNo": 10,
+    "chapter": "Chapter 2 - Idea 1: Why watching is not enough",
+    "kind": "TRY IT",
+    "title": "Try it: which is better?",
+    "diagram": null,
+    "check": "",
+    "steps": [
+      {
+        "label": "QUESTION 10.1",
+        "type": "QUESTION",
+        "show": "Which helps more: rereading or testing yourself?",
+        "say": "ఇప్పుడు మీరు try చేయండి. ఇక్కడ pause చేసి చెప్పండి. Rereading ఎక్కువ help చేస్తుందా, లేక మిమ్మల్ని మీరు test చేసుకోవడమా?"
+      },
+      {
+        "label": "ANSWER 10.2",
+        "type": "ANSWER",
+        "show": "Testing yourself.",
+        "say": "Answer: మిమ్మల్ని మీరు test చేసుకోవడం."
+      }
+    ],
     "lines": [
-      "Tier 3 Challenge — 'shop_bill_input.py' (Videos 3 arithmetic + Video 4 input/formatting కలిపి): customer, price, quantity, gst_percent అడిగి neat bill ప్రింట్ చేయడం.",
-      "Typed test ('  sunita devi ', 249.5, 3, 18) real output: Customer: Sunita Devi, Subtotal: Rs 748.50, GST: Rs 134.73, Total: Rs 883.23 (2 decimals & thousands commas తో)! Extra challenge (3.0 crash కాకుండా): quantity = int(float(input('Quantity: ')))!",
-      "Table A — Real Errors Appendix (మొత్తం 6 error lines recap): ValueError 3 రకాలు ('twenty' non-int, '20.5' decimal text for int, 'nineteen' non-number float) · TypeError 2 రకాలు (word[0]='J' immutable & 'Age: '+age text+int) · EOFError (no input line).",
-      "Exam & Interview Timing Tips (coaching suggestion): Slicing దగ్గర ప్రతీ letter కింద index & మధ్యలో cut marks రాసి end - start = length లెక్కించండి (20-30s); Method chain లో ఒక్కో step result రాయండి; ముఖ్యంగా ప్రతీ value ని 'ఇది text ఆ లేక number ఆ?' అని అడిగితే 90% traps పోతాయి!",
-      "8 Model Interview Q&As (30-second format): (1) input() ఎప్పుడూ string ఇస్తుంది · (2) '10'+'20' రెండు strings కాబట్టి '+' వాటిని join చేసి '1020' ఇస్తుంది · (3) int('20.5') ValueError ఇస్తుంది, int(float('20.5')) 20 ఇస్తుంది.",
-      "(4) word[::-1] string reverse చేస్తుంది · (5) 'PYTHON'[2:5] -> 'THO' (end index 5 left out) · (6) Strings immutable కావు (TypeError, methods కొత్త string ఇస్తాయి) · (7) f-strings auto-convert, '+' కి str() కావాలి · (8) strip() రెండు వైపుల whitespace తీసి కొత్త string ఇస్తుంది.",
-      "ఇక 8-Question Quiz చెక్ చేసుకోండి: Q1 input() return type? Option C str · Q2 '10'+'20'? Option B '1020' · Q3 int('20.5')? Option C raises ValueError · Q4 int(-20.9)? Option B -20 (decimals cut!).",
-      "Q5 'PYTHON'[2:5]? THO · Q6 word[::-1]? word reversed · Q7 word[0]='J'? TypeError (strings can't change in place) · Q8 safest sentence format? Option B f'Age: {age}'!"
+      "ఇప్పుడు మీరు try చేయండి. ఇక్కడ pause చేసి చెప్పండి. Rereading ఎక్కువ help చేస్తుందా, లేక మిమ్మల్ని మీరు test చేసుకోవడమా?",
+      "Answer: మిమ్మల్ని మీరు test చేసుకోవడం."
     ]
   },
   {
-    "id": "p11",
-    "no": 11,
-    "title": "One-Page Cheat Sheet, Self-Audit, Spaced Review & Video 5 Teaser",
-    "te": "వన్-పేజ్ చీట్ షీట్, హోంవర్క్, స్పేస్డ్ రివ్యూ & వీడియో 5 టీజర్",
-    "accent": "#15803D",
-    "estSec": 160,
+    "id": "s11",
+    "sceneNo": 11,
+    "chapter": "Chapter 2 - Idea 1: Why watching is not enough",
+    "kind": "TRY IT",
+    "title": "Try it: why rereading feels good",
+    "diagram": null,
+    "check": "",
+    "steps": [
+      {
+        "label": "QUESTION 11.1",
+        "type": "QUESTION",
+        "show": "Why does rereading feel good but help less?",
+        "say": "Next question. ఇక్కడ pause చేసి చెప్పండి. Rereading బాగా అనిపిస్తుంది, కానీ ఎందుకు తక్కువ help చేస్తుంది?"
+      },
+      {
+        "label": "ANSWER 11.2",
+        "type": "ANSWER",
+        "show": "It feels easy but hides what you forgot.",
+        "say": "Answer: అది easy గా అనిపిస్తుంది, కానీ మీరు మర్చిపోయిన విషయాన్ని దాచేస్తుంది."
+      }
+    ],
     "lines": [
-      "సరే, Video 4 లో నేర్చుకున్నదంతా ఒక One-Page Cheat Sheet లో final గా చూసుకుందాం!",
-      "Pipeline: input('prompt') ఎప్పుడూ text ఇస్తుంది -> convert: int(text), float(text), str(value) -> safe whole number from '20.5': int(float(text)) (int cuts decimals) -> calculate -> f-string!",
-      "Indexing & Slicing: index 0 నుంచి (-1 చివరిది), [start:end] లో end వదిలేస్తుంది, [::-1] reverse, [::2] ప్రతీ second char; methods (upper, lower, title, strip, replace) కొత్త strings return చేస్తాయి, len() characters count చేస్తుంది!",
-      "Formatting & Errors: '+' తో text+text మాత్రమే, better f'{x:.2f}' / '{x:,}' / '{s:>10}' / sep / end / \\n; ValueError, TypeError, EOFError వస్తే last line ముందు చదవండి — మరియు user text ని అస్సలు eval() కి ఇవ్వకండి!",
-      "ఈ రోజు మీ Homework: Tier 1, Tier 2, Tier 3 (shop_bill_input.py) పూర్తి చేసి, student_card.py ని 20.5 decimal age తో సహా రకరకాల answers ఇచ్చి run చేయండి (Light Modern, 24 px editor / 22 px terminal, typing దగ్గర terminal zoom చేయండి!).",
-      "Self-Audit Note: Video 4 files అన్నీ Linux Python 3.14.6, 3.13.14, 3.12.3 మీద interactive pseudo-terminal లోనూ (3.13/3.14 లో terminal error text colour లో ఉండొచ్చు; 3.12 లో 5 error messages లో extra ^ line ఉంటుంది), మన Windows Python 3.13.7 లోనూ run చేసి verify చేశాము; input/int/float/str docs 28 Nov 2026 న check చేశాము.",
-      "Day 1, Day 7, మరియు Day 30 న నోట్స్ చూడకుండా ఈ 5 questions review చేయండి: (1) input() ఎప్పుడూ ఏం return చేస్తుంది? (2) '20.5' ని safe గా int 20 చేసే line రాయండి.",
-      "(3) Cut marks వాడి 'PYTHON'[1:4] slice చేయండి, (4) text.upper() ఒక్కటే ఎందుకు ఏం మార్చదు? (5) print('Age: ' + str(age)) ని f-string గా తిరిగి రాయండి.",
-      "Next — Video 5 లో మీ programs సొంతంగా decisions తీసుకోవడం నేర్చుకుంటాయి: 'Conditions: if, elif and else' — అక్కడ కలుద్దాం, చూసినందుకు చాలా ధన్యవాదాలు!"
+      "Next question. ఇక్కడ pause చేసి చెప్పండి. Rereading బాగా అనిపిస్తుంది, కానీ ఎందుకు తక్కువ help చేస్తుంది?",
+      "Answer: అది easy గా అనిపిస్తుంది, కానీ మీరు మర్చిపోయిన విషయాన్ని దాచేస్తుంది."
+    ]
+  },
+  {
+    "id": "s12",
+    "sceneNo": 12,
+    "chapter": "Chapter 2 - Idea 1: Why watching is not enough",
+    "kind": "RECAP",
+    "title": "Recap: watching is not enough",
+    "diagram": null,
+    "check": "I can explain why watching alone is not enough.",
+    "steps": [
+      {
+        "label": "STEP 12.1",
+        "type": "STEP",
+        "show": "Test yourself; do not only reread",
+        "say": "Recap: కేవలం చూడటం సరిపోదు, మిమ్మల్ని మీరు test చేసుకోండి మరియు practice ని రోజులకు పంచండి."
+      }
+    ],
+    "lines": [
+      "Recap: కేవలం చూడటం సరిపోదు, మిమ్మల్ని మీరు test చేసుకోండి మరియు practice ని రోజులకు పంచండి."
+    ]
+  },
+  {
+    "id": "s13",
+    "sceneNo": 13,
+    "chapter": "Chapter 3 - Idea 2: Test yourself",
+    "kind": "EXPLAIN",
+    "title": "Test 1: close and answer",
+    "diagram": null,
+    "check": "I can run my first test.",
+    "steps": [
+      {
+        "label": "STEP 13.1",
+        "type": "STEP",
+        "show": "Finish the video, then close it",
+        "say": "మొదటి పద్ధతి: video పూర్తయ్యాక దాన్ని close చేయండి."
+      },
+      {
+        "label": "STEP 13.2",
+        "type": "STEP",
+        "show": "Write what you remember on paper",
+        "say": "మీకు గుర్తున్న విషయాలను చూడకుండా paper మీద రాయండి."
+      },
+      {
+        "label": "STEP 13.3",
+        "type": "STEP",
+        "show": "Then check against the video",
+        "say": "ఆ తర్వాత video చూసి మీరు రాసింది సరైనదేనా అని check చేసుకోండి."
+      }
+    ],
+    "lines": [
+      "మొదటి పద్ధతి: video పూర్తయ్యాక దాన్ని close చేయండి.",
+      "మీకు గుర్తున్న విషయాలను చూడకుండా paper మీద రాయండి.",
+      "ఆ తర్వాత video చూసి మీరు రాసింది సరైనదేనా అని check చేసుకోండి."
+    ]
+  },
+  {
+    "id": "s14",
+    "sceneNo": 14,
+    "chapter": "Chapter 3 - Idea 2: Test yourself",
+    "kind": "EXPLAIN",
+    "title": "Test 2: the try-it cards",
+    "diagram": null,
+    "check": "I know try-it cards are tests.",
+    "steps": [
+      {
+        "label": "STEP 14.1",
+        "type": "STEP",
+        "show": "Try-it cards are small tests",
+        "say": "రెండో పద్ధతి: ఈ videos లో వచ్చే Try-it cards ఒక చిన్న test లాంటివి."
+      },
+      {
+        "label": "STEP 14.2",
+        "type": "STEP",
+        "show": "Answer before pressing Show Answer",
+        "say": "Show Answer నొక్కే ముందే తప్పకుండా మీ answer ఆలోచించి చెప్పండి."
+      },
+      {
+        "label": "STEP 14.3",
+        "type": "STEP",
+        "show": "A wrong answer is useful",
+        "say": "తప్పు answer వచ్చినా పర్వాలేదు, ఎక్కడ gap ఉందో అదే చూపిస్తుంది."
+      }
+    ],
+    "lines": [
+      "రెండో పద్ధతి: ఈ videos లో వచ్చే Try-it cards ఒక చిన్న test లాంటివి.",
+      "Show Answer నొక్కే ముందే తప్పకుండా మీ answer ఆలోచించి చెప్పండి.",
+      "తప్పు answer వచ్చినా పర్వాలేదు, ఎక్కడ gap ఉందో అదే చూపిస్తుంది."
+    ]
+  },
+  {
+    "id": "s15",
+    "sceneNo": 15,
+    "chapter": "Chapter 3 - Idea 2: Test yourself",
+    "kind": "EXPLAIN",
+    "title": "Test 3: retype from memory",
+    "diagram": null,
+    "check": "I know how to retype from memory.",
+    "steps": [
+      {
+        "label": "STEP 15.1",
+        "type": "STEP",
+        "show": "Later, you will type code yourself",
+        "say": "తర్వాతి videos లో మీరే స్వయంగా code type చేస్తారు."
+      },
+      {
+        "label": "STEP 15.2",
+        "type": "STEP",
+        "show": "Retype it from a blank file",
+        "say": "అప్పుడు చూడకుండా ఒక blank file లో మళ్లీ మొదటి నుండి type చేసి చూడండి."
+      },
+      {
+        "label": "STEP 15.3",
+        "type": "STEP",
+        "show": "Then compare with the original",
+        "say": "చివరగా మీరు రాసినదాన్ని original code తో పోల్చి చూడండి."
+      }
+    ],
+    "lines": [
+      "తర్వాతి videos లో మీరే స్వయంగా code type చేస్తారు.",
+      "అప్పుడు చూడకుండా ఒక blank file లో మళ్లీ మొదటి నుండి type చేసి చూడండి.",
+      "చివరగా మీరు రాసినదాన్ని original code తో పోల్చి చూడండి."
+    ]
+  },
+  {
+    "id": "s16",
+    "sceneNo": 16,
+    "chapter": "Chapter 3 - Idea 2: Test yourself",
+    "kind": "EXPLAIN",
+    "title": "Test 4: trace by hand",
+    "diagram": null,
+    "check": "I know what tracing means.",
+    "steps": [
+      {
+        "label": "STEP 16.1",
+        "type": "STEP",
+        "show": "Trace: what a program does, step by step",
+        "say": "Trace అంటే ఒక program step by step ఏం చేస్తుందో మీరే రాయడం."
+      },
+      {
+        "label": "STEP 16.2",
+        "type": "STEP",
+        "show": "Use a table, one row per step",
+        "say": "ప్రతి step కి ఒక row ఉండేలా చిన్న table వేసి రాయండి."
+      },
+      {
+        "label": "STEP 16.3",
+        "type": "STEP",
+        "show": "Compare with the table in the video",
+        "say": "తర్వాత video లో చూపించిన table తో మీ table ని compare చేయండి."
+      }
+    ],
+    "lines": [
+      "Trace అంటే ఒక program step by step ఏం చేస్తుందో మీరే రాయడం.",
+      "ప్రతి step కి ఒక row ఉండేలా చిన్న table వేసి రాయండి.",
+      "తర్వాత video లో చూపించిన table తో మీ table ని compare చేయండి."
+    ]
+  },
+  {
+    "id": "s17",
+    "sceneNo": 17,
+    "chapter": "Chapter 3 - Idea 2: Test yourself",
+    "kind": "EXPLAIN",
+    "title": "Test 5: teach it back",
+    "diagram": null,
+    "check": "I know how to teach it back.",
+    "steps": [
+      {
+        "label": "STEP 17.1",
+        "type": "STEP",
+        "show": "Explain the video to a friend",
+        "say": "ఐదో పద్ధతి: నేర్చుకున్న video ని మీ friend కి, లేదా మీకు మీరే explain చేయండి."
+      },
+      {
+        "label": "STEP 17.2",
+        "type": "STEP",
+        "show": "Use your own words",
+        "say": "Video లో ఉన్న మాటల్లా కాకుండా, మీ సొంత మాటల్లో చెప్పండి."
+      },
+      {
+        "label": "STEP 17.3",
+        "type": "STEP",
+        "show": "Where you get stuck is what to review",
+        "say": "చెప్పేటప్పుడు ఎక్కడ ఆగిపోతారో, సరిగ్గా ఆ భాగాన్నే మళ్లీ review చేయాలి."
+      }
+    ],
+    "lines": [
+      "ఐదో పద్ధతి: నేర్చుకున్న video ని మీ friend కి, లేదా మీకు మీరే explain చేయండి.",
+      "Video లో ఉన్న మాటల్లా కాకుండా, మీ సొంత మాటల్లో చెప్పండి.",
+      "చెప్పేటప్పుడు ఎక్కడ ఆగిపోతారో, సరిగ్గా ఆ భాగాన్నే మళ్లీ review చేయాలి."
+    ]
+  },
+  {
+    "id": "s18",
+    "sceneNo": 18,
+    "chapter": "Chapter 3 - Idea 2: Test yourself",
+    "kind": "TRY IT",
+    "title": "Try it: remember Video 3",
+    "diagram": null,
+    "check": "",
+    "steps": [
+      {
+        "label": "QUESTION 18.1",
+        "type": "QUESTION",
+        "show": "Close the video. Write three things from Video 3.",
+        "say": "ఇప్పుడు మీరు try చేయండి. ఇక్కడ pause చేసి, Video three నుండి మీకు గుర్తున్న three things paper మీద రాయండి."
+      },
+      {
+        "label": "ANSWER 18.2",
+        "type": "ANSWER",
+        "show": "For example: four roles, check the source, projects as proof.",
+        "say": "ఉదాహరణకి: four roles, ఎప్పుడూ source మరియు date check చేయడం, మరియు projects ఏ మన proof."
+      }
+    ],
+    "lines": [
+      "ఇప్పుడు మీరు try చేయండి. ఇక్కడ pause చేసి, Video three నుండి మీకు గుర్తున్న three things paper మీద రాయండి.",
+      "ఉదాహరణకి: four roles, ఎప్పుడూ source మరియు date check చేయడం, మరియు projects ఏ మన proof."
+    ]
+  },
+  {
+    "id": "s19",
+    "sceneNo": 19,
+    "chapter": "Chapter 3 - Idea 2: Test yourself",
+    "kind": "TRY IT",
+    "title": "Try it: make a question",
+    "diagram": null,
+    "check": "",
+    "steps": [
+      {
+        "label": "QUESTION 19.1",
+        "type": "QUESTION",
+        "show": "Make one question from today's video",
+        "say": "Next question. ఇక్కడ pause చేసి, ఈ రోజు video నుండి మీరే ఒక question తయారు చేయండి."
+      },
+      {
+        "label": "ANSWER 19.2",
+        "type": "ANSWER",
+        "show": "For example: Which two methods help most?",
+        "say": "ఉదాహరణకి: ఏ two study methods ఎక్కువ help చేస్తాయి?"
+      }
+    ],
+    "lines": [
+      "Next question. ఇక్కడ pause చేసి, ఈ రోజు video నుండి మీరే ఒక question తయారు చేయండి.",
+      "ఉదాహరణకి: ఏ two study methods ఎక్కువ help చేస్తాయి?"
+    ]
+  },
+  {
+    "id": "s20",
+    "sceneNo": 20,
+    "chapter": "Chapter 3 - Idea 2: Test yourself",
+    "kind": "RECAP",
+    "title": "Recap: test yourself",
+    "diagram": null,
+    "check": "I can name five ways to test myself.",
+    "steps": [
+      {
+        "label": "STEP 20.1",
+        "type": "STEP",
+        "show": "Five ways to test yourself",
+        "say": "Recap: Close చేసి answer రాయడం, Try-it cards, retyping, hand-tracing, మరియు teach-back — ఈ five ways తో మిమ్మల్ని మీరు test చేసుకోండి."
+      }
+    ],
+    "lines": [
+      "Recap: Close చేసి answer రాయడం, Try-it cards, retyping, hand-tracing, మరియు teach-back — ఈ five ways తో మిమ్మల్ని మీరు test చేసుకోండి."
+    ]
+  },
+  {
+    "id": "s21",
+    "sceneNo": 21,
+    "chapter": "Chapter 4 - Idea 3: Spaced review",
+    "kind": "EXPLAIN",
+    "title": "Why spacing works",
+    "diagram": null,
+    "check": "I know why spacing works.",
+    "steps": [
+      {
+        "label": "STEP 21.1",
+        "type": "STEP",
+        "show": "Forgetting is normal",
+        "say": "మనం చదివినది కొంత మర్చిపోవడం అనేది సహజం."
+      },
+      {
+        "label": "STEP 21.2",
+        "type": "STEP",
+        "show": "Review just before you forget",
+        "say": "పూర్తిగా మర్చిపోకముందే ఒకసారి review చేస్తే ఆ memory ఇంకా బలపడుతుంది."
+      },
+      {
+        "label": "STEP 21.3",
+        "type": "STEP",
+        "show": "Spread practice over many days",
+        "say": "అందుకే practice ని ఒకే రోజులో కాకుండా చాలా రోజులకు పంచాలి."
+      }
+    ],
+    "lines": [
+      "మనం చదివినది కొంత మర్చిపోవడం అనేది సహజం.",
+      "పూర్తిగా మర్చిపోకముందే ఒకసారి review చేస్తే ఆ memory ఇంకా బలపడుతుంది.",
+      "అందుకే practice ని ఒకే రోజులో కాకుండా చాలా రోజులకు పంచాలి."
+    ]
+  },
+  {
+    "id": "s22",
+    "sceneNo": 22,
+    "chapter": "Chapter 4 - Idea 3: Spaced review",
+    "kind": "EXPLAIN",
+    "title": "The review dates",
+    "diagram": null,
+    "check": "I know the three review dates.",
+    "steps": [
+      {
+        "label": "STEP 22.1",
+        "type": "STEP",
+        "show": "Review after 1 day",
+        "say": "మొదటి review one day తర్వాత చేయండి."
+      },
+      {
+        "label": "STEP 22.2",
+        "type": "STEP",
+        "show": "Review again after 1 week",
+        "say": "రెండో review one week తర్వాత చేయండి."
+      },
+      {
+        "label": "STEP 22.3",
+        "type": "STEP",
+        "show": "And once more after 1 month",
+        "say": "మూడో review one month తర్వాత చేయండి — ఈ dates నా సూచన మాత్రమే."
+      }
+    ],
+    "lines": [
+      "మొదటి review one day తర్వాత చేయండి.",
+      "రెండో review one week తర్వాత చేయండి.",
+      "మూడో review one month తర్వాత చేయండి — ఈ dates నా సూచన మాత్రమే."
+    ]
+  },
+  {
+    "id": "s23",
+    "sceneNo": 23,
+    "chapter": "Chapter 4 - Idea 3: Spaced review",
+    "kind": "EXPLAIN",
+    "title": "A 10-minute review",
+    "diagram": null,
+    "check": "I can do a ten minute review.",
+    "steps": [
+      {
+        "label": "STEP 23.1",
+        "type": "STEP",
+        "show": "Read your questions, not your notes",
+        "say": "Review సమయంలో మొదట notes కాదు, మీరు రాసుకున్న questions మాత్రమే చదవండి."
+      },
+      {
+        "label": "STEP 23.2",
+        "type": "STEP",
+        "show": "Answer from memory",
+        "say": "చూడకుండా మీ memory నుండే paper మీద లేదా పైకి answer చెప్పండి."
+      },
+      {
+        "label": "STEP 23.3",
+        "type": "STEP",
+        "show": "Mark the ones you missed",
+        "say": "మర్చిపోయిన వాటిని mark చేసి, త్వరలోనే మళ్లీ ఒకసారి చూడండి."
+      }
+    ],
+    "lines": [
+      "Review సమయంలో మొదట notes కాదు, మీరు రాసుకున్న questions మాత్రమే చదవండి.",
+      "చూడకుండా మీ memory నుండే paper మీద లేదా పైకి answer చెప్పండి.",
+      "మర్చిపోయిన వాటిని mark చేసి, త్వరలోనే మళ్లీ ఒకసారి చూడండి."
+    ]
+  },
+  {
+    "id": "s24",
+    "sceneNo": 24,
+    "chapter": "Chapter 4 - Idea 3: Spaced review",
+    "kind": "EXPLAIN",
+    "title": "A review calendar",
+    "diagram": null,
+    "check": "I can make a review calendar.",
+    "steps": [
+      {
+        "label": "STEP 24.1",
+        "type": "STEP",
+        "show": "Write the three dates in your notebook",
+        "say": "మీ notebook లో ఆ three review dates ని వెంటనే రాసి పెట్టుకోండి."
+      },
+      {
+        "label": "STEP 24.2",
+        "type": "STEP",
+        "show": "Set a reminder on your phone",
+        "say": "మర్చిపోకుండా phone లో చిన్న reminder పెట్టుకోండి."
+      },
+      {
+        "label": "STEP 24.3",
+        "type": "STEP",
+        "show": "Tick each review when done",
+        "say": "ప్రతి review పూర్తయ్యాక దాని పక్కన tick పెట్టండి."
+      }
+    ],
+    "lines": [
+      "మీ notebook లో ఆ three review dates ని వెంటనే రాసి పెట్టుకోండి.",
+      "మర్చిపోకుండా phone లో చిన్న reminder పెట్టుకోండి.",
+      "ప్రతి review పూర్తయ్యాక దాని పక్కన tick పెట్టండి."
+    ]
+  },
+  {
+    "id": "s25",
+    "sceneNo": 25,
+    "chapter": "Chapter 4 - Idea 3: Spaced review",
+    "kind": "TRY IT",
+    "title": "Try it: the dates",
+    "diagram": null,
+    "check": "",
+    "steps": [
+      {
+        "label": "QUESTION 25.1",
+        "type": "QUESTION",
+        "show": "Watched on Wednesday. When are Day 1 and Day 7?",
+        "say": "ఇప్పుడు మీరు try చేయండి. ఇక్కడ pause చేసి చెప్పండి. Wednesday రోజు video చూశారు. Day one మరియు Day seven ఎప్పుడు?"
+      },
+      {
+        "label": "ANSWER 25.2",
+        "type": "ANSWER",
+        "show": "Day 1: Thursday. Day 7: the next Wednesday.",
+        "say": "Answer: Day one Thursday, మరియు day seven వచ్చే Wednesday."
+      }
+    ],
+    "lines": [
+      "ఇప్పుడు మీరు try చేయండి. ఇక్కడ pause చేసి చెప్పండి. Wednesday రోజు video చూశారు. Day one మరియు Day seven ఎప్పుడు?",
+      "Answer: Day one Thursday, మరియు day seven వచ్చే Wednesday."
+    ]
+  },
+  {
+    "id": "s26",
+    "sceneNo": 26,
+    "chapter": "Chapter 4 - Idea 3: Spaced review",
+    "kind": "TRY IT",
+    "title": "Try it: why spread",
+    "diagram": null,
+    "check": "",
+    "steps": [
+      {
+        "label": "QUESTION 26.1",
+        "type": "QUESTION",
+        "show": "Why spread practice over many days?",
+        "say": "Next question. ఇక్కడ pause చేసి చెప్పండి. Practice ని చాలా రోజులకు ఎందుకు పంచాలి?"
+      },
+      {
+        "label": "ANSWER 26.2",
+        "type": "ANSWER",
+        "show": "Reviewing after some forgetting makes memory stronger.",
+        "say": "Answer: కొంచెం మర్చిపోయాక మళ్లీ review చేయడం వల్ల memory చాలా బలపడుతుంది."
+      }
+    ],
+    "lines": [
+      "Next question. ఇక్కడ pause చేసి చెప్పండి. Practice ని చాలా రోజులకు ఎందుకు పంచాలి?",
+      "Answer: కొంచెం మర్చిపోయాక మళ్లీ review చేయడం వల్ల memory చాలా బలపడుతుంది."
+    ]
+  },
+  {
+    "id": "s27",
+    "sceneNo": 27,
+    "chapter": "Chapter 4 - Idea 3: Spaced review",
+    "kind": "RECAP",
+    "title": "Recap: spacing",
+    "diagram": null,
+    "check": "I can name the review dates.",
+    "steps": [
+      {
+        "label": "STEP 27.1",
+        "type": "STEP",
+        "show": "Review on Day 1, 7 and 30",
+        "say": "Recap: ప్రతి video ని one day, one week, మరియు one month తర్వాత తప్పకుండా review చేయండి."
+      }
+    ],
+    "lines": [
+      "Recap: ప్రతి video ని one day, one week, మరియు one month తర్వాత తప్పకుండా review చేయండి."
+    ]
+  },
+  {
+    "id": "s28",
+    "sceneNo": 28,
+    "chapter": "Chapter 5 - Idea 4: Notes and a weekly plan",
+    "kind": "EXPLAIN",
+    "title": "Notes: the basics",
+    "diagram": null,
+    "check": "I know how to write useful notes.",
+    "steps": [
+      {
+        "label": "STEP 28.1",
+        "type": "STEP",
+        "show": "Notes are for you, not for show",
+        "say": "Notes అనేవి వేరే వాళ్ళకు చూపించడానికి కాదు, కేవలం మీ కోసమే."
+      },
+      {
+        "label": "STEP 28.2",
+        "type": "STEP",
+        "show": "Write in your own words",
+        "say": "అందుకే ఎప్పుడూ మీ సొంత మాటల్లోనే రాయండి."
+      },
+      {
+        "label": "STEP 28.3",
+        "type": "STEP",
+        "show": "Short notes beat long notes",
+        "say": "పొడవైన notes కంటే చిన్నగా, సూటిగా ఉండే notes చాలా మంచివి."
+      }
+    ],
+    "lines": [
+      "Notes అనేవి వేరే వాళ్ళకు చూపించడానికి కాదు, కేవలం మీ కోసమే.",
+      "అందుకే ఎప్పుడూ మీ సొంత మాటల్లోనే రాయండి.",
+      "పొడవైన notes కంటే చిన్నగా, సూటిగా ఉండే notes చాలా మంచివి."
+    ]
+  },
+  {
+    "id": "s29",
+    "sceneNo": 29,
+    "chapter": "Chapter 5 - Idea 4: Notes and a weekly plan",
+    "kind": "EXPLAIN",
+    "title": "One page per video",
+    "diagram": null,
+    "check": "I know the one page layout.",
+    "steps": [
+      {
+        "label": "STEP 29.1",
+        "type": "STEP",
+        "show": "Use one page for each video",
+        "say": "ప్రతి video కి ఒక్క page మాత్రమే కేటాయించండి."
+      },
+      {
+        "label": "STEP 29.2",
+        "type": "STEP",
+        "show": "Part 1: key ideas, one line each",
+        "say": "Part one లో ముఖ్యమైన key ideas ని ఒక్కో line లో రాయండి."
+      },
+      {
+        "label": "STEP 29.3",
+        "type": "STEP",
+        "show": "Part 2: examples and questions",
+        "say": "Part two లో examples మరియు తర్వాత మిమ్మల్ని మీరు test చేసుకునే questions రాయండి."
+      }
+    ],
+    "lines": [
+      "ప్రతి video కి ఒక్క page మాత్రమే కేటాయించండి.",
+      "Part one లో ముఖ్యమైన key ideas ని ఒక్కో line లో రాయండి.",
+      "Part two లో examples మరియు తర్వాత మిమ్మల్ని మీరు test చేసుకునే questions రాయండి."
+    ]
+  },
+  {
+    "id": "s30",
+    "sceneNo": 30,
+    "chapter": "Chapter 5 - Idea 4: Notes and a weekly plan",
+    "kind": "EXPLAIN",
+    "title": "The error log",
+    "diagram": null,
+    "check": "I know what an error log is.",
+    "steps": [
+      {
+        "label": "STEP 30.1",
+        "type": "STEP",
+        "show": "Keep an error log",
+        "say": "Notebook లో ఒక ప్రత్యేక error log పెట్టుకోండి."
+      },
+      {
+        "label": "STEP 30.2",
+        "type": "STEP",
+        "show": "Write the message, the cause, the fix",
+        "say": "అందులో error message, అది రావడానికి cause, మరియు దాన్ని fix చేసిన విధానం రాయండి."
+      },
+      {
+        "label": "STEP 30.3",
+        "type": "STEP",
+        "show": "Errors repeat, so the log will help",
+        "say": "చాలా errors మళ్లీ మళ్లీ వస్తాయి, అప్పుడు ఈ error log మీకు చాలా time ఆదా చేస్తుంది."
+      }
+    ],
+    "lines": [
+      "Notebook లో ఒక ప్రత్యేక error log పెట్టుకోండి.",
+      "అందులో error message, అది రావడానికి cause, మరియు దాన్ని fix చేసిన విధానం రాయండి.",
+      "చాలా errors మళ్లీ మళ్లీ వస్తాయి, అప్పుడు ఈ error log మీకు చాలా time ఆదా చేస్తుంది."
+    ]
+  },
+  {
+    "id": "s31",
+    "sceneNo": 31,
+    "chapter": "Chapter 5 - Idea 4: Notes and a weekly plan",
+    "kind": "EXPLAIN",
+    "title": "How many videos a week?",
+    "diagram": null,
+    "check": "I know my videos per week are an estimate.",
+    "steps": [
+      {
+        "label": "STEP 31.1",
+        "type": "STEP",
+        "show": "Each video needs watching plus practice",
+        "say": "ప్రతి video కి చూడటంతో పాటు సొంతంగా practice చేయడం కూడా కావాలి."
+      },
+      {
+        "label": "STEP 31.2",
+        "type": "STEP",
+        "show": "Plan 2 to 3 hours of practice per video hour",
+        "say": "ప్రతి one hour video కి two నుండి three hours practice ఉండేలా plan చేసుకోండి."
+      },
+      {
+        "label": "STEP 31.3",
+        "type": "STEP",
+        "show": "At 10 hours a week: about 3 to 4 videos",
+        "say": "వారానికి ten hours కేటాయిస్తే, సుమారు three నుండి four videos చేయొచ్చు — ఇది ఒక estimate మాత్రమే."
+      }
+    ],
+    "lines": [
+      "ప్రతి video కి చూడటంతో పాటు సొంతంగా practice చేయడం కూడా కావాలి.",
+      "ప్రతి one hour video కి two నుండి three hours practice ఉండేలా plan చేసుకోండి.",
+      "వారానికి ten hours కేటాయిస్తే, సుమారు three నుండి four videos చేయొచ్చు — ఇది ఒక estimate మాత్రమే."
+    ]
+  },
+  {
+    "id": "s32",
+    "sceneNo": 32,
+    "chapter": "Chapter 5 - Idea 4: Notes and a weekly plan",
+    "kind": "EXPLAIN",
+    "title": "A sample week (1)",
+    "diagram": null,
+    "check": "I can read the first half of a sample week.",
+    "steps": [
+      {
+        "label": "STEP 32.1",
+        "type": "STEP",
+        "show": "Mon: new video, then redo the examples",
+        "say": "Monday: కొత్త video చూసి, అందులో examples మీరే మళ్లీ చేయండి."
+      },
+      {
+        "label": "STEP 32.2",
+        "type": "STEP",
+        "show": "Tue: practice tiers and notes",
+        "say": "Tuesday: practice tiers పూర్తి చేసి, మీ notes రాయండి."
+      },
+      {
+        "label": "STEP 32.3",
+        "type": "STEP",
+        "show": "Wed: another new video and its examples",
+        "say": "Wednesday: ఇంకో కొత్త video చూసి, దాని examples చేయండి."
+      }
+    ],
+    "lines": [
+      "Monday: కొత్త video చూసి, అందులో examples మీరే మళ్లీ చేయండి.",
+      "Tuesday: practice tiers పూర్తి చేసి, మీ notes రాయండి.",
+      "Wednesday: ఇంకో కొత్త video చూసి, దాని examples చేయండి."
+    ]
+  },
+  {
+    "id": "s33",
+    "sceneNo": 33,
+    "chapter": "Chapter 5 - Idea 4: Notes and a weekly plan",
+    "kind": "EXPLAIN",
+    "title": "A sample week (2)",
+    "diagram": null,
+    "check": "I can read the second half of a sample week.",
+    "steps": [
+      {
+        "label": "STEP 33.1",
+        "type": "STEP",
+        "show": "Thu: practice, plus a Day 1 review",
+        "say": "Thursday: practice చేస్తూనే Wednesday video కి day one review చేయండి."
+      },
+      {
+        "label": "STEP 33.2",
+        "type": "STEP",
+        "show": "Sat: Day 7 review, quiz and error log",
+        "say": "Saturday: day seven review, quiz, మరియు error log update చేయండి."
+      },
+      {
+        "label": "STEP 33.3",
+        "type": "STEP",
+        "show": "Five days, two hours each: 10 hours",
+        "say": "ఐదు రోజులు రోజుకు two hours చొప్పున, వారానికి మొత్తం ten hours."
+      }
+    ],
+    "lines": [
+      "Thursday: practice చేస్తూనే Wednesday video కి day one review చేయండి.",
+      "Saturday: day seven review, quiz, మరియు error log update చేయండి.",
+      "ఐదు రోజులు రోజుకు two hours చొప్పున, వారానికి మొత్తం ten hours."
+    ]
+  },
+  {
+    "id": "s34",
+    "sceneNo": 34,
+    "chapter": "Chapter 5 - Idea 4: Notes and a weekly plan",
+    "kind": "EXPLAIN",
+    "title": "Short blocks beat long ones",
+    "diagram": null,
+    "check": "I know how to use short blocks.",
+    "steps": [
+      {
+        "label": "STEP 34.1",
+        "type": "STEP",
+        "show": "Study in short, focused blocks",
+        "say": "ఒకేసారి గంటల తరబడి కాకుండా, twenty five minutes లాంటి చిన్న focused blocks లో చదవండి."
+      },
+      {
+        "label": "STEP 34.2",
+        "type": "STEP",
+        "show": "Then take a 5 minute break",
+        "say": "ఆ తర్వాత five minutes break తీసుకోండి."
+      },
+      {
+        "label": "STEP 34.3",
+        "type": "STEP",
+        "show": "Study at the same time each day",
+        "say": "వీలైతే ప్రతి రోజు ఒకే time కి చదవడానికి అలవాటు చేసుకోండి."
+      }
+    ],
+    "lines": [
+      "ఒకేసారి గంటల తరబడి కాకుండా, twenty five minutes లాంటి చిన్న focused blocks లో చదవండి.",
+      "ఆ తర్వాత five minutes break తీసుకోండి.",
+      "వీలైతే ప్రతి రోజు ఒకే time కి చదవడానికి అలవాటు చేసుకోండి."
+    ]
+  },
+  {
+    "id": "s35",
+    "sceneNo": 35,
+    "chapter": "Chapter 5 - Idea 4: Notes and a weekly plan",
+    "kind": "EXPLAIN",
+    "title": "When you feel stuck",
+    "diagram": null,
+    "check": "I know what to do when stuck.",
+    "steps": [
+      {
+        "label": "STEP 35.1",
+        "type": "STEP",
+        "show": "Read the last line of the error",
+        "say": "ఎప్పుడైనా error వచ్చి ఆగిపోతే, ముందుగా ఆ error లోని last line ని జాగ్రత్తగా చదవండి."
+      },
+      {
+        "label": "STEP 35.2",
+        "type": "STEP",
+        "show": "Write what you tried and what happened",
+        "say": "మీరు ఏం try చేశారు, దాని వల్ల ఏమైందో పక్కన రాయండి."
+      },
+      {
+        "label": "STEP 35.3",
+        "type": "STEP",
+        "show": "Then ask a clear question",
+        "say": "ఆ తర్వాతే స్పష్టంగా question అడగండి."
+      }
+    ],
+    "lines": [
+      "ఎప్పుడైనా error వచ్చి ఆగిపోతే, ముందుగా ఆ error లోని last line ని జాగ్రత్తగా చదవండి.",
+      "మీరు ఏం try చేశారు, దాని వల్ల ఏమైందో పక్కన రాయండి.",
+      "ఆ తర్వాతే స్పష్టంగా question అడగండి."
+    ]
+  },
+  {
+    "id": "s36",
+    "sceneNo": 36,
+    "chapter": "Chapter 5 - Idea 4: Notes and a weekly plan",
+    "kind": "EXPLAIN",
+    "title": "Using AI helpers wisely",
+    "diagram": null,
+    "check": "I know the rules for AI helpers.",
+    "steps": [
+      {
+        "label": "STEP 36.1",
+        "type": "STEP",
+        "show": "Try first, then ask an AI helper",
+        "say": "ముందు మీరే స్వయంగా try చేయండి, ఆ తర్వాతే AI helper ని అడగండి."
+      },
+      {
+        "label": "STEP 36.2",
+        "type": "STEP",
+        "show": "Understand every line you keep",
+        "say": "మీ code లో ఉంచుకునే ప్రతి ఒక్క line ని పూర్తిగా అర్థం చేసుకోండి."
+      },
+      {
+        "label": "STEP 36.3",
+        "type": "STEP",
+        "show": "Never paste passwords or private data",
+        "say": "Passwords లేదా మీ private data ని ఎప్పుడూ AI helpers లో paste చేయకండి."
+      }
+    ],
+    "lines": [
+      "ముందు మీరే స్వయంగా try చేయండి, ఆ తర్వాతే AI helper ని అడగండి.",
+      "మీ code లో ఉంచుకునే ప్రతి ఒక్క line ని పూర్తిగా అర్థం చేసుకోండి.",
+      "Passwords లేదా మీ private data ని ఎప్పుడూ AI helpers లో paste చేయకండి."
+    ]
+  },
+  {
+    "id": "s37",
+    "sceneNo": 37,
+    "chapter": "Chapter 5 - Idea 4: Notes and a weekly plan",
+    "kind": "TRY IT",
+    "title": "Try it: plan your week",
+    "diagram": null,
+    "check": "",
+    "steps": [
+      {
+        "label": "QUESTION 37.1",
+        "type": "QUESTION",
+        "show": "Pick five study slots for your week",
+        "say": "ఇప్పుడు మీరు try చేయండి. ఇక్కడ pause చేసి, మీ వారంలో చదవడానికి five study slots ఎంచుకోండి."
+      },
+      {
+        "label": "ANSWER 37.2",
+        "type": "ANSWER",
+        "show": "For example: Mon, Tue, Wed, Thu, Sat, two hours each.",
+        "say": "ఉదాహరణకి: Monday, Tuesday, Wednesday, Thursday మరియు Saturday, రోజుకు two hours."
+      }
+    ],
+    "lines": [
+      "ఇప్పుడు మీరు try చేయండి. ఇక్కడ pause చేసి, మీ వారంలో చదవడానికి five study slots ఎంచుకోండి.",
+      "ఉదాహరణకి: Monday, Tuesday, Wednesday, Thursday మరియు Saturday, రోజుకు two hours."
+    ]
+  },
+  {
+    "id": "s38",
+    "sceneNo": 38,
+    "chapter": "Chapter 5 - Idea 4: Notes and a weekly plan",
+    "kind": "TRY IT",
+    "title": "Try it: error log",
+    "diagram": null,
+    "check": "",
+    "steps": [
+      {
+        "label": "QUESTION 38.1",
+        "type": "QUESTION",
+        "show": "What goes into an error log?",
+        "say": "Next question. ఇక్కడ pause చేసి చెప్పండి. Error log లో ఏమేం రాయాలి?"
+      },
+      {
+        "label": "ANSWER 38.2",
+        "type": "ANSWER",
+        "show": "The error message, the cause and the fix.",
+        "say": "Answer: error message, అది రావడానికి cause, మరియు దాని fix."
+      }
+    ],
+    "lines": [
+      "Next question. ఇక్కడ pause చేసి చెప్పండి. Error log లో ఏమేం రాయాలి?",
+      "Answer: error message, అది రావడానికి cause, మరియు దాని fix."
+    ]
+  },
+  {
+    "id": "s39",
+    "sceneNo": 39,
+    "chapter": "Chapter 5 - Idea 4: Notes and a weekly plan",
+    "kind": "RECAP",
+    "title": "Recap: notes and weekly plan",
+    "diagram": null,
+    "check": "I know my four habits.",
+    "steps": [
+      {
+        "label": "STEP 39.1",
+        "type": "STEP",
+        "show": "Short notes, error log, weekly plan",
+        "say": "Recap: చిన్న notes, error log పెట్టుకోండి, వారాన్ని plan చేయండి, చిన్న blocks లో చదవండి, మరియు AI helpers ని తెలివిగా వాడండి."
+      }
+    ],
+    "lines": [
+      "Recap: చిన్న notes, error log పెట్టుకోండి, వారాన్ని plan చేయండి, చిన్న blocks లో చదవండి, మరియు AI helpers ని తెలివిగా వాడండి."
+    ]
+  },
+  {
+    "id": "s40",
+    "sceneNo": 40,
+    "chapter": "Chapter 6 - Putting it together",
+    "kind": "EXPLAIN",
+    "title": "Your routine in one picture",
+    "diagram": null,
+    "check": "I can describe my study routine.",
+    "steps": [
+      {
+        "label": "STEP 40.1",
+        "type": "STEP",
+        "show": "Watch once, with full attention",
+        "say": "ప్రతి video ని ఒకసారి పూర్తి ఏకాగ్రతతో చూడండి."
+      },
+      {
+        "label": "STEP 40.2",
+        "type": "STEP",
+        "show": "Test yourself right after the video",
+        "say": "Video పూర్తయిన వెంటనే మిమ్మల్ని మీరు test చేసుకోండి."
+      },
+      {
+        "label": "STEP 40.3",
+        "type": "STEP",
+        "show": "Review on Day 1, 7 and 30",
+        "say": "ఆ తర్వాత day one, day seven, మరియు day thirty లో మళ్లీ review చేయండి."
+      }
+    ],
+    "lines": [
+      "ప్రతి video ని ఒకసారి పూర్తి ఏకాగ్రతతో చూడండి.",
+      "Video పూర్తయిన వెంటనే మిమ్మల్ని మీరు test చేసుకోండి.",
+      "ఆ తర్వాత day one, day seven, మరియు day thirty లో మళ్లీ review చేయండి."
+    ]
+  },
+  {
+    "id": "s41",
+    "sceneNo": 41,
+    "chapter": "Chapter 6 - Putting it together",
+    "kind": "EXPLAIN",
+    "title": "Three things to do today",
+    "diagram": null,
+    "check": "I know my three tasks for today.",
+    "steps": [
+      {
+        "label": "STEP 41.1",
+        "type": "STEP",
+        "show": "Write your role goal and weekly hours",
+        "say": "ఈ రోజే మీ role goal మరియు వారానికి కేటాయించే hours రాయండి."
+      },
+      {
+        "label": "STEP 41.2",
+        "type": "STEP",
+        "show": "Set up notes and an error log",
+        "say": "మీ notebook లో notes మరియు error log కోసం sections సిద్ధం చేయండి."
+      },
+      {
+        "label": "STEP 41.3",
+        "type": "STEP",
+        "show": "Write today's three review dates",
+        "say": "ఈ video కోసం three review dates ని వెంటనే నోట్ చేయండి."
+      }
+    ],
+    "lines": [
+      "ఈ రోజే మీ role goal మరియు వారానికి కేటాయించే hours రాయండి.",
+      "మీ notebook లో notes మరియు error log కోసం sections సిద్ధం చేయండి.",
+      "ఈ video కోసం three review dates ని వెంటనే నోట్ చేయండి."
+    ]
+  },
+  {
+    "id": "s42",
+    "sceneNo": 42,
+    "chapter": "Chapter 6 - Putting it together",
+    "kind": "EXPLAIN",
+    "title": "A 12-week view",
+    "diagram": null,
+    "check": "I have a first view of my weeks.",
+    "steps": [
+      {
+        "label": "STEP 42.1",
+        "type": "STEP",
+        "show": "Phase 0 may take 2 to 3 weeks",
+        "say": "Eight videos ఉన్న Phase zero పూర్తి చేయడానికి two నుండి three weeks పట్టొచ్చు."
+      },
+      {
+        "label": "STEP 42.2",
+        "type": "STEP",
+        "show": "Phase 1 may take about 12 weeks",
+        "say": "Forty three videos ఉన్న Phase one కి సుమారు twelve weeks పట్టొచ్చు."
+      },
+      {
+        "label": "STEP 42.3",
+        "type": "STEP",
+        "show": "These are estimates for 10 hours a week",
+        "say": "ఇవన్నీ వారానికి ten hours చదివే వాళ్ళ కోసం చేసిన అంచనాలు మాత్రమే."
+      }
+    ],
+    "lines": [
+      "Eight videos ఉన్న Phase zero పూర్తి చేయడానికి two నుండి three weeks పట్టొచ్చు.",
+      "Forty three videos ఉన్న Phase one కి సుమారు twelve weeks పట్టొచ్చు.",
+      "ఇవన్నీ వారానికి ten hours చదివే వాళ్ళ కోసం చేసిన అంచనాలు మాత్రమే."
+    ]
+  },
+  {
+    "id": "s43",
+    "sceneNo": 43,
+    "chapter": "Chapter 6 - Putting it together",
+    "kind": "EXPLAIN",
+    "title": "Your next step",
+    "diagram": null,
+    "check": "I know my next step.",
+    "steps": [
+      {
+        "label": "STEP 43.1",
+        "type": "STEP",
+        "show": "Next: Video 5: Install Python",
+        "say": "తర్వాత Video five లో Python ఎలా install చేసి version check చేయాలో చూస్తాం."
+      },
+      {
+        "label": "STEP 43.2",
+        "type": "STEP",
+        "show": "You need a computer with internet",
+        "say": "ఆ video కి internet ఉన్న computer మరియు programs install చేసుకునే permission కావాలి."
+      },
+      {
+        "label": "STEP 43.3",
+        "type": "STEP",
+        "show": "Keep your notebook ready",
+        "say": "మీ notebook ని ready గా పెట్టుకోండి."
+      }
+    ],
+    "lines": [
+      "తర్వాత Video five లో Python ఎలా install చేసి version check చేయాలో చూస్తాం.",
+      "ఆ video కి internet ఉన్న computer మరియు programs install చేసుకునే permission కావాలి.",
+      "మీ notebook ని ready గా పెట్టుకోండి."
+    ]
+  },
+  {
+    "id": "s44",
+    "sceneNo": 44,
+    "chapter": "Chapter 6 - Putting it together",
+    "kind": "RECAP",
+    "title": "Final recap",
+    "diagram": null,
+    "check": "I can explain all four ideas.",
+    "steps": [
+      {
+        "label": "STEP 44.1",
+        "type": "STEP",
+        "show": "Test yourself, space your review",
+        "say": "Final recap: మిమ్మల్ని మీరు test చేసుకోండి, మరియు review ని రోజులకు పంచండి."
+      },
+      {
+        "label": "STEP 44.2",
+        "type": "STEP",
+        "show": "Keep short notes and an error log",
+        "say": "చిన్న notes మరియు error log ని ఎప్పుడూ క్రమంగా రాస్తూ ఉండండి."
+      },
+      {
+        "label": "STEP 44.3",
+        "type": "STEP",
+        "show": "You control the pace",
+        "say": "Learning pace పూర్తిగా మీ చేతిలోనే ఉంది, అస్సలు తొందర లేదు."
+      }
+    ],
+    "lines": [
+      "Final recap: మిమ్మల్ని మీరు test చేసుకోండి, మరియు review ని రోజులకు పంచండి.",
+      "చిన్న notes మరియు error log ని ఎప్పుడూ క్రమంగా రాస్తూ ఉండండి.",
+      "Learning pace పూర్తిగా మీ చేతిలోనే ఉంది, అస్సలు తొందర లేదు."
+    ]
+  },
+  {
+    "id": "s45",
+    "sceneNo": 45,
+    "chapter": "Chapter 6 - Putting it together",
+    "kind": "EXPLAIN",
+    "title": "Next: Video 5",
+    "diagram": "next_v5",
+    "check": "",
+    "steps": [
+      {
+        "label": "STEP 45.1",
+        "type": "STEP",
+        "show": "Next Video 5: Install Python & Check the Version",
+        "say": "తర్వాత Video five లో Python ని step by step ఎలా install చేసి, terminal లో check చేయాలో చూద్దాం."
+      },
+      {
+        "label": "STEP 45.2",
+        "type": "STEP",
+        "show": "See you in Video 5 — మళ్ళీ కలుద్దాం!",
+        "say": "Video five లో మళ్ళీ కలుద్దాం! చూసినందుకు చాలా ధన్యవాదాలు."
+      }
+    ],
+    "lines": [
+      "తర్వాత Video five లో Python ని step by step ఎలా install చేసి, terminal లో check చేయాలో చూద్దాం.",
+      "Video five లో మళ్ళీ కలుద్దాం! చూసినందుకు చాలా ధన్యవాదాలు."
     ]
   }
 ]

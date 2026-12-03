@@ -1,37 +1,39 @@
-// Light-Theme Design System aligned with Video Pack v1.0 (WCAG >= 4.5:1)
+// Video 4 Vibrant Light-Theme Design System (Video 13 visual richness + Telugu readability)
 export const W = 1920;
 export const H = 1080;
 export const FPS = 30;
 
 export const C = {
-  bg: "#FFFFFF",
+  bg: "#F4F7FC",
+  panel: "#FFFFFF",
   surface: "#F5F7FA",
-  codeBg: "#F3F4F6",
-  border: "#D0D7DE",
-  sky: "#EFF6FF",
-  mist: "#DBEAFE",
+  codeBg: "#F1F5F9",
+  border: "#CAD9EE",
+  sky: "#E0F2FE",
+  mist: "#EAEFF8",
   white: "#FFFFFF",
 
-  ink: "#1F2937",     // 14.68:1
-  sub: "#4B5563",     // 7.56:1
+  ink: "#0A192F",
+  sub: "#3A506B",
 
-  blue: "#1D4ED8",    // 6.70:1 Primary
-  violet: "#6D28D9",  // 7.10:1 Accent / Advanced
-  green: "#15803D",   // 5.02:1 Success / Check
-  amber: "#B45309",   // 5.02:1 Warning / Trap
-  rose: "#B91C1C",    // 6.47:1 Error / Red
-  cyan: "#0F766E",    // 5.47:1 Info / Teal
-  line: "#D0D7DE",
+  blue: "#1D4ED8",
+  cyan: "#0891B2",
+  violet: "#6D28D9",
+  green: "#059669",
+  amber: "#D97706",
+  rose: "#DC2626",
+  line: "#CAD9EE",
 
-  tintInfoBg: "#DBEAFE",
+  hlBg: "#FEF3C7",
+  tintInfoBg: "#EFF6FF",
   tintInfoInk: "#1E3A8A",
-  tintOkBg: "#DCFCE7",
-  tintOkInk: "#14532D",
+  tintOkBg: "#ECFDF5",
+  tintOkInk: "#065F46",
   tintWarnBg: "#FEF3C7",
   tintWarnInk: "#78350F",
-  tintErrBg: "#FEE2E2",
+  tintErrBg: "#FEF2F2",
   tintErrInk: "#7F1D1D",
-  tintVioletBg: "#EDE9FE",
+  tintVioletBg: "#F5F3FF",
   tintVioletInk: "#4C1D95",
 };
 
