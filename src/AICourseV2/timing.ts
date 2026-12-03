@@ -50,7 +50,7 @@ export const lineStarts = (lines: string[], dur: number): number[] => lineSpans(
 
 export type Cue = { s: number; e: number; t: string };
 
-const splitText = (text: string, max = 135): string[] => {
+const splitText = (text: string, max = 175): string[] => {
   const words = text.split(" ");
   const out: string[] = [];
   let cur = "";

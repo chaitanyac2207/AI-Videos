@@ -62,7 +62,7 @@ export const COURSE_CATALOG: CourseCatalogEntry[] = [
   {
     id: "AICourseV1",
     shortLabel: "V1",
-    title: "Video 1: What Is a Computer Program?",
+    title: "Video 1: What Is a Computer Program? Input, Process, Output, Files & Folders",
     audioFolder: "course1",
     exportName: "AICourseV1",
     loadModule: () => import("../AICourseV1") as unknown as Promise<CourseModule>,
@@ -70,7 +70,7 @@ export const COURSE_CATALOG: CourseCatalogEntry[] = [
   {
     id: "AICourseV2",
     shortLabel: "V2",
-    title: "Video 2: Variables, Data Types & Memory",
+    title: "Video 2: What Is AI? AI, ML, Deep Learning & Generative AI",
     audioFolder: "course2",
     exportName: "AICourseV2",
     loadModule: () => import("../AICourseV2") as unknown as Promise<CourseModule>,
@@ -78,7 +78,7 @@ export const COURSE_CATALOG: CourseCatalogEntry[] = [
   {
     id: "AICourseV3",
     shortLabel: "V3",
-    title: "Video 3: Conditions, Loops & Logic",
+    title: "Video 3: AI Jobs: Roles, Skills & an Honest Job Picture",
     audioFolder: "course3",
     exportName: "AICourseV3",
     loadModule: () => import("../AICourseV3") as unknown as Promise<CourseModule>,
@@ -86,7 +86,7 @@ export const COURSE_CATALOG: CourseCatalogEntry[] = [
   {
     id: "AICourseV4",
     shortLabel: "V4",
-    title: "Video 4: Functions & Reusable Code",
+    title: "Video 4: Input, Type Conversion & Strings",
     audioFolder: "course4",
     exportName: "AICourseV4",
     loadModule: () => import("../AICourseV4") as unknown as Promise<CourseModule>,
@@ -94,7 +94,7 @@ export const COURSE_CATALOG: CourseCatalogEntry[] = [
   {
     id: "AICourseV5",
     shortLabel: "V5",
-    title: "Video 5: Data Structures & Collections",
+    title: "Video 5: Conditional Statements (if, elif, else)",
     audioFolder: "course5",
     exportName: "AICourseV5",
     loadModule: () => import("../AICourseV5") as unknown as Promise<CourseModule>,
@@ -102,7 +102,7 @@ export const COURSE_CATALOG: CourseCatalogEntry[] = [
   {
     id: "AICourseV6",
     shortLabel: "V6",
-    title: "Video 6: Files, JSON & APIs",
+    title: "Video 6: Loops (for, while, range, break & continue)",
     audioFolder: "course6",
     exportName: "AICourseV6",
     loadModule: () => import("../AICourseV6") as unknown as Promise<CourseModule>,
@@ -110,7 +110,7 @@ export const COURSE_CATALOG: CourseCatalogEntry[] = [
   {
     id: "AICourseV7",
     shortLabel: "V7",
-    title: "Video 7: Python & NumPy Foundations",
+    title: "Video 7: Python Collections (Lists, Tuples, Sets & Dictionaries)",
     audioFolder: "course7",
     exportName: "AICourseV7",
     loadModule: () => import("../AICourseV7") as unknown as Promise<CourseModule>,
@@ -118,7 +118,7 @@ export const COURSE_CATALOG: CourseCatalogEntry[] = [
   {
     id: "AICourseV8",
     shortLabel: "V8",
-    title: "Video 8: Pandas & Data Cleaning",
+    title: "Video 8: Functions, Parameters, Return & Scope",
     audioFolder: "course8",
     exportName: "AICourseV8",
     loadModule: () => import("../AICourseV8") as unknown as Promise<CourseModule>,
@@ -126,7 +126,7 @@ export const COURSE_CATALOG: CourseCatalogEntry[] = [
   {
     id: "AICourseV9",
     shortLabel: "V9",
-    title: "Video 9: Data Visualization & EDA",
+    title: "Video 9: Object-Oriented Programming (Classes, Objects & Inheritance)",
     audioFolder: "course9",
     exportName: "AICourseV9",
     loadModule: () => import("../AICourseV9") as unknown as Promise<CourseModule>,
@@ -134,7 +134,7 @@ export const COURSE_CATALOG: CourseCatalogEntry[] = [
   {
     id: "AICourseV10",
     shortLabel: "V10",
-    title: "Video 10: Math & Statistics for AI",
+    title: "Video 10: Modules, Packages & File Handling",
     audioFolder: "course10",
     exportName: "AICourseV10",
     loadModule: () => import("../AICourseV10") as unknown as Promise<CourseModule>,
@@ -142,7 +142,7 @@ export const COURSE_CATALOG: CourseCatalogEntry[] = [
   {
     id: "AICourseV11",
     shortLabel: "V11",
-    title: "Video 11: Machine Learning Basics",
+    title: "Video 11: Errors & Exception Handling (try, except, finally)",
     audioFolder: "course11",
     exportName: "AICourseV11",
     loadModule: () => import("../AICourseV11") as unknown as Promise<CourseModule>,
@@ -150,7 +150,7 @@ export const COURSE_CATALOG: CourseCatalogEntry[] = [
   {
     id: "AICourseV12",
     shortLabel: "V12",
-    title: "Video 12: Supervised Learning Models",
+    title: "Video 12: Iterators, Generators & Lambda Functions",
     audioFolder: "course12",
     exportName: "AICourseV12",
     loadModule: () => import("../AICourseV12") as unknown as Promise<CourseModule>,
@@ -158,7 +158,7 @@ export const COURSE_CATALOG: CourseCatalogEntry[] = [
   {
     id: "AICourseV13",
     shortLabel: "V13",
-    title: "Video 13: Neural Networks & Deep Learning",
+    title: "Video 13: Linear Algebra & NumPy (Scalars, Vectors & Matrices)",
     audioFolder: "course13",
     exportName: "AICourseV13",
     loadModule: () => import("../AICourseV13") as unknown as Promise<CourseModule>,
@@ -166,7 +166,7 @@ export const COURSE_CATALOG: CourseCatalogEntry[] = [
   {
     id: "AICourseV14",
     shortLabel: "V14",
-    title: "Video 14: Transformers & LLMs",
+    title: "Video 14: Matrices, Determinants, Inverses & Eigenvalues",
     audioFolder: "course14",
     exportName: "AICourseV14",
     loadModule: () => import("../AICourseV14") as unknown as Promise<CourseModule>,
@@ -174,7 +174,7 @@ export const COURSE_CATALOG: CourseCatalogEntry[] = [
   {
     id: "AICourseV15",
     shortLabel: "V15",
-    title: "Video 15: RAG & Vector Databases",
+    title: "Video 15: Calculus, Derivatives, Gradients & Gradient Descent",
     audioFolder: "course15",
     exportName: "AICourseV15",
     loadModule: () => import("../AICourseV15") as unknown as Promise<CourseModule>,
@@ -182,7 +182,7 @@ export const COURSE_CATALOG: CourseCatalogEntry[] = [
   {
     id: "AICourseV16",
     shortLabel: "V16",
-    title: "Video 16: AI Agents & Production Systems",
+    title: "Video 16: Probability, Statistics & Distributions for AI",
     audioFolder: "course16",
     exportName: "AICourseV16",
     loadModule: () => import("../AICourseV16") as unknown as Promise<CourseModule>,

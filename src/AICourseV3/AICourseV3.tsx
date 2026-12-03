@@ -64,7 +64,7 @@ const Subtitles: React.FC<{
         position: "absolute",
         left: 0,
         right: 0,
-        bottom: 34,
+        bottom: 36,
         display: "flex",
         justifyContent: "center",
         opacity: op,
@@ -73,18 +73,18 @@ const Subtitles: React.FC<{
     >
       <div
         style={{
-          maxWidth: 1680,
-          padding: "12px 34px",
-          borderRadius: 16,
+          maxWidth: 1640,
+          padding: "14px 40px",
+          borderRadius: 24,
           textAlign: "center",
           fontFamily: FONT,
-          fontSize: 34,
+          fontSize: 36,
           fontWeight: 700,
-          lineHeight: 1.4,
+          lineHeight: 1.42,
           color: C.ink,
-          background: "rgba(255,255,255,0.96)",
-          border: `2.5px solid ${C.blue}`,
-          boxShadow: "0 10px 28px rgba(15,23,42,0.14)",
+          background: "rgba(255,255,255,0.94)",
+          border: `3px solid ${C.cyan}`,
+          boxShadow: "0 14px 40px rgba(20,70,160,0.22)",
         }}
       >
         {cue.t}
