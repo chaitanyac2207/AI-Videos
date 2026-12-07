@@ -1,0 +1,1502 @@
+# -*- coding: utf-8 -*-
+"""
+Generates src/AICourseV8/script.te.json and src/AICourseV8/script.ts
+for VIDEO 8 - YOUR FIRST PROGRAM: PRINT, RUNNING A FILE AND READING AN ERROR
+(Master Prompt Pack v4, 2 Dec 2026: 51 Section 7 scenes / 134 steps + Scene 52 Next Video 9 intro = 52 scenes, 136 steps).
+Each step speaks once in clean, natural Telugu+English without repeating the same sentence twice in English then Telugu.
+Zero timers.
+"""
+import json
+import os
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+JSON_OUT = os.path.join(ROOT, "src", "AICourseV8", "script.te.json")
+TS_OUT = os.path.join(ROOT, "src", "AICourseV8", "script.ts")
+
+ACCENT_BY_CHAPTER = {
+    "Chapter 1 - Welcome and warm-up": "#1D4ED8",
+    "Chapter 2 - Idea 1: A Python file": "#0891B2",
+    "Chapter 3 - Idea 2: print": "#6D28D9",
+    "Chapter 4 - Idea 3: Run your program": "#1D4ED8",
+    "Chapter 5 - Idea 4: Read an error": "#DC2626",
+    "Chapter 6 - Check and finish Phase 0": "#059669",
+}
+
+SCENES = [
+    # Chapter 1 - Welcome and warm-up
+    {
+        "id": "s01",
+        "sceneNo": 1,
+        "chapter": "Chapter 1 - Welcome and warm-up",
+        "kind": "EXPLAIN",
+        "title": "Welcome",
+        "diagram": None,
+        "steps": [
+            {
+                "label": "STEP 01.1",
+                "type": "STEP",
+                "show": "Video 8: Your first program",
+                "say": "నమస్కారం! Video eight కి welcome. ఈ రోజు మీరు మొదటిసారి మీ స్వంత Python program రాసి run చేస్తారు.",
+            },
+            {
+                "label": "STEP 01.2",
+                "type": "STEP",
+                "show": "Four ideas: file, print, run, errors",
+                "say": "ఈ రోజు Python file, print, file ని run చేయడం, మరియు error చదవడం అనే four ideas నేర్చుకుందాం.",
+            },
+            {
+                "label": "STEP 01.3",
+                "type": "STEP",
+                "show": "This is a big step. Go slowly.",
+                "say": "ఇది చాలా ముఖ్యమైన పెద్ద అడుగు, కాబట్టి ప్రతి step ని నెమ్మదిగా చేద్దాం.",
+            },
+        ],
+        "check": "I know what today's video is about.",
+    },
+    {
+        "id": "s02",
+        "sceneNo": 2,
+        "chapter": "Chapter 1 - Welcome and warm-up",
+        "kind": "EXPLAIN",
+        "title": "Why this video",
+        "diagram": None,
+        "steps": [
+            {
+                "label": "STEP 02.1",
+                "type": "STEP",
+                "show": "Everything in Python starts here",
+                "say": "Python లో ప్రతిదీ ఒక చిన్న first program తోనే మొదలవుతుంది.",
+            },
+            {
+                "label": "STEP 02.2",
+                "type": "STEP",
+                "show": "Errors are normal, even for experts",
+                "say": "Errors రావడం చాలా సహజం — experts కి కూడా రోజూ వస్తాయి.",
+            },
+            {
+                "label": "STEP 02.3",
+                "type": "STEP",
+                "show": "Today you learn to read them calmly",
+                "say": "ఈ రోజు భయపడకుండా ఆ errors ని ప్రశాంతంగా చదవడం నేర్చుకుందాం.",
+            },
+        ],
+        "check": "I know why this video matters.",
+    },
+    {
+        "id": "s03",
+        "sceneNo": 3,
+        "chapter": "Chapter 1 - Welcome and warm-up",
+        "kind": "TRY IT",
+        "title": "Warm-up 1",
+        "diagram": None,
+        "steps": [
+            {
+                "label": "QUESTION 03.1",
+                "type": "QUESTION",
+                "show": "Which command shows where you are?",
+                "say": "Video seven నుండి మూడు quick questions తో మొదలుపెడదాం. Question one. ఇక్కడ pause చేసి చెప్పండి. మీరు ఎక్కడ ఉన్నారో ఏ command చూపిస్తుంది?",
+            },
+            {
+                "label": "ANSWER 03.2",
+                "type": "ANSWER",
+                "show": "pwd",
+                "say": "Answer: p w d.",
+            },
+        ],
+        "check": "",
+    },
+    {
+        "id": "s04",
+        "sceneNo": 4,
+        "chapter": "Chapter 1 - Welcome and warm-up",
+        "kind": "TRY IT",
+        "title": "Warm-up 2",
+        "diagram": None,
+        "steps": [
+            {
+                "label": "QUESTION 04.1",
+                "type": "QUESTION",
+                "show": "What does cd .. do?",
+                "say": "Question two. ఇక్కడ pause చేసి చెప్పండి. C d, space, dot dot ఏం చేస్తుంది?",
+            },
+            {
+                "label": "ANSWER 04.2",
+                "type": "ANSWER",
+                "show": "It moves you up one folder.",
+                "say": "Answer: ఒక folder పైకి తీసుకెళ్తుంది.",
+            },
+        ],
+        "check": "",
+    },
+    {
+        "id": "s05",
+        "sceneNo": 5,
+        "chapter": "Chapter 1 - Welcome and warm-up",
+        "kind": "TRY IT",
+        "title": "Warm-up 3",
+        "diagram": None,
+        "steps": [
+            {
+                "label": "QUESTION 05.1",
+                "type": "QUESTION",
+                "show": "Why use hyphens in folder names?",
+                "say": "Question three. ఇక్కడ pause చేసి చెప్పండి. Folder names లో spaces బదులు hyphens ఎందుకు వాడతాం?",
+            },
+            {
+                "label": "ANSWER 05.2",
+                "type": "ANSWER",
+                "show": "A space can split the name into two names.",
+                "say": "Answer: space ఆ పేరుని రెండు వేర్వేరు పేర్లుగా విడగొట్టగలదు.",
+            },
+        ],
+        "check": "",
+    },
+
+    # Chapter 2 - Idea 1: A Python file
+    {
+        "id": "s06",
+        "sceneNo": 6,
+        "chapter": "Chapter 2 - Idea 1: A Python file",
+        "kind": "EXPLAIN",
+        "title": "Why: code lives in a file",
+        "diagram": None,
+        "steps": [
+            {
+                "label": "STEP 06.1",
+                "type": "STEP",
+                "show": "Code lives in a file",
+                "say": "మీరు రాసే Python code ఒక file లో భద్రంగా ఉంటుంది.",
+            },
+            {
+                "label": "STEP 06.2",
+                "type": "STEP",
+                "show": "A Python file ends with .py",
+                "say": "ప్రతి Python file పేరు చివర dot pie అని ఉంటుంది.",
+            },
+            {
+                "label": "STEP 06.3",
+                "type": "STEP",
+                "show": "You made files before, in Video 1",
+                "say": "Video one లో మనం files మరియు extensions గురించి ఇప్పటికే నేర్చుకున్నాం.",
+            },
+        ],
+        "check": "I know code lives in a .py file.",
+    },
+    {
+        "id": "s07",
+        "sceneNo": 7,
+        "chapter": "Chapter 2 - Idea 1: A Python file",
+        "kind": "EXPLAIN",
+        "title": "Make your folder",
+        "diagram": None,
+        "steps": [
+            {
+                "label": "STEP 07.1",
+                "type": "STEP",
+                "show": "Open the terminal in VS Code",
+                "say": "VS Code open చేసి, దాని లోపల terminal ని open చేయండి.",
+            },
+            {
+                "label": "STEP 07.2",
+                "type": "STEP",
+                "show": "Type: mkdir video-08-first-program",
+                "say": "M k d i r, space, video zero eight first program అని type చేసి folder చేయండి.",
+            },
+            {
+                "label": "STEP 07.3",
+                "type": "STEP",
+                "show": "Open that folder with File, Open Folder",
+                "say": "తర్వాత File, Open Folder ద్వారా ఆ folder ని VS Code లో open చేయండి.",
+            },
+        ],
+        "check": "I can make my folder for this video.",
+    },
+    {
+        "id": "s08",
+        "sceneNo": 8,
+        "chapter": "Chapter 2 - Idea 1: A Python file",
+        "kind": "EXPLAIN",
+        "title": "Create the file",
+        "diagram": None,
+        "steps": [
+            {
+                "label": "STEP 08.1",
+                "type": "STEP",
+                "show": "In the Explorer, click New File",
+                "say": "Left side లో ఉన్న Explorer లో New File icon ని click చేయండి.",
+            },
+            {
+                "label": "STEP 08.2",
+                "type": "STEP",
+                "show": "Type the name: hello.py",
+                "say": "ఆ file పేరు hello dot pie అని type చేసి Enter నొక్కండి.",
+            },
+            {
+                "label": "STEP 08.3",
+                "type": "STEP",
+                "show": "The editor opens an empty file",
+                "say": "వెంటనే Editor లో ఒక ఖాళీ file open అవుతుంది.",
+            },
+        ],
+        "check": "I can create hello.py.",
+    },
+    {
+        "id": "s09",
+        "sceneNo": 9,
+        "chapter": "Chapter 2 - Idea 1: A Python file",
+        "kind": "EXPLAIN",
+        "title": "Save your file",
+        "diagram": None,
+        "steps": [
+            {
+                "label": "STEP 09.1",
+                "type": "STEP",
+                "show": "Save with Control S",
+                "say": "Control S నొక్కి file ని save చేయండి — Mac లో Command S వాడండి.",
+            },
+            {
+                "label": "STEP 09.2",
+                "type": "STEP",
+                "show": "A dot on the tab means not saved",
+                "say": "Tab పక్కన చిన్న చుక్క కనిపిస్తే ఆ file ఇంకా save కాలేదని అర్థం.",
+            },
+            {
+                "label": "STEP 09.3",
+                "type": "STEP",
+                "show": "Python runs the saved file",
+                "say": "Python ఎప్పుడూ save చేసిన file నే run చేస్తుంది, కాబట్టి run చేసే ముందు save చేయండి.",
+            },
+        ],
+        "check": "I know to save before running.",
+    },
+    {
+        "id": "s10",
+        "sceneNo": 10,
+        "chapter": "Chapter 2 - Idea 1: A Python file",
+        "kind": "TRY IT",
+        "title": "Try it: the ending",
+        "diagram": None,
+        "steps": [
+            {
+                "label": "QUESTION 10.1",
+                "type": "QUESTION",
+                "show": "What ending shows a Python file?",
+                "say": "ఇప్పుడు మీరు try చేయండి. ఇక్కడ pause చేసి చెప్పండి. Python file చివర ఏ ending ఉంటుంది?",
+            },
+            {
+                "label": "ANSWER 10.2",
+                "type": "ANSWER",
+                "show": "dot p y",
+                "say": "Answer: dot pie.",
+            },
+        ],
+        "check": "",
+    },
+    {
+        "id": "s11",
+        "sceneNo": 11,
+        "chapter": "Chapter 2 - Idea 1: A Python file",
+        "kind": "TRY IT",
+        "title": "Try it: save first",
+        "diagram": None,
+        "steps": [
+            {
+                "label": "QUESTION 11.1",
+                "type": "QUESTION",
+                "show": "Why do we save before running?",
+                "say": "Next question. ఇక్కడ pause చేసి చెప్పండి. Run చేసే ముందు మనం file ని ఎందుకు save చేయాలి?",
+            },
+            {
+                "label": "ANSWER 11.2",
+                "type": "ANSWER",
+                "show": "Python runs the saved file.",
+                "say": "Answer: Python ఎప్పుడూ save చేసిన file నే run చేస్తుంది, save చేయని మార్పులను కాదు.",
+            },
+        ],
+        "check": "",
+    },
+    {
+        "id": "s12",
+        "sceneNo": 12,
+        "chapter": "Chapter 2 - Idea 1: A Python file",
+        "kind": "RECAP",
+        "title": "Recap: a Python file",
+        "diagram": None,
+        "steps": [
+            {
+                "label": "STEP 12.1",
+                "type": "STEP",
+                "show": "Code lives in a .py file; save it",
+                "say": "Recap: మీ code dot pie file లో ఉంటుంది, మరియు run చేసే ముందు దాన్ని Control S తో save చేయాలి.",
+            },
+        ],
+        "check": "I can explain a Python file.",
+    },
+
+    # Chapter 3 - Idea 2: print
+    {
+        "id": "s13",
+        "sceneNo": 13,
+        "chapter": "Chapter 3 - Idea 2: print",
+        "kind": "EXPLAIN",
+        "title": "What does print do?",
+        "diagram": None,
+        "steps": [
+            {
+                "label": "STEP 13.1",
+                "type": "STEP",
+                "show": "print shows text on the screen",
+                "say": "Print అంటే screen మీద text ని చూపించడం.",
+            },
+            {
+                "label": "STEP 13.2",
+                "type": "STEP",
+                "show": "Showing text is output",
+                "say": "Video one లో నేర్చుకున్నట్టుగా, screen మీద text చూపించడం ఒక output.",
+            },
+            {
+                "label": "STEP 13.3",
+                "type": "STEP",
+                "show": "print is a function: a named tool",
+                "say": "Print అనేది ఒక function — అంటే ఒక ప్రత్యేక పని చేసే పేరు ఉన్న tool.",
+            },
+        ],
+        "check": "I can say what print does.",
+    },
+    {
+        "id": "s14",
+        "sceneNo": 14,
+        "chapter": "Chapter 3 - Idea 2: print",
+        "kind": "EXPLAIN",
+        "title": "The shape of a print line",
+        "diagram": None,
+        "steps": [
+            {
+                "label": "STEP 14.1",
+                "type": "STEP",
+                "show": "The word print",
+                "say": "మొదట small letters లో print అనే పదం ఉంటుంది.",
+            },
+            {
+                "label": "STEP 14.2",
+                "type": "STEP",
+                "show": "Round brackets after it",
+                "say": "దాని తర్వాత రెండు round brackets ఉంటాయి.",
+            },
+            {
+                "label": "STEP 14.3",
+                "type": "STEP",
+                "show": "Text inside quotation marks",
+                "say": "Brackets లోపల quotation marks మధ్యలో మీ text ని రాస్తారు.",
+            },
+        ],
+        "check": "I know the three parts of a print line.",
+    },
+    {
+        "id": "s15",
+        "sceneNo": 15,
+        "chapter": "Chapter 3 - Idea 2: print",
+        "kind": "EXPLAIN",
+        "title": "Type your first line",
+        "diagram": None,
+        "steps": [
+            {
+                "label": "STEP 15.1",
+                "type": "STEP",
+                "show": "Type: print",
+                "say": "Hello dot pie file లో మొదట print అని type చేయండి.",
+            },
+            {
+                "label": "STEP 15.2",
+                "type": "STEP",
+                "show": "Add the brackets: print()",
+                "say": "వెంటనే దాని పక్కన రెండు round brackets పెట్టండి.",
+            },
+            {
+                "label": "STEP 15.3",
+                "type": "STEP",
+                "show": "Add the text: print(\"Hello, world!\")",
+                "say": "Brackets లోపల quotation marks మధ్యలో Hello, world అని type చేయండి.",
+            },
+        ],
+        "check": "I can type my first line.",
+    },
+    {
+        "id": "s16",
+        "sceneNo": 16,
+        "chapter": "Chapter 3 - Idea 2: print",
+        "kind": "EXPLAIN",
+        "title": "Python is exact",
+        "diagram": None,
+        "steps": [
+            {
+                "label": "STEP 16.1",
+                "type": "STEP",
+                "show": "Spelling must be exact",
+                "say": "Print spelling అక్షరం పొల్లుపోకుండా exact గా ఉండాలి.",
+            },
+            {
+                "label": "STEP 16.2",
+                "type": "STEP",
+                "show": "Capital letters matter",
+                "say": "Capital letters చాలా ముఖ్యం — small print కి, capital Print కి తేడా ఉంది.",
+            },
+            {
+                "label": "STEP 16.3",
+                "type": "STEP",
+                "show": "Quotes and brackets come in pairs",
+                "say": "Quotation marks మరియు brackets ఎప్పుడూ జంటగా, అంటే open మరియు close రెండూ ఉండాలి.",
+            },
+        ],
+        "check": "I know Python is exact.",
+    },
+    {
+        "id": "s17",
+        "sceneNo": 17,
+        "chapter": "Chapter 3 - Idea 2: print",
+        "kind": "EXPLAIN",
+        "title": "A file with three lines",
+        "diagram": None,
+        "steps": [
+            {
+                "label": "STEP 17.1",
+                "type": "STEP",
+                "show": "Line 1: print(\"Hello, my name is Asha.\")",
+                "say": "My first program dot pie అనే కొత్త file లో first line: Hello, my name is Asha అని రాయండి.",
+            },
+            {
+                "label": "STEP 17.2",
+                "type": "STEP",
+                "show": "Line 2: print(\"I am learning Python.\")",
+                "say": "Second line లో: I am learning Python అని రాయండి.",
+            },
+            {
+                "label": "STEP 17.3",
+                "type": "STEP",
+                "show": "Line 3: print(\"This is my first program.\")",
+                "say": "Third line లో: This is my first program అని రాయండి.",
+            },
+        ],
+        "check": "I can write a three line program.",
+    },
+    {
+        "id": "s18",
+        "sceneNo": 18,
+        "chapter": "Chapter 3 - Idea 2: print",
+        "kind": "EXPLAIN",
+        "title": "Other ways to print",
+        "diagram": None,
+        "steps": [
+            {
+                "label": "STEP 18.1",
+                "type": "STEP",
+                "show": "Single quotes also work",
+                "say": "Python లో double quotes బదులు single quotes కూడా పనిచేస్తాయి.",
+            },
+            {
+                "label": "STEP 18.2",
+                "type": "STEP",
+                "show": "Use the same kind at both ends",
+                "say": "కానీ రెండు వైపులా ఒకే రకమైన quote వాడాలి.",
+            },
+            {
+                "label": "STEP 18.3",
+                "type": "STEP",
+                "show": "We use double quotes in this course",
+                "say": "ఈ course లో మనం double quotes వాడదాం — ఇది నా సూచన.",
+            },
+        ],
+        "check": "I know single and double quotes.",
+    },
+    {
+        "id": "s19",
+        "sceneNo": 19,
+        "chapter": "Chapter 3 - Idea 2: print",
+        "kind": "EXPLAIN",
+        "title": "An empty print line",
+        "diagram": None,
+        "steps": [
+            {
+                "label": "STEP 19.1",
+                "type": "STEP",
+                "show": "print() with nothing inside",
+                "say": "Brackets లోపల ఏమీ పెట్టకుండా print అని రాస్తే ఖాళీ line వస్తుంది.",
+            },
+            {
+                "label": "STEP 19.2",
+                "type": "STEP",
+                "show": "It makes a blank line in the output",
+                "say": "అది output లో ఒక ఖాళీ blank line ని చూపిస్తుంది.",
+            },
+            {
+                "label": "STEP 19.3",
+                "type": "STEP",
+                "show": "Handy to separate parts",
+                "say": "Output లోని వేర్వేరు భాగాలను విడదీసి చూపించడానికి ఇది బాగా ఉపయోగపడుతుంది.",
+            },
+        ],
+        "check": "I know print() makes a blank line.",
+    },
+    {
+        "id": "s20",
+        "sceneNo": 20,
+        "chapter": "Chapter 3 - Idea 2: print",
+        "kind": "TRY IT",
+        "title": "Try it: predict",
+        "diagram": None,
+        "steps": [
+            {
+                "label": "QUESTION 20.1",
+                "type": "QUESTION",
+                "show": "What does print(\"Hi\") show?",
+                "say": "ఇప్పుడు మీరు try చేయండి. ఇక్కడ pause చేసి చెప్పండి. Print brackets లో Hi quotes మధ్యలో ఉంటే ఏం కనిపిస్తుంది?",
+            },
+            {
+                "label": "ANSWER 20.2",
+                "type": "ANSWER",
+                "show": "Hi",
+                "say": "Answer: కేవలం Hi అని కనిపిస్తుంది, quotation marks లేకుండా.",
+            },
+        ],
+        "check": "",
+    },
+    {
+        "id": "s21",
+        "sceneNo": 21,
+        "chapter": "Chapter 3 - Idea 2: print",
+        "kind": "TRY IT",
+        "title": "Try it: three lines",
+        "diagram": None,
+        "steps": [
+            {
+                "label": "QUESTION 21.1",
+                "type": "QUESTION",
+                "show": "A file has three print lines. How many lines show?",
+                "say": "Next question. ఇక్కడ pause చేసి చెప్పండి. ఒక file లో three print lines ఉంటే, output లో ఎన్ని lines కనిపిస్తాయి?",
+            },
+            {
+                "label": "ANSWER 21.2",
+                "type": "ANSWER",
+                "show": "Three lines, one for each print.",
+                "say": "Answer: three lines — ప్రతి print కి ఒక line.",
+            },
+        ],
+        "check": "",
+    },
+    {
+        "id": "s22",
+        "sceneNo": 22,
+        "chapter": "Chapter 3 - Idea 2: print",
+        "kind": "RECAP",
+        "title": "Recap: print",
+        "diagram": None,
+        "steps": [
+            {
+                "label": "STEP 22.1",
+                "type": "STEP",
+                "show": "print(\"text\") shows text",
+                "say": "Recap: print, round brackets మరియు quotation marks మధ్యలో text రాస్తే అది screen మీద కనిపిస్తుంది.",
+            },
+        ],
+        "check": "I can explain print.",
+    },
+
+    # Chapter 4 - Idea 3: Run your program
+    {
+        "id": "s23",
+        "sceneNo": 23,
+        "chapter": "Chapter 4 - Idea 3: Run your program",
+        "kind": "EXPLAIN",
+        "title": "Run way 1: the button",
+        "diagram": None,
+        "steps": [
+            {
+                "label": "STEP 23.1",
+                "type": "STEP",
+                "show": "Click Run Python File, top right",
+                "say": "Editor top right లో ఉన్న Run Python File button ని click చేయండి.",
+            },
+            {
+                "label": "STEP 23.2",
+                "type": "STEP",
+                "show": "A terminal opens at the bottom",
+                "say": "కింద భాగంలో ఒక terminal open అవుతుంది.",
+            },
+            {
+                "label": "STEP 23.3",
+                "type": "STEP",
+                "show": "Your output appears there",
+                "say": "మీ program యొక్క output అక్కడ కనిపిస్తుంది.",
+            },
+        ],
+        "check": "I can run a file with the button.",
+    },
+    {
+        "id": "s24",
+        "sceneNo": 24,
+        "chapter": "Chapter 4 - Idea 3: Run your program",
+        "kind": "EXPLAIN",
+        "title": "Run way 2: the terminal",
+        "diagram": None,
+        "steps": [
+            {
+                "label": "STEP 24.1",
+                "type": "STEP",
+                "show": "Windows: python hello.py",
+                "say": "Windows terminal లో python, space, hello dot pie అని type చేయండి.",
+            },
+            {
+                "label": "STEP 24.2",
+                "type": "STEP",
+                "show": "Mac and Linux: python3 hello.py",
+                "say": "Mac మరియు Linux లో python three, space, hello dot pie అని type చేయండి.",
+            },
+            {
+                "label": "STEP 24.3",
+                "type": "STEP",
+                "show": "First check your folder with pwd",
+                "say": "Video seven లో నేర్చుకున్నట్టు ముందు p w d కొట్టి సరైన folder లో ఉన్నారో చూడండి.",
+            },
+        ],
+        "check": "I can run a file from the terminal.",
+    },
+    {
+        "id": "s25",
+        "sceneNo": 25,
+        "chapter": "Chapter 4 - Idea 3: Run your program",
+        "kind": "EXPLAIN",
+        "title": "Two Pythons on Windows?",
+        "diagram": None,
+        "steps": [
+            {
+                "label": "STEP 25.1",
+                "type": "STEP",
+                "show": "You may have more than one Python",
+                "say": "మీ computer లో ఒకటి కంటే ఎక్కువ Python versions ఉంటే కావల్సిన దాన్ని ఎంచుకోవచ్చు.",
+            },
+            {
+                "label": "STEP 25.2",
+                "type": "STEP",
+                "show": "Windows: py -V:3.14 hello.py",
+                "say": "Windows లో p y, space, dash capital V, colon, three point one four, space, hello dot pie అని type చేయండి.",
+            },
+            {
+                "label": "STEP 25.3",
+                "type": "STEP",
+                "show": "Video five explained why",
+                "say": "Video five లో మనం దీన్ని ఎందుకు వాడతామో వివరించాం.",
+            },
+        ],
+        "check": "I know how to choose the Python on Windows.",
+    },
+    {
+        "id": "s26",
+        "sceneNo": 26,
+        "chapter": "Chapter 4 - Idea 3: Run your program",
+        "kind": "EXPLAIN",
+        "title": "Read the output",
+        "diagram": None,
+        "steps": [
+            {
+                "label": "STEP 26.1",
+                "type": "STEP",
+                "show": "The output is Hello, world!",
+                "say": "ఇప్పుడు output లో Hello, world అని కనిపిస్తుంది.",
+            },
+            {
+                "label": "STEP 26.2",
+                "type": "STEP",
+                "show": "The quotation marks are not shown",
+                "say": "మీరు పెట్టిన quotation marks output లో కనిపించవు.",
+            },
+            {
+                "label": "STEP 26.3",
+                "type": "STEP",
+                "show": "Output is the result of the program",
+                "say": "Output అంటే మీ program ఇచ్చే అసలు ఫలితం.",
+            },
+        ],
+        "check": "I can read the output.",
+    },
+    {
+        "id": "s27",
+        "sceneNo": 27,
+        "chapter": "Chapter 4 - Idea 3: Run your program",
+        "kind": "EXPLAIN",
+        "title": "Line by line",
+        "diagram": None,
+        "steps": [
+            {
+                "label": "STEP 27.1",
+                "type": "STEP",
+                "show": "Step 1: line 1 shows the first text",
+                "say": "Python ముందుగా line one చదివి, మొదటి text ని చూపిస్తుంది.",
+            },
+            {
+                "label": "STEP 27.2",
+                "type": "STEP",
+                "show": "Step 2: line 2 shows the second text",
+                "say": "ఆ తర్వాత line two చదివి రెండో text ని చూపిస్తుంది.",
+            },
+            {
+                "label": "STEP 27.3",
+                "type": "STEP",
+                "show": "Step 3: line 3 shows the third text",
+                "say": "చివరగా line three చదివి మూడో text ని చూపిస్తుంది.",
+            },
+        ],
+        "check": "I can trace a program line by line.",
+    },
+    {
+        "id": "s28",
+        "sceneNo": 28,
+        "chapter": "Chapter 4 - Idea 3: Run your program",
+        "kind": "EXPLAIN",
+        "title": "Order matters",
+        "diagram": None,
+        "steps": [
+            {
+                "label": "STEP 28.1",
+                "type": "STEP",
+                "show": "Lines run from the top, in order",
+                "say": "Program లోని lines పై నుండి కిందికి, ఒక దాని తర్వాత ఒకటి వరుసగా run అవుతాయి.",
+            },
+            {
+                "label": "STEP 28.2",
+                "type": "STEP",
+                "show": "Example: First, then Second",
+                "say": "ఉదాహరణకి First, ఆపై Second అని రాస్తే ముందు First, తర్వాత Second కనిపిస్తాయి.",
+            },
+            {
+                "label": "STEP 28.3",
+                "type": "STEP",
+                "show": "Swap the lines and the output swaps",
+                "say": "ఆ రెండు lines ని తారుమారు చేస్తే output కూడా తారుమారు అవుతుంది.",
+            },
+        ],
+        "check": "I know the order of lines matters.",
+    },
+    {
+        "id": "s29",
+        "sceneNo": 29,
+        "chapter": "Chapter 4 - Idea 3: Run your program",
+        "kind": "TRY IT",
+        "title": "Try it: the button",
+        "diagram": None,
+        "steps": [
+            {
+                "label": "QUESTION 29.1",
+                "type": "QUESTION",
+                "show": "Which button runs the file in VS Code?",
+                "say": "ఇప్పుడు మీరు try చేయండి. ఇక్కడ pause చేసి చెప్పండి. VS Code లో మీ file ని run చేసే button పేరు ఏంటి?",
+            },
+            {
+                "label": "ANSWER 29.2",
+                "type": "ANSWER",
+                "show": "Run Python File.",
+                "say": "Answer: Run Python File.",
+            },
+        ],
+        "check": "",
+    },
+    {
+        "id": "s30",
+        "sceneNo": 30,
+        "chapter": "Chapter 4 - Idea 3: Run your program",
+        "kind": "TRY IT",
+        "title": "Try it: Mac command",
+        "diagram": None,
+        "steps": [
+            {
+                "label": "QUESTION 30.1",
+                "type": "QUESTION",
+                "show": "On a Mac, which command runs hello.py?",
+                "say": "Next question. ఇక్కడ pause చేసి చెప్పండి. Mac లో hello dot pie ని run చేసే command ఏది?",
+            },
+            {
+                "label": "ANSWER 30.2",
+                "type": "ANSWER",
+                "show": "python3 hello.py",
+                "say": "Answer: python three, space, hello dot pie.",
+            },
+        ],
+        "check": "",
+    },
+    {
+        "id": "s31",
+        "sceneNo": 31,
+        "chapter": "Chapter 4 - Idea 3: Run your program",
+        "kind": "RECAP",
+        "title": "Recap: run",
+        "diagram": None,
+        "steps": [
+            {
+                "label": "STEP 31.1",
+                "type": "STEP",
+                "show": "Save, run, read the output",
+                "say": "Recap: File ని save చేసి, button లేదా terminal తో run చేసి, వచ్చే output ని చదవండి.",
+            },
+        ],
+        "check": "I can run a program.",
+    },
+
+    # Chapter 5 - Idea 4: Read an error
+    {
+        "id": "s32",
+        "sceneNo": 32,
+        "chapter": "Chapter 5 - Idea 4: Read an error",
+        "kind": "EXPLAIN",
+        "title": "What is an error?",
+        "diagram": None,
+        "steps": [
+            {
+                "label": "STEP 32.1",
+                "type": "STEP",
+                "show": "An error is Python asking for help",
+                "say": "Error అంటే Python ఎక్కడ ఆగిపోయిందో మీకు చెప్పి సహాయం అడగడం.",
+            },
+            {
+                "label": "STEP 32.2",
+                "type": "STEP",
+                "show": "Errors are normal, even for experts",
+                "say": "Errors రావడం చాలా సాధారణం — senior experts కి కూడా వస్తాయి.",
+            },
+            {
+                "label": "STEP 32.3",
+                "type": "STEP",
+                "show": "An error is help, not failure",
+                "say": "Error అనేది ఒక సహాయం మాత్రమే, ఓటమి అస్సలు కాదు.",
+            },
+        ],
+        "check": "I know errors are normal.",
+    },
+    {
+        "id": "s33",
+        "sceneNo": 33,
+        "chapter": "Chapter 5 - Idea 4: Read an error",
+        "kind": "EXPLAIN",
+        "title": "Parts of an error message",
+        "diagram": None,
+        "steps": [
+            {
+                "label": "STEP 33.1",
+                "type": "STEP",
+                "show": "Traceback: the story of what happened",
+                "say": "Traceback అంటే ఏం జరిగిందో వివరించే కథ లాంటిది.",
+            },
+            {
+                "label": "STEP 33.2",
+                "type": "STEP",
+                "show": "File and line number: where",
+                "say": "File పేరు మరియు line number ఎక్కడ తప్పు జరిగిందో చూపిస్తాయి.",
+            },
+            {
+                "label": "STEP 33.3",
+                "type": "STEP",
+                "show": "The last line: what went wrong",
+                "say": "అన్నిటికంటే చివరి line అసలు ఏం తప్పయిందో చెప్తుంది.",
+            },
+        ],
+        "check": "I know the parts of an error.",
+    },
+    {
+        "id": "s34",
+        "sceneNo": 34,
+        "chapter": "Chapter 5 - Idea 4: Read an error",
+        "kind": "EXPLAIN",
+        "title": "Read the last line first",
+        "diagram": None,
+        "steps": [
+            {
+                "label": "STEP 34.1",
+                "type": "STEP",
+                "show": "Start with the last line",
+                "say": "Error వచ్చినప్పుడు ఎప్పుడూ చివరి line ని మొదట చదవండి.",
+            },
+            {
+                "label": "STEP 34.2",
+                "type": "STEP",
+                "show": "Then find the line number",
+                "say": "తర్వాత దానికి పైన ఉన్న line number ని చూడండి.",
+            },
+            {
+                "label": "STEP 34.3",
+                "type": "STEP",
+                "show": "Then look at that line in your file",
+                "say": "ఆపై మీ file లో సరిగ్గా ఆ line నంబర్ దగ్గర check చేయండి.",
+            },
+        ],
+        "check": "I know the order for reading an error.",
+    },
+    {
+        "id": "s35",
+        "sceneNo": 35,
+        "chapter": "Chapter 5 - Idea 4: Read an error",
+        "kind": "EXPLAIN",
+        "title": "Mistake 1: a typing slip",
+        "diagram": None,
+        "steps": [
+            {
+                "label": "STEP 35.1",
+                "type": "STEP",
+                "show": "Code: prnt(\"Hello, world!\")",
+                "say": "Mistake one: print బదులు పొరపాటున prnt అని రాశారు.",
+            },
+            {
+                "label": "STEP 35.2",
+                "type": "STEP",
+                "show": "Last line: name prnt is not defined",
+                "say": "చివరి line లో NameError: name prnt is not defined, Did you mean print అని వస్తుంది.",
+            },
+            {
+                "label": "STEP 35.3",
+                "type": "STEP",
+                "show": "Fix: spell print correctly",
+                "say": "Fix: print అని సరిగ్గా రాసి, save చేసి మళ్లీ run చేయండి.",
+            },
+        ],
+        "check": "I can fix a typing slip.",
+    },
+    {
+        "id": "s36",
+        "sceneNo": 36,
+        "chapter": "Chapter 5 - Idea 4: Read an error",
+        "kind": "EXPLAIN",
+        "title": "Mistake 2: a capital letter",
+        "diagram": None,
+        "steps": [
+            {
+                "label": "STEP 36.1",
+                "type": "STEP",
+                "show": "Code: Print with a capital P",
+                "say": "Mistake two: small p బదులు capital P తో Print అని రాశారు.",
+            },
+            {
+                "label": "STEP 36.2",
+                "type": "STEP",
+                "show": "Last line: name Print is not defined",
+                "say": "చివరి line లో NameError: name Print is not defined, Did you mean print అని వస్తుంది.",
+            },
+            {
+                "label": "STEP 36.3",
+                "type": "STEP",
+                "show": "Fix: use a small p",
+                "say": "Fix: small p తో print అని మార్చండి.",
+            },
+        ],
+        "check": "I can fix a capital letter mistake.",
+    },
+    {
+        "id": "s37",
+        "sceneNo": 37,
+        "chapter": "Chapter 5 - Idea 4: Read an error",
+        "kind": "EXPLAIN",
+        "title": "Mistake 3: a missing quote",
+        "diagram": None,
+        "steps": [
+            {
+                "label": "STEP 37.1",
+                "type": "STEP",
+                "show": "Code: print(\"Hello, world!)",
+                "say": "Mistake three: text చివర closing quotation mark మర్చిపోయారు.",
+            },
+            {
+                "label": "STEP 37.2",
+                "type": "STEP",
+                "show": "Last line: SyntaxError: unterminated string literal",
+                "say": "చివరి line లో SyntaxError: unterminated string literal అని వస్తుంది — అంటే text సరిగ్గా మూయలేదని అర్థం.",
+            },
+            {
+                "label": "STEP 37.3",
+                "type": "STEP",
+                "show": "Fix: add the closing quotation mark",
+                "say": "Fix: చివర missing quotation mark ని పెట్టండి.",
+            },
+        ],
+        "check": "I can fix a missing quote.",
+    },
+    {
+        "id": "s38",
+        "sceneNo": 38,
+        "chapter": "Chapter 5 - Idea 4: Read an error",
+        "kind": "EXPLAIN",
+        "title": "Mistake 4: a missing bracket",
+        "diagram": None,
+        "steps": [
+            {
+                "label": "STEP 38.1",
+                "type": "STEP",
+                "show": "Code: print(\"Hello, world!\"",
+                "say": "Mistake four: చివర closing round bracket మర్చిపోయారు.",
+            },
+            {
+                "label": "STEP 38.2",
+                "type": "STEP",
+                "show": "Last line: SyntaxError: '(' was never closed",
+                "say": "చివరి line లో SyntaxError: open bracket was never closed అని వస్తుంది.",
+            },
+            {
+                "label": "STEP 38.3",
+                "type": "STEP",
+                "show": "Fix: add the closing bracket",
+                "say": "Fix: చివర closing bracket ని జత చేయండి.",
+            },
+        ],
+        "check": "I can fix a missing bracket.",
+    },
+    {
+        "id": "s39",
+        "sceneNo": 39,
+        "chapter": "Chapter 5 - Idea 4: Read an error",
+        "kind": "EXPLAIN",
+        "title": "Two kinds of error",
+        "diagram": None,
+        "steps": [
+            {
+                "label": "STEP 39.1",
+                "type": "STEP",
+                "show": "SyntaxError: Python cannot read the line",
+                "say": "SyntaxError అంటే ఆ line లోని వ్యాకరణం తప్పుగా ఉండి Python చదవలేకపోవడం.",
+            },
+            {
+                "label": "STEP 39.2",
+                "type": "STEP",
+                "show": "NameError: Python does not know a name",
+                "say": "NameError అంటే మీరు రాసిన పేరు Python కి తెలియదని అర్థం.",
+            },
+            {
+                "label": "STEP 39.3",
+                "type": "STEP",
+                "show": "Both show the line number",
+                "say": "రెండూ line number చూపిస్తాయి — syntax errors కొన్నిసార్లు తర్వాతి line ని కూడా చూపించొచ్చు.",
+            },
+        ],
+        "check": "I know two kinds of error.",
+    },
+    {
+        "id": "s40",
+        "sceneNo": 40,
+        "chapter": "Chapter 5 - Idea 4: Read an error",
+        "kind": "EXPLAIN",
+        "title": "VS Code can help",
+        "diagram": None,
+        "steps": [
+            {
+                "label": "STEP 40.1",
+                "type": "STEP",
+                "show": "VS Code may underline mistakes",
+                "say": "తప్పు ఉన్న చోట VS Code చిన్న wavy line గీసి ముందే హెచ్చరిస్తుంది.",
+            },
+            {
+                "label": "STEP 40.2",
+                "type": "STEP",
+                "show": "Hover to read the message",
+                "say": "దాని మీద mouse పెడితే ఆ error message కనిపిస్తుంది.",
+            },
+            {
+                "label": "STEP 40.3",
+                "type": "STEP",
+                "show": "Still read the real error when you run",
+                "say": "అయినా సరే, file run చేశాక terminal లో వచ్చే అసలైన error కూడా తప్పక చదవండి.",
+            },
+        ],
+        "check": "I know VS Code can help.",
+    },
+    {
+        "id": "s41",
+        "sceneNo": 41,
+        "chapter": "Chapter 5 - Idea 4: Read an error",
+        "kind": "EXPLAIN",
+        "title": "Fix one error at a time",
+        "diagram": None,
+        "steps": [
+            {
+                "label": "STEP 41.1",
+                "type": "STEP",
+                "show": "Fix one error, save, run again",
+                "say": "ఒక్కోసారి ఒక error మాత్రమే సరిచేసి, save చేసి మళ్లీ run చేయండి.",
+            },
+            {
+                "label": "STEP 41.2",
+                "type": "STEP",
+                "show": "A new error may appear",
+                "say": "ఒకటి పోయాక కొత్త error కనిపించొచ్చు.",
+            },
+            {
+                "label": "STEP 41.3",
+                "type": "STEP",
+                "show": "That is progress, not failure",
+                "say": "అంటే మీరు ముందుకు వెళ్తున్నారని అర్థం — అది progress, failure కాదు.",
+            },
+        ],
+        "check": "I know to fix one error at a time.",
+    },
+    {
+        "id": "s42",
+        "sceneNo": 42,
+        "chapter": "Chapter 5 - Idea 4: Read an error",
+        "kind": "EXPLAIN",
+        "title": "Use your error log",
+        "diagram": None,
+        "steps": [
+            {
+                "label": "STEP 42.1",
+                "type": "STEP",
+                "show": "Write the error message",
+                "say": "మీ error log లో వచ్చిన error message ని రాయండి.",
+            },
+            {
+                "label": "STEP 42.2",
+                "type": "STEP",
+                "show": "Write the cause",
+                "say": "ఆ error ఎందుకు వచ్చిందో దాని cause రాయండి.",
+            },
+            {
+                "label": "STEP 42.3",
+                "type": "STEP",
+                "show": "Write the fix",
+                "say": "దాన్ని ఎలా సరిచేశారో ఆ fix కూడా రాయండి.",
+            },
+        ],
+        "check": "I know how to log an error.",
+    },
+    {
+        "id": "s43",
+        "sceneNo": 43,
+        "chapter": "Chapter 5 - Idea 4: Read an error",
+        "kind": "TRY IT",
+        "title": "Try it: Did you mean",
+        "diagram": None,
+        "steps": [
+            {
+                "label": "QUESTION 43.1",
+                "type": "QUESTION",
+                "show": "Python says: Did you mean: print. What does it tell you?",
+                "say": "ఇప్పుడు మీరు try చేయండి. ఇక్కడ pause చేసి చెప్పండి. Python Did you mean print అంటోంది — అది ఏం చెప్తోంది?",
+            },
+            {
+                "label": "ANSWER 43.2",
+                "type": "ANSWER",
+                "show": "You probably made a typing slip in the name.",
+                "say": "Answer: పేరు టైప్ చేయడంలో చిన్న తప్పు జరిగింది, Python సరైన పేరుని సూచిస్తోంది.",
+            },
+        ],
+        "check": "",
+    },
+    {
+        "id": "s44",
+        "sceneNo": 44,
+        "chapter": "Chapter 5 - Idea 4: Read an error",
+        "kind": "TRY IT",
+        "title": "Try it: which error",
+        "diagram": None,
+        "steps": [
+            {
+                "label": "QUESTION 44.1",
+                "type": "QUESTION",
+                "show": "A closing quotation mark is missing. Which error?",
+                "say": "Next question. ఇక్కడ pause చేసి చెప్పండి. Closing quotation mark లేకపోతే ఏ error వస్తుంది?",
+            },
+            {
+                "label": "ANSWER 44.2",
+                "type": "ANSWER",
+                "show": "SyntaxError (unterminated string literal).",
+                "say": "Answer: SyntaxError, unterminated string literal.",
+            },
+        ],
+        "check": "",
+    },
+    {
+        "id": "s45",
+        "sceneNo": 45,
+        "chapter": "Chapter 5 - Idea 4: Read an error",
+        "kind": "RECAP",
+        "title": "Recap: errors",
+        "diagram": None,
+        "steps": [
+            {
+                "label": "STEP 45.1",
+                "type": "STEP",
+                "show": "Read the last line first; fix one at a time",
+                "say": "Recap: Error చివరి line ని మొదట చదవండి, line number చూడండి, ఒక్కో తప్పుని సరిచేసి error log లో రాయండి.",
+            },
+        ],
+        "check": "I can read and fix a simple error.",
+    },
+
+    # Chapter 6 - Check and finish Phase 0
+    {
+        "id": "s46",
+        "sceneNo": 46,
+        "chapter": "Chapter 6 - Check and finish Phase 0",
+        "kind": "EXPLAIN",
+        "title": "Your checklist",
+        "diagram": None,
+        "steps": [
+            {
+                "label": "STEP 46.1",
+                "type": "STEP",
+                "show": "hello.py runs and shows Hello, world!",
+                "say": "మీ hello dot pie file run అయి Hello, world అని చూపిస్తోంది.",
+            },
+            {
+                "label": "STEP 46.2",
+                "type": "STEP",
+                "show": "my_first_program.py shows three lines",
+                "say": "మీ three line program మూడు lines ని చక్కగా చూపిస్తోంది.",
+            },
+            {
+                "label": "STEP 46.3",
+                "type": "STEP",
+                "show": "You fixed the four mistakes",
+                "say": "మీరు ఆ నాలుగు common mistakes ని కూడా స్వయంగా సరిచేశారు.",
+            },
+        ],
+        "check": "I can check my own work.",
+    },
+    {
+        "id": "s47",
+        "sceneNo": 47,
+        "chapter": "Chapter 6 - Check and finish Phase 0",
+        "kind": "EXPLAIN",
+        "title": "Good habits",
+        "diagram": None,
+        "steps": [
+            {
+                "label": "STEP 47.1",
+                "type": "STEP",
+                "show": "Save before you run",
+                "say": "ఎప్పుడూ run చేసే ముందు save చేయండి.",
+            },
+            {
+                "label": "STEP 47.2",
+                "type": "STEP",
+                "show": "Run from the right folder",
+                "say": "P w d చూసి సరైన folder లోనే run చేయండి.",
+            },
+            {
+                "label": "STEP 47.3",
+                "type": "STEP",
+                "show": "Read the last line first",
+                "say": "Error వస్తే ఎప్పుడూ చివరి line మొదట చదవండి.",
+            },
+        ],
+        "check": "I know three good habits.",
+    },
+    {
+        "id": "s48",
+        "sceneNo": 48,
+        "chapter": "Chapter 6 - Check and finish Phase 0",
+        "kind": "EXPLAIN",
+        "title": "You finished Phase 0",
+        "diagram": None,
+        "steps": [
+            {
+                "label": "STEP 48.1",
+                "type": "STEP",
+                "show": "Phase 0 is complete",
+                "say": "అభినందనలు! Phase zero పూర్తిగా పూర్తయింది.",
+            },
+            {
+                "label": "STEP 48.2",
+                "type": "STEP",
+                "show": "You can run real Python",
+                "say": "ఇప్పుడు మీరు నిజమైన Python programs రాసి run చేయగలరు.",
+            },
+            {
+                "label": "STEP 48.3",
+                "type": "STEP",
+                "show": "Phase 1 starts with Video 9",
+                "say": "తర్వాత Video nine నుండి మన Phase one మొదలవుతుంది.",
+            },
+        ],
+        "check": "I finished Phase 0.",
+    },
+    {
+        "id": "s49",
+        "sceneNo": 49,
+        "chapter": "Chapter 6 - Check and finish Phase 0",
+        "kind": "EXPLAIN",
+        "title": "How to review this video",
+        "diagram": None,
+        "steps": [
+            {
+                "label": "STEP 49.1",
+                "type": "STEP",
+                "show": "Review after 1 day",
+                "say": "ఈ video ని one day తర్వాత ఒకసారి review చేయండి.",
+            },
+            {
+                "label": "STEP 49.2",
+                "type": "STEP",
+                "show": "Review again after 1 week",
+                "say": "తర్వాత one week కి మళ్లీ review చేయండి.",
+            },
+            {
+                "label": "STEP 49.3",
+                "type": "STEP",
+                "show": "And once more after 1 month",
+                "say": "చివరగా one month తర్వాత ఇంకోసారి గుర్తు తెచ్చుకోండి.",
+            },
+        ],
+        "check": "I know when to review.",
+    },
+    {
+        "id": "s50",
+        "sceneNo": 50,
+        "chapter": "Chapter 6 - Check and finish Phase 0",
+        "kind": "EXPLAIN",
+        "title": "Your next step",
+        "diagram": None,
+        "steps": [
+            {
+                "label": "STEP 50.1",
+                "type": "STEP",
+                "show": "Next: Video 9: Text in Python",
+                "say": "తర్వాత Video nine లో Python లో text, అంటే strings, quotes మరియు print గురించి నేర్చుకుంటారు.",
+            },
+            {
+                "label": "STEP 50.2",
+                "type": "STEP",
+                "show": "You will learn strings step by step",
+                "say": "Strings ని ప్రతి చిన్న విషయం వివరంగా step by step నేర్చుకుంటారు.",
+            },
+            {
+                "label": "STEP 50.3",
+                "type": "STEP",
+                "show": "Keep your notebook ready",
+                "say": "మీ notebook ని ready గా పెట్టుకోండి.",
+            },
+        ],
+        "check": "I know my next step.",
+    },
+    {
+        "id": "s51",
+        "sceneNo": 51,
+        "chapter": "Chapter 6 - Check and finish Phase 0",
+        "kind": "RECAP",
+        "title": "Final recap",
+        "diagram": None,
+        "steps": [
+            {
+                "label": "STEP 51.1",
+                "type": "STEP",
+                "show": "File, print, run, errors",
+                "say": "Final recap: Python file, print, run చేయడం మరియు errors చదవడం అనే నాలుగు ideas నేర్చుకున్నాం.",
+            },
+            {
+                "label": "STEP 51.2",
+                "type": "STEP",
+                "show": "Read the last line first",
+                "say": "Error వస్తే ఎప్పుడూ దాని చివరి line ని మొదట చదవండి.",
+            },
+            {
+                "label": "STEP 51.3",
+                "type": "STEP",
+                "show": "You control the pace",
+                "say": "Learning pace మీ చేతిలోనే ఉంది, అస్సలు తొందర లేదు.",
+            },
+        ],
+        "check": "I can explain all four ideas.",
+    },
+    {
+        "id": "s52",
+        "sceneNo": 52,
+        "chapter": "Chapter 6 - Check and finish Phase 0",
+        "kind": "EXPLAIN",
+        "title": "Next: Video 9",
+        "diagram": "next_v9",
+        "steps": [
+            {
+                "label": "STEP 52.1",
+                "type": "STEP",
+                "show": "Next Video 9 (Phase 1): Text in Python — Strings & Quotes",
+                "say": "తర్వాత Video nine తో Phase one లోకి అడుగుపెట్టి, Python లో strings మరియు text ని ఎలా వాడాలో చూద్దాం.",
+            },
+            {
+                "label": "STEP 52.2",
+                "type": "STEP",
+                "show": "See you in Video 9 — మళ్ళీ కలుద్దాం!",
+                "say": "Video nine లో మళ్ళీ కలుద్దాం! Phase zero పూర్తి చేసినందుకు అభినందనలు మరియు ధన్యవాదాలు.",
+            },
+        ],
+        "check": "",
+    },
+]
+
+assert len(SCENES) == 52, f"Expected 52 scenes, got {len(SCENES)}"
+total_steps = sum(len(s["steps"]) for s in SCENES)
+assert total_steps == 136, f"Expected 136 steps, got {total_steps}"
+
+for s in SCENES:
+    s["accent"] = ACCENT_BY_CHAPTER[s["chapter"]]
+    s["lines"] = [st["say"] for st in s["steps"]]
+    s["estSec"] = len(s["steps"]) * 8 + (3 if s["check"] else 0) + 2
+
+json_payload = [
+    {
+        "id": s["id"],
+        "sceneNo": s["sceneNo"],
+        "chapter": s["chapter"],
+        "kind": s["kind"],
+        "title": s["title"],
+        "diagram": s["diagram"],
+        "check": s["check"],
+        "steps": s["steps"],
+        "lines": s["lines"],
+    }
+    for s in SCENES
+]
+os.makedirs(os.path.dirname(JSON_OUT), exist_ok=True)
+with open(JSON_OUT, "w", encoding="utf-8") as f:
+    json.dump(json_payload, f, ensure_ascii=False, indent=2)
+
+ts_scenes = [
+    {
+        "id": s["id"],
+        "sceneNo": s["sceneNo"],
+        "chapter": s["chapter"],
+        "kind": s["kind"],
+        "title": s["title"],
+        "diagram": s["diagram"],
+        "check": s["check"],
+        "steps": s["steps"],
+        "accent": s["accent"],
+        "estSec": s["estSec"],
+        "lines": s["lines"],
+    }
+    for s in SCENES
+]
+
+ts_code = """// Auto-generated from scripts/build_script_v8.py
+// VIDEO 8 (Pack v4): Your first program: print, running a file and reading an error (51 Section 7 scenes / 134 steps + Scene 52 teaser = 52 scenes, 136 steps)
+export type StepType = "STEP" | "QUESTION" | "ANSWER";
+export type SceneKind = "EXPLAIN" | "PICTURE" | "TRY IT" | "RECAP";
+
+export type StepSpec = {
+  label: string;
+  type: StepType;
+  show: string;
+  say: string;
+};
+
+export type SceneSpec = {
+  id: string;
+  sceneNo: number;
+  chapter: string;
+  kind: SceneKind;
+  title: string;
+  diagram: string | null;
+  check: string;
+  steps: StepSpec[];
+  accent: string;
+  estSec: number;
+  lines: string[];
+};
+
+export const SCENES: SceneSpec[] = """ + json.dumps(ts_scenes, ensure_ascii=False, indent=2) + ";\n"
+
+with open(TS_OUT, "w", encoding="utf-8") as f:
+    f.write(ts_code)
+
+print(f"Generated Video 8 (Pack v4, non-repetitive): {len(SCENES)} scenes, {total_steps} steps!")

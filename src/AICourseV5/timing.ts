@@ -1,13 +1,15 @@
 import { SCENES } from "./script";
 import { FPS } from "./theme";
 
+// Smooth natural pacing: 0.47s natural breath between lines (zero dead-air pauses)
 export const LEAD = 8;
-export const GAP = 9;
-export const TAIL = 20;
+export const GAP = 14;   // ~0.47s smooth transition pause between steps
+export const TAIL = 24;  // 0.8s hold at end of scene
 
 export type RoadmapProps = {
   durations: number[];
   lineFrames: (number[] | null)[];
+  speechFrames: (number[] | null)[];
   voiceReady: boolean;
   subtitles: boolean;
   music: boolean;
@@ -48,7 +50,7 @@ export const lineStarts = (lines: string[], dur: number): number[] => lineSpans(
 
 export type Cue = { s: number; e: number; t: string };
 
-const splitText = (text: string, max = 100): string[] => {
+const splitText = (text: string, max = 175): string[] => {
   const words = text.split(" ");
   const out: string[] = [];
   let cur = "";
@@ -62,17 +64,22 @@ const splitText = (text: string, max = 100): string[] => {
   return out;
 };
 
-export const cuesFor = (lines: string[], dur: number): Cue[] => {
+export const cuesFor = (lines: string[], dur: number, speechFrames?: number[] | null): Cue[] => {
   const spans = lineSpans(lines, dur);
   const cues: Cue[] = [];
   lines.forEach((ln, i) => {
     const { s, e } = spans[i];
+    const spokenEnd = speechFrames && speechFrames[i] ? Math.min(e, s + speechFrames[i] + 36) : e;
     const parts = splitText(ln);
-    const tot = parts.reduce((a, p) => a + p.length, 0);
+    const tot = parts.reduce((a, p) => a + p.length, 0) || 1;
     let acc = s;
     parts.forEach((p, k) => {
-      const d = ((e - s) * p.length) / tot;
-      cues.push({ s: Math.round(acc), e: Math.round(acc + d) + (k === parts.length - 1 ? GAP - 2 : 0), t: p });
+      const d = ((spokenEnd - s) * p.length) / tot;
+      cues.push({
+        s: Math.round(acc),
+        e: Math.round(acc + d) + (k === parts.length - 1 ? 10 : 0),
+        t: p,
+      });
       acc += d;
     });
   });

@@ -1,301 +1,1616 @@
 [
   {
-    "id": "h01",
-    "title": "Introduction and Recap",
+    "id": "s01",
+    "sceneNo": 1,
+    "chapter": "Chapter 1 - Welcome and warm-up",
+    "kind": "EXPLAIN",
+    "title": "Welcome",
+    "diagram": null,
+    "check": "I know what today's video is about.",
+    "steps": [
+      {
+        "label": "STEP 01.1",
+        "type": "STEP",
+        "show": "Video 6: Install VS Code",
+        "say": "నమస్కారం! Video six కి welcome. ఈ రోజు మనం code రాసే program అయిన VS Code ని install చేద్దాం."
+      },
+      {
+        "label": "STEP 01.2",
+        "type": "STEP",
+        "show": "Four ideas: editor, install, look, extension",
+        "say": "ఈ రోజు editor అంటే ఏమిటి, దాన్ని ఎలా install చేయాలి, కళ్ళకు సులువుగా ఎలా set చేయాలి, మరియు Python extension అనే four ideas నేర్చుకుందాం."
+      },
+      {
+        "label": "STEP 01.3",
+        "type": "STEP",
+        "show": "No code today. One careful install.",
+        "say": "ఈ రోజు కూడా Python code రాయడం లేదు, కేవలం ఒక జాగ్రత్త install మాత్రమే."
+      }
+    ],
     "lines": [
-      "హలో ఫ్రెండ్స్! మన Complete AI Engineer Course కి అందరికీ సాదర స్వాగతం.",
-      "మన previous video లో Python Conditional Statements గురించి చాలా వివరంగా నేర్చుకున్నాం.",
-      "if, elif, మరియు else తో మన program లో decisions ఎలా తీసుకోవాలో natural గా తెలుసుకున్నాం.",
-      "అలాగే conditional logic తో ఒక real-world Student Result System ప్రాజెక్ట్ ని కూడా మనం build చేశాం.",
-      "ఈ రోజు వీడియో లో ప్రోగ్రామింగ్ లో అత్యంత ముఖ్యమైన concept అయిన Loops గురించి నేర్చుకోబోతున్నాం.",
-      "ముందుగా loops ఎందుకు అవసరమో ఒక practical real-world example ద్వారా ఆలోచిద్దాం.",
-      "ఉదాహరణకు మీరు screen పై 'Hello' అనే పదాన్ని పది సార్లు వరుసగా print చేయాలి అనుకుంటున్నారు.",
-      "ఒకవేళ loops అనే concept లేకపోతే, మీరు పది సార్లు print('Hello') అని విడివిడిగా టైప్ చేయాల్సి వస్తుంది.",
-      "కానీ పది సార్లు కాకుండా, వంద సార్లు లేదా వెయ్యి సార్లు print చేయాల్సి వస్తే పరిస్థితి ఏమిటి?",
-      "ఒకే code ని మళ్ళీ మళ్ళీ వందల సార్లు copy paste చేయడం ఏ ప్రోగ్రామర్ కి కూడా మంచి పద్ధతి కాదు.",
-      "కంప్యూటర్ అంటేనే కష్టమైన repetitive పనులను చిటికెలో సులభంగా చేసే మిషన్, అందుకే మనం Loops ని ఉపయోగిస్తాం.",
-      "Loops సహాయంతో మనం రాసిన ఒకే చిన్న code block ని computer చేత automatically ఎన్నిసార్లయినా execute చేయించవచ్చు.",
-      "ఈ రోజు వీడియో లో మనం నేర్చుకోబోయే ముఖ్యమైన concept roadmap ఇది:",
-      "మొదటిది, Loops అంటే ఏమిటి మరియు practical గా అవి ఎలా పనిచేస్తాయి.",
-      "రెండవది, Python లో మోస్ట్ పాపులర్ అయిన for loop యొక్క working structure.",
-      "మూడవది, range() function ని ఉపయోగించి numbers sequence ని ఎలా generate చేయాలి.",
-      "నాలుగవది, condition ఆధారంగా పనులను repeat చేసే while loop.",
-      "ఐదవది, loop execution flow ని control చేసే break మరియు continue keywords.",
-      "ఆరవది, ఒక loop లోపల మరొక loop రాసే Nested Loops concept.",
-      "ఏడవది, ఒక practical Multiplication Table Generator mini project ని లైవ్ గా build చేయడం.",
-      "మరి ఏమాత్రం ఆలస్యం చేయకుండా, రండి practical coding మొదలుపెడదాం!"
+      "నమస్కారం! Video six కి welcome. ఈ రోజు మనం code రాసే program అయిన VS Code ని install చేద్దాం.",
+      "ఈ రోజు editor అంటే ఏమిటి, దాన్ని ఎలా install చేయాలి, కళ్ళకు సులువుగా ఎలా set చేయాలి, మరియు Python extension అనే four ideas నేర్చుకుందాం.",
+      "ఈ రోజు కూడా Python code రాయడం లేదు, కేవలం ఒక జాగ్రత్త install మాత్రమే."
     ]
   },
   {
-    "id": "h02",
-    "title": "What are Loops?",
+    "id": "s02",
+    "sceneNo": 2,
+    "chapter": "Chapter 1 - Welcome and warm-up",
+    "kind": "EXPLAIN",
+    "title": "Why this video",
+    "diagram": null,
+    "check": "I know why VS Code comes now.",
+    "steps": [
+      {
+        "label": "STEP 02.1",
+        "type": "STEP",
+        "show": "Code needs a good place to live",
+        "say": "మనం రాసే code కి ఒక మంచి, క్రమమైన చోటు కావాలి."
+      },
+      {
+        "label": "STEP 02.2",
+        "type": "STEP",
+        "show": "VS Code is where you will write every program",
+        "say": "ఈ course లో మీరు ప్రతి program ని VS Code లోనే రాస్తారు."
+      },
+      {
+        "label": "STEP 02.3",
+        "type": "STEP",
+        "show": "We set it up once, carefully",
+        "say": "అందుకే ఒక్కసారి, జాగ్రత్తగా దాన్ని set up చేసుకుందాం."
+      }
+    ],
     "lines": [
-      "Loop అంటే, మనం ఇచ్చిన ఒక code block ని మనం నిర్దేశించినన్ని సార్లు మళ్ళీ మళ్ళీ execute చేసే సులువైన విధానం.",
-      "ఉదాహరణకు, 1 నుండి 5 వరకు numbers ని screen పై వరుసగా print చేయాలి అనుకుందాం.",
-      "Loop లేకుండా రాస్తే print(1), print(2), print(3), print(4), print(5) అని ప్రతి number కి విడివిడిగా రాయాలి.",
-      "ఇది కేవలం 5 numbers కాబట్టి సరిపోయింది, కానీ 1 నుండి 1,000 వరకు numbers ని print చేయాల్సి వస్తే?",
-      "1,000 సార్లు print statement రాయడం ఎంత కష్టమో మరియు ఎంత సమయం వృధా అవుతుందో ఆలోచించండి.",
-      "అందుకే smart developers ఎప్పుడూ Loops ని ఉపయోగించి కేవలం రెండే రెండు lines లో ఈ పనిని పూర్తి చేస్తారు.",
-      "Python లో repetitive tasks ని handle చేయడానికి మనకు ముఖ్యంగా రెండు రకాల loops అందుబాటులో ఉన్నాయి.",
-      "మొదటిది fixed sequence కోసం for loop, మరియు రెండవది condition-based repetition కోసం while loop.",
-      "రండి, ఇప్పుడు ఈ రెండింటిని practical coding examples తో line by line చాలా సులభంగా అర్థం చేసుకుందాం."
+      "మనం రాసే code కి ఒక మంచి, క్రమమైన చోటు కావాలి.",
+      "ఈ course లో మీరు ప్రతి program ని VS Code లోనే రాస్తారు.",
+      "అందుకే ఒక్కసారి, జాగ్రత్తగా దాన్ని set up చేసుకుందాం."
     ]
   },
   {
-    "id": "h03",
-    "title": "The for Loop",
+    "id": "s03",
+    "sceneNo": 3,
+    "chapter": "Chapter 1 - Welcome and warm-up",
+    "kind": "TRY IT",
+    "title": "Warm-up 1",
+    "diagram": null,
+    "check": "",
+    "steps": [
+      {
+        "label": "QUESTION 03.1",
+        "type": "QUESTION",
+        "show": "What does the Python interpreter do?",
+        "say": "Video five నుండి మూడు quick questions తో మొదలుపెడదాం. Question one. ఇక్కడ pause చేసి చెప్పండి. Python interpreter ఏం చేస్తుంది?"
+      },
+      {
+        "label": "ANSWER 03.2",
+        "type": "ANSWER",
+        "show": "It reads your Python instructions and runs them.",
+        "say": "Answer: అది మీ Python instructions ని చదివి, వాటిని run చేస్తుంది."
+      }
+    ],
     "lines": [
-      "ముందుగా, మన programming లో నిత్యం ఉపయోగించే for loop గురించి వివరంగా తెలుసుకుందాం.",
-      "For loop ని సాధారణంగా ఎన్నిసార్లు repeat చేయాలో ముందే తెలిసినప్పుడు, లేదా ఒక sequence పై iterate చేయడానికి వాడతాం.",
-      "ఉదాహరణకు 1 నుండి 5 వరకు numbers ని print చేయడం, లేదా list లోని items ని ఒక్కొక్కటిగా process చేయడం.",
-      "దీని basic syntax చాలా natural గా ఉంటుంది: for variable in sequence, followed by colon.",
-      "Sequence అనే పదం చూసి కంగారు పడకండి, Sequence అంటే ఒక క్రమ పద్ధతిలో ఉన్న values లేదా numbers వరుస.",
-      "రండి, విఎస్ కోడ్ లో for_loop.py అనే file ని open చేసి మన first loop program ని రాసి చూద్దాం.",
-      "ఇక్కడ మనం రాసిన code ని ఒక్కొక్క line చాలా స్పష్టంగా అర్థం చేసుకుందాం.",
-      "మొదట మనం for అనే keyword ని రాస్తాం, ఇది Python కి ఒక loop మొదలవుతోంది అని చెబుతుంది.",
-      "తర్వాత i అనే loop variable ని రాస్తాం, ఇది ప్రతి round లో కొత్త number ని తనలో store చేసుకుంటుంది.",
-      "తర్వాత in range(5) అని రాస్తాం, ఇది loop కి కావలసిన values ని అందిస్తుంది.",
-      "ఈ range(5) function, 0 నుండి మొదలుపెట్టి 4 వరకు మొత్తం 5 numbers ని generate చేస్తుంది.",
-      "ఈ loop ఒక్కొక్క number ని వరుసగా తీసుకుని, i అనే variable లో పెట్టి లోపలి code ని run చేస్తుంది.",
-      "లోపల ఉన్న print(i) statement, ఆ iteration లో i లో ఏ number ఉందో దాన్ని screen పై print చేస్తుంది.",
-      "ఇప్పుడు ఈ program ని terminal లో run చేసి, ప్రతి round లో i value ఎలా మారుతుందో గమనిద్దాం.",
-      "ఇక్కడ మీరు ఒక చాలా important విషయాన్ని ఖచ్చితంగా గమనించాలి.",
-      "మనం code లో range(5) అని రాశాం, కానీ output లో 0, 1, 2, 3, 4 వచ్చి 4 దగ్గరే ఆగిపోయింది.",
-      "ఎందుకంటే Python లో range() ఎల్లప్పుడూ default గా 0 తో మొదలవుతుంది, మరియు చివరి stop number ని include చేయదు.",
-      "మరి మనకు 1 నుండి 5 వరకు numbers కావాలంటే ఏం చేయాలో ఇప్పుడు చూద్దాం.",
-      "దానికోసం మనం range(1, 6) అని రాయాలి, ఇక్కడ 1 అనేది start number, మరియు 6 అనేది stop number.",
-      "ఎప్పుడూ గుర్తుంచుకోండి, Python లో stop number ఎప్పటికీ result లో include అవ్వదు, దానికి ముందే ఆగుతుంది.",
-      "ఇప్పుడు run చేస్తే loop 1, 2, 3, 4, మరియు 5 ని perfectly screen పై print చేస్తుంది!"
+      "Video five నుండి మూడు quick questions తో మొదలుపెడదాం. Question one. ఇక్కడ pause చేసి చెప్పండి. Python interpreter ఏం చేస్తుంది?",
+      "Answer: అది మీ Python instructions ని చదివి, వాటిని run చేస్తుంది."
     ]
   },
   {
-    "id": "h04",
-    "title": "Understanding range()",
+    "id": "s04",
+    "sceneNo": 4,
+    "chapter": "Chapter 1 - Welcome and warm-up",
+    "kind": "TRY IT",
+    "title": "Warm-up 2",
+    "diagram": null,
+    "check": "",
+    "steps": [
+      {
+        "label": "QUESTION 04.1",
+        "type": "QUESTION",
+        "show": "Which Python versions do we use and avoid?",
+        "say": "Question two. ఇక్కడ pause చేసి చెప్పండి. మనం ఏ Python versions వాడతాం, ఏది వద్దు?"
+      },
+      {
+        "label": "ANSWER 04.2",
+        "type": "ANSWER",
+        "show": "Use 3.14.2 or newer (3.13 also works). Avoid exactly 3.14.1.",
+        "say": "Answer: three point one four point two లేదా కొత్తది వాడతాం, three point one three కూడా పనిచేస్తుంది; కానీ సరిగ్గా three point one four point one వద్దు."
+      }
+    ],
     "lines": [
-      "ఇప్పుడు Python లో loop రాయడానికి ఎంతో అవసరమైన range() function ని పూర్తిగా master చేద్దాం.",
-      "Python లో range() function ని మనం 3 రకాలుగా చాలా flexibile గా ఉపయోగించవచ్చు.",
-      "మొదటి రూపం: range(stop). కేవలం ఒకే number ఇస్తే అది stop value గా పనిచేస్తుంది.",
-      "ఉదాహరణకు range(5) అని రాస్తే, అది 0 నుండి మొదలై 0, 1, 2, 3, 4 వరకు numbers ని ఇస్తుంది.",
-      "గుర్తుంచుకోండి: ఇది default గా 0 తో మొదలై, సరిగ్గా 5 కంటే ముందే ఒక number తక్కువతో ఆగిపోతుంది.",
-      "రెండవ రూపం: range(start, stop). ఇక్కడ మనం ఎక్కడి నుండి మొదలుపెట్టాలో, ఎక్కడ ఆపాలో రెండూ చెబుతాం.",
-      "ఉదాహరణకు range(2, 7) అని రాస్తే, loop 2 తో మొదలై 2, 3, 4, 5, 6 వరకు values ని ఇస్తుంది.",
-      "ఇక్కడ loop ఖచ్చితంగా 2 తో మొదలవుతుంది, మరియు 7 కి ముందే అంటే 6 దగ్గర పూర్తవుతుంది.",
-      "మూడవ రూపం: range(start, stop, step). ఇక్కడ మనం మూడవ value గా step ని కూడా ఇవ్వవచ్చు.",
-      "ఈ మూడవ value ని programming లో STEP అంటారు, అంటే ప్రతి round కి ఎంత దూరం ముందుకు వెళ్ళాలో చెబుతుంది.",
-      "ప్రతి iteration లో number ని ఎంత పెంచాలి లేదా ఎంత తగ్గించాలి అనేది ఈ step value నిర్ణయిస్తుంది.",
-      "ఉదాహరణకు range(2, 11, 2) అని రాస్తే, Python 2, 4, 6, 8, 10 అని 2 చొప్పున జంప్ చేస్తూ ఇస్తుంది.",
-      "ఇక్కడ step 2 కాబట్టి, ప్రతి iteration లో పాత number కి 2 add అవుతూ ముందడుగు వేస్తుంది.",
-      "Step విలువను బట్టి మనం odd numbers ని గానీ, even numbers ని గానీ సులభంగా generate చేసుకోవచ్చు.",
-      "ఇంతే కాకుండా, మనం negative step ని ఉపయోగించి వెనక్కి reverse countdown కూడా చేయవచ్చు.",
-      "ఉదాహరణకు range of 5, 0, మైనస్ 1 అని రాస్తే, 5 నుండి మొదలై 5, 4, 3, 2, 1 వరకు వెనక్కి తగ్గుతూ వస్తుంది.",
-      "ఇక్కడ step మైనస్ ఒకటి ఇచ్చాం కాబట్టి, ప్రతి round లో సంఖ్య 1 చొప్పున తగ్గుతూ reverse counting చేస్తుంది.",
-      "range() యొక్క ఈ 3 forms ని ఎల్లప్పుడూ గుర్తుంచుకోండి, Python లో ఇవి చాలా చోట్ల ఉపయోగపడతాయి!"
+      "Question two. ఇక్కడ pause చేసి చెప్పండి. మనం ఏ Python versions వాడతాం, ఏది వద్దు?",
+      "Answer: three point one four point two లేదా కొత్తది వాడతాం, three point one three కూడా పనిచేస్తుంది; కానీ సరిగ్గా three point one four point one వద్దు."
     ]
   },
   {
-    "id": "h05",
-    "title": "Practical for Loop Examples",
+    "id": "s05",
+    "sceneNo": 5,
+    "chapter": "Chapter 1 - Welcome and warm-up",
+    "kind": "TRY IT",
+    "title": "Warm-up 3",
+    "diagram": null,
+    "check": "",
+    "steps": [
+      {
+        "label": "QUESTION 05.1",
+        "type": "QUESTION",
+        "show": "On Windows, why type py install 3.14 first?",
+        "say": "Question three. ఇక్కడ pause చేసి చెప్పండి. Windows లో py install three point one four ని ముందు ఎందుకు type చేస్తాం?"
+      },
+      {
+        "label": "ANSWER 05.2",
+        "type": "ANSWER",
+        "show": "So Windows does not install the newest, 3.15, by itself.",
+        "say": "Answer: Windows తనంతట తానుగా newest version అయిన three point fifteen ని install చేయకుండా ఉండటానికి."
+      }
+    ],
     "lines": [
-      "ఇప్పుడు మనం నేర్చుకున్న for loop తో రెండు practical programming examples ని solve చేద్దాం.",
-      "మొదటి Example: 1 నుండి 10 వరకు ఉన్న కేవలం Even Numbers ని మాత్రమే screen పై print చేయడం.",
-      "దానికోసం విఎస్ కోడ్ లో even_numbers.py అనే file ని create చేసి code రాద్దాం.",
-      "రండి, ఈ logic ని step by step పరిశీలిద్దాం: loop 1 నుండి 10 వరకు వెళ్తూ ప్రతి number ని test చేస్తుంది.",
-      "For loop లో range(1, 11) రాశాం, కాబట్టి ఇది 1 నుండి 10 వరకు వరుసగా numbers ని అందిస్తుంది.",
-      "Loop లోపల if i % 2 == 0 condition రాశాం, అంటే ఆ number ని 2 తో భాగిస్తే remainder సున్నా వస్తుందా అని చూస్తుంది.",
-      "Remainder సున్నా వస్తే ఆ number ఖచ్చితంగా even number అని అర్థం, అప్పుడు condition true అవుతుంది.",
-      "కాబట్టి మన program కేవలం 2, 4, 6, 8, 10 అనే even numbers ని మాత్రమే screen పై display చేస్తుంది.",
-      "ఇప్పుడు రెండవ Example చూద్దాం: 1 నుండి 5 వరకు ఉన్న numbers అన్నింటి Total Sum ని calculate చేయడం.",
-      "దీనికోసం sum_numbers.py అనే file ని create చేసి లైవ్ గా code రాసి execute చేద్దాం.",
-      "ఈ accumulator pattern programming లో చాలా ముఖ్యం, దీన్ని step by step వివరంగా అర్థం చేసుకుందాం.",
-      "మొదట total = 0 అని ఒక accumulator variable ని create చేసుకుని ప్రారంభ విలువ 0 గా సెట్ చేస్తాం.",
-      "తర్వాత for loop range(1, 6) తో 1 నుండి 5 వరకు ఒక్కొక్క సంఖ్యను వరుసగా బయటకు తీస్తుంది.",
-      "ప్రతి round లో total = total + i ద్వారా ఆ సంఖ్య పాత total కి add అవుతూ కొత్త మొత్తాన్ని నిల్వ చేస్తుంది.",
-      "ఈ iteration table ని గమనించండి: 1 add అయితే 1, 2 add అయితే 3, 3 add అయితే 6, 4 add అయితే 10, 5 add అయితే 15 అవుతుంది.",
-      "Loop పూర్తయ్యాక, చివర్లో print(Total, total) run అయి screen పై Total: 15 అని display చేస్తుంది.",
-      "ఒక variable ని loop లో మళ్ళీ మళ్ళీ update చేసే ఈ accumulator pattern ని software development లో విస్తృతంగా వాడతారు."
+      "Question three. ఇక్కడ pause చేసి చెప్పండి. Windows లో py install three point one four ని ముందు ఎందుకు type చేస్తాం?",
+      "Answer: Windows తనంతట తానుగా newest version అయిన three point fifteen ని install చేయకుండా ఉండటానికి."
     ]
   },
   {
-    "id": "h06",
-    "title": "The while Loop",
+    "id": "s06",
+    "sceneNo": 6,
+    "chapter": "Chapter 2 - Idea 1: The editor and its three pieces",
+    "kind": "EXPLAIN",
+    "title": "Why an editor?",
+    "diagram": null,
+    "check": "I know why a code editor helps.",
+    "steps": [
+      {
+        "label": "STEP 06.1",
+        "type": "STEP",
+        "show": "Code is just text",
+        "say": "Code అంటే సాధారణ text మాత్రమే."
+      },
+      {
+        "label": "STEP 06.2",
+        "type": "STEP",
+        "show": "You can write it in any text editor",
+        "say": "మీరు దాన్ని Notepad లాంటి ఏ text editor లో అయినా రాయొచ్చు."
+      },
+      {
+        "label": "STEP 06.3",
+        "type": "STEP",
+        "show": "A code editor adds colours, hints and a run button",
+        "say": "కానీ ఒక code editor మీకు colours, smart hints, మరియు run button ఇచ్చి పనిని చాలా సులభం చేస్తుంది."
+      }
+    ],
     "lines": [
-      "ఇప్పుడు మనం Python లో రెండవ ముఖ్యమైన loop అయిన while loop గురించి లోతుగా నేర్చుకుందాం.",
-      "While loop అనేది, మనం ఇచ్చిన condition TRUE గా ఉన్నంత సేపు ఆ code block ని మళ్ళీ మళ్ళీ repeat చేస్తూనే ఉంటుంది.",
-      "దీని syntax చాలా clean గా ఉంటుంది: while condition, followed by colon, and indented statements.",
-      "రండి, ఒక practical counting program ద్వారా while loop execution cycle ని క్లియర్ గా చూద్దాం.",
-      "విఎస్ కోడ్ లో while_loop.py అనే file ని create చేసి 1 నుండి 5 వరకు numbers print చేసే program రాద్దాం.",
-      "ఈ code ని line by line జాగ్రత్తగా అర్థం చేసుకుందాం.",
-      "మొదట i = 1 అని ఒక counter variable ని initialize చేసి starting value 1 గా పెట్టాం.",
-      "తర్వాత while i <= 5 అని రాశాం, అంటే i విలువ 5 లేదా అంతకంటే తక్కువగా ఉన్నంతవరకు loop రన్ అవ్వాలి.",
-      "Condition true అయిన ప్రతిసారి లోపలికి వెళ్లి print(i) ద్వారా ఆ number ని display చేస్తుంది.",
-      "ఆ తర్వాత i = i + 1 ద్వారా counter ని 1 పెంచుతాం, ఇది చాలా ముఖ్యమైన అడుగు.",
-      "Condition false అయ్యేంతవరకు ఈ cycle ఆగకుండా వరుసగా తిరుగుతూనే ఉంటుంది.",
-      "రండి, ప్రతి iteration లో ఏం జరుగుతుందో step by step trace చేద్దాం.",
-      "మొదట i = 1, condition true కాబట్టి 1 print అవుతుంది, తర్వాత i విలువ 2 గా మారుతుంది.",
-      "రెండవ round లో i = 2, condition true కాబట్టి 2 print అవుతుంది, తర్వాత i విలువ 3 అవుతుంది.",
-      "మూడవ round లో i = 3, condition true కాబట్టి 3 print అవుతుంది, తర్వాత i విలువ 4 అవుతుంది.",
-      "నాలుగవ round లో i = 4, condition true కాబట్టి 4 print అవుతుంది, తర్వాత i విలువ 5 అవుతుంది.",
-      "ఐదవ round లో i = 5, 5 <= 5 true కాబట్టి 5 print అవుతుంది, తర్వాత i విలువ 6 గా మారుతుంది.",
-      "చివరగా i = 6 అయినప్పుడు 6 <= 5 condition FALSE అవుతుంది, వెంటనే while loop ఆగిపోతుంది.",
-      "ఇక్కడ మీరు ప్రాణప్రదంగా గుర్తుంచుకోవాల్సిన ఒక అత్యంత కీలకమైన warning పాయింట్ ఉంది.",
-      "While loop లో counter variable ని ఎప్పుడూ సరైన రీతిలో update చేయడం మర్చిపోకూడదు.",
-      "ఒకవేళ variable ని update చేయకపోతే, condition ఎప్పటికీ false అవ్వదు, ఎల్లప్పుడూ true గానే ఉండిపోతుంది.",
-      "అప్పుడు మన program లో INFINITE LOOP అనే భయంకరమైన పరిస్థితి ఏర్పడుతుంది.",
-      "రండి, infinite.py అనే file లో ఈ தவറുని స్వయంగా చూసి అర్థం చేసుకుందాం.",
-      "చూడండి, ఇక్కడ మనం i = i + 1 రాయడం పొరపాటున పూర్తిగా మర్చిపోయాం!",
-      "దీనివల్ల i విలువ ఎల్లప్పుడూ 1 గానే ఉండిపోతుంది, ఎప్పటికీ పెరగదు.",
-      "ఫలితంగా i <= 5 అనే condition ఎల్లప్పుడూ TRUE గానే ఉండిపోతుంది, ఎప్పటికీ false అవ్వదు.",
-      "దీనివల్ల loop ఆగకుండా నిరంతరం 1, 1, 1 అని వేలసార్లు screen పై print అవుతూనే ఉంటుంది.",
-      "దీన్నే programming ప్రపంచంలో Infinite Loop అంటారు, ఇది computer memory ని full చేస్తుంది.",
-      "ఒకవేళ మీ program infinite loop లో ఇరుక్కుంటే, terminal లో Ctrl + C నొక్కి వెంటనే ఆపేయవచ్చు.",
-      "కాబట్టి ప్రతి while loop కి ఖచ్చితంగా ఒక సరైన stopping condition ఉండేలా ఎల్లప్పుడూ జాగ్రత్తపడండి!"
+      "Code అంటే సాధారణ text మాత్రమే.",
+      "మీరు దాన్ని Notepad లాంటి ఏ text editor లో అయినా రాయొచ్చు.",
+      "కానీ ఒక code editor మీకు colours, smart hints, మరియు run button ఇచ్చి పనిని చాలా సులభం చేస్తుంది."
     ]
   },
   {
-    "id": "h07",
-    "title": "for vs while",
+    "id": "s07",
+    "sceneNo": 7,
+    "chapter": "Chapter 2 - Idea 1: The editor and its three pieces",
+    "kind": "EXPLAIN",
+    "title": "What is VS Code?",
+    "diagram": null,
+    "check": "I can say what VS Code is.",
+    "steps": [
+      {
+        "label": "STEP 07.1",
+        "type": "STEP",
+        "show": "VS Code is a free code editor",
+        "say": "VS Code అనేది Microsoft తయారు చేసిన ఒక free code editor."
+      },
+      {
+        "label": "STEP 07.2",
+        "type": "STEP",
+        "show": "It runs on Windows, macOS and Linux",
+        "say": "ఇది Windows, macOS మరియు Linux అన్నింటిలోనూ చక్కగా పనిచేస్తుంది."
+      },
+      {
+        "label": "STEP 07.3",
+        "type": "STEP",
+        "show": "Many developers use it",
+        "say": "ప్రపంచవ్యాప్తంగా చాలా మంది developers దీన్నే వాడతారు."
+      }
+    ],
     "lines": [
-      "ఇప్పుడు చాలామంది learners కి వచ్చే common doubt: for loop ఎప్పుడు వాడాలి, while loop ఎప్పుడు వాడాలి?",
-      "For loop ని సాధారణంగా ఎన్ని iterations చేయాలో ముందే తెలిసినప్పుడు, లేదా fixed sequences కోసం ఉపయోగిస్తాం.",
-      "While loop ని repetition అనేది ఒక dynamic condition మీద ఆధారపడినప్పుడు, ఎన్నిసార్లు తిరగాలో తెలియనప్పుడు వాడతాం.",
-      "రెండు realistic examples తో ఈ తేడాని స్పష్టంగా చూద్దాం.",
-      "ఉదాహరణకు 1 నుండి 10 వరకు numbers print చేయాలంటే ఖచ్చితంగా 10 iterations కాబట్టి for loop బెస్ట్ ఛాయిస్.",
-      "కానీ user సరైన password type చేసేవరకు మళ్ళీ మళ్ళీ input అడగాలంటే while loop ఖచ్చితమైన ఛాయిస్.",
-      "మీ code ని ఏ loop అయితే సులభంగా, స్పష్టంగా చదవడానికి అనువుగా చేస్తుందో ఆ loop ని ఎంచుకోండి!"
+      "VS Code అనేది Microsoft తయారు చేసిన ఒక free code editor.",
+      "ఇది Windows, macOS మరియు Linux అన్నింటిలోనూ చక్కగా పనిచేస్తుంది.",
+      "ప్రపంచవ్యాప్తంగా చాలా మంది developers దీన్నే వాడతారు."
     ]
   },
   {
-    "id": "h08",
-    "title": "break Statement",
+    "id": "s08",
+    "sceneNo": 8,
+    "chapter": "Chapter 2 - Idea 1: The editor and its three pieces",
+    "kind": "EXPLAIN",
+    "title": "The three pieces",
+    "diagram": null,
+    "check": "I can name the three pieces.",
+    "steps": [
+      {
+        "label": "STEP 08.1",
+        "type": "STEP",
+        "show": "VS Code: the editor where you write",
+        "say": "మొదటిది VS Code: మీరు code రాసి organize చేసే editor."
+      },
+      {
+        "label": "STEP 08.2",
+        "type": "STEP",
+        "show": "Python extension: connects VS Code to Python",
+        "say": "రెండోది Python extension: ఇది VS Code ని Python తో కలుపుతుంది."
+      },
+      {
+        "label": "STEP 08.3",
+        "type": "STEP",
+        "show": "Python interpreter: runs your code",
+        "say": "మూడోది Python interpreter: ఇది మీ code ని నిజంగా run చేసే program."
+      }
+    ],
     "lines": [
-      "ఇప్పుడు loop ప్రవాహాన్ని నియంత్రించే అత్యంత శక్తివంతమైన keyword అయిన break గురించి నేర్చుకుందాం.",
-      "Break statement అనేది, ఏదైనా ప్రత్యేక సందర్భంలో loop ని వెంటనే పూర్తిగా ఆపేయడానికి ఉపయోగపడుతుంది.",
-      "విఎస్ కోడ్ లో break_example.py అనే file ని open చేసి code రాసి పరిశీలిద్దాం.",
-      "ఈ program లో 1 నుండి 10 వరకు loop రాశాం, కానీ మధ్యలోనే break చేయబోతున్నాం.",
-      "రండి, ఈ program execution flow ని step by step గమనిద్దాం.",
-      "Loop 1 తో మొదలై వరుసగా numbers ని scan చేయడం ప్రారంభిస్తుంది.",
-      "మొదట 1, 2, 3, 4 వరకు values normal గా print అవుతూ ముందుకు సాగుతాయి.",
-      "కానీ i విలువ 5 అయిన క్షణంలో, if i == 5 condition TRUE అవుతుంది.",
-      "వెంటనే Python break statement ని execute చేసి loop నుండి బయటకు వచ్చేస్తుంది.",
-      "Loop అక్కడితోనే వెంటనే ఆగిపోతుంది, 5 లేదా ఆ తర్వాత ఉన్న numbers ఏవీ print కావు.",
-      "ఎల్లప్పుడూ గుర్తుంచుకోండి: break keyword loop ని అర్ధాంతరంగా ఆపేసే అత్యవసర ఎమర్జెన్సీ బ్రేక్ లాంటిది.",
-      "Break అనేది అది ఏ loop లోపల ఉందో, ఆ nearest loop ని పూర్తిగా ముగించేస్తుంది!"
+      "మొదటిది VS Code: మీరు code రాసి organize చేసే editor.",
+      "రెండోది Python extension: ఇది VS Code ని Python తో కలుపుతుంది.",
+      "మూడోది Python interpreter: ఇది మీ code ని నిజంగా run చేసే program."
     ]
   },
   {
-    "id": "h09",
-    "title": "continue Statement",
+    "id": "s09",
+    "sceneNo": 9,
+    "chapter": "Chapter 2 - Idea 1: The editor and its three pieces",
+    "kind": "EXPLAIN",
+    "title": "What is an extension?",
+    "diagram": null,
+    "check": "I know the extension does not include Python.",
+    "steps": [
+      {
+        "label": "STEP 09.1",
+        "type": "STEP",
+        "show": "An extension adds a new power to VS Code",
+        "say": "Extension అంటే VS Code కి ఒక కొత్త శక్తిని ఇచ్చే add-on."
+      },
+      {
+        "label": "STEP 09.2",
+        "type": "STEP",
+        "show": "The Python extension adds Python help",
+        "say": "Python extension ద్వారా hints, running, మరియు తప్పులు step by step వెతికే debugging వస్తాయి."
+      },
+      {
+        "label": "STEP 09.3",
+        "type": "STEP",
+        "show": "It does not include Python itself",
+        "say": "కానీ ఇందులో Python స్వయంగా ఉండదు, మనం Video five లాగా interpreter ని వేరుగా install చేయాలి."
+      }
+    ],
     "lines": [
-      "ఇప్పుడు break కి తోబుట్టువు లాంటి మరొక ముఖ్యమైన keyword: continue గురించి నేర్చుకుందాం.",
-      "Continue statement, current round లోని మిగతా code ని skip చేసి, వెంటనే తర్వాతి round కి దూకుతుంది.",
-      "విఎస్ కోడ్ లో continue_example.py అనే file ని create చేసి లైవ్ గా code రాసి చూద్దాం.",
-      "రండి, ఈ code ని step by step trace చేసి output ని పరిశీలిద్దాం.",
-      "Loop 1 నుండి 5 వరకు ఒక్కొక్క సంఖ్యను వరుసగా తీసుకుంటూ రన్ అవుతుంది.",
-      "i విలువ 3 అయినప్పుడు, if i == 3 condition TRUE అవుతుంది.",
-      "వెంటనే Python continue statement ని execute చేస్తుంది.",
-      "దానివల్ల కింద ఉన్న print(i) statement ని పూర్తిగా skip చేసి, వెంటనే i = 4 కి జంప్ చేస్తుంది.",
-      "Output screen ని గమనించండి: 1, 2, 4, 5 మాత్రమే print అయ్యాయి.",
-      "ఇక్కడ 3 కనపడదు, ఎందుకంటే 3 వచ్చిన ఆ ఒక్క round ని మనం continue తో skip చేసేశాం.",
-      "ఈ రెండింటి మధ్య ఉన్న కీలకమైన తేడాని ఎప్పుడూ గుండెల్లో గుర్తుపెట్టుకోండి:",
-      "Break అనేది loop మొత్తాన్ని అక్కడితోనే శాశ్వతంగా ఆపేస్తుంది.",
-      "కానీ Continue కేవలం ఆ ఒక్క ప్రస్తుత iteration ని మాత్రమే skip చేసి, తర్వాతి iteration కి వెళ్తుంది!"
+      "Extension అంటే VS Code కి ఒక కొత్త శక్తిని ఇచ్చే add-on.",
+      "Python extension ద్వారా hints, running, మరియు తప్పులు step by step వెతికే debugging వస్తాయి.",
+      "కానీ ఇందులో Python స్వయంగా ఉండదు, మనం Video five లాగా interpreter ని వేరుగా install చేయాలి."
     ]
   },
   {
-    "id": "h10",
-    "title": "Nested Loops",
+    "id": "s10",
+    "sceneNo": 10,
+    "chapter": "Chapter 2 - Idea 1: The editor and its three pieces",
+    "kind": "EXPLAIN",
+    "title": "A picture: the workshop",
+    "diagram": null,
+    "check": "I can use the workshop picture.",
+    "steps": [
+      {
+        "label": "STEP 10.1",
+        "type": "STEP",
+        "show": "VS Code is the workbench",
+        "say": "VS Code ని మీరు పనిచేసే ఒక workbench లా ఊహించుకోండి."
+      },
+      {
+        "label": "STEP 10.2",
+        "type": "STEP",
+        "show": "The extension is the connector",
+        "say": "Extension అనేది workbench ని Python తో కలిపే ఒక connector."
+      },
+      {
+        "label": "STEP 10.3",
+        "type": "STEP",
+        "show": "The interpreter is the cook",
+        "say": "Interpreter మీ recipe ని అక్షరం పొల్లుపోకుండా వండే cook లాంటిది — కానీ అది సొంతంగా guess చేయదు."
+      }
+    ],
     "lines": [
-      "ఇప్పుడు programming లో ఎంతో ఆసక్తికరమైన topic అయిన Nested Loops గురించి తెలుసుకుందాం.",
-      "Nested loops అంటే, ఒక loop లోపల మరొక loop ని రాయడం, అంటే loop లోపల loop అన్నమాట.",
-      "విఎస్ కోడ్ లో nested_loops.py అనే file ని create చేసి ఒక practical code రాసి చూద్దాం.",
-      "రండి, ఈ nested loop architecture ని step by step అర్థం చేసుకుందాం.",
-      "ఇక్కడ మనం ఒక outer for loop లోపల మరొక inner for loop ని అమర్చాం.",
-      "బయట ఉన్న Outer loop i విలువని control చేస్తూ ఒక్కొక్క round నడుస్తుంది.",
-      "లోపల ఉన్న Inner loop j విలువని control చేస్తూ తన rounds ని పూర్తి చేస్తుంది.",
-      "Outer loop లోని ప్రతి ఒక్క iteration కి, Inner loop తన అన్ని iterations ని పూర్తిగా finish చేస్తుంది.",
-      "రండి, terminal లో run చేసి output pattern ని లైవ్ గా పరిశీలిద్దాం.",
-      "i = 1 ఉన్నప్పుడు, inner loop (1,1), (1,2), (1,3) అని 3 సార్లు print చేస్తుంది.",
-      "i = 2 కి మారినప్పుడు, inner loop మళ్ళీ మొదటినుండి (2,1), (2,2), (2,3) అని 3 సార్లు run అవుతుంది.",
-      "i = 3 కి మారినప్పుడు, inner loop మళ్ళీ (3,1), (3,2), (3,3) అని 3 సార్లు run అవుతుంది.",
-      "మొత్తంగా చూస్తే 3 into 3, అంటే 9 lines of output screen పై స్పష్టంగా కనిపిస్తుంది.",
-      "Nested loops ని patterns, 2D grids, tables, మరియు multi-dimensional data processing కోసం విరివిగా వాడతారు!"
+      "VS Code ని మీరు పనిచేసే ఒక workbench లా ఊహించుకోండి.",
+      "Extension అనేది workbench ని Python తో కలిపే ఒక connector.",
+      "Interpreter మీ recipe ని అక్షరం పొల్లుపోకుండా వండే cook లాంటిది — కానీ అది సొంతంగా guess చేయదు."
     ]
   },
   {
-    "id": "h11",
-    "title": "Mini Project: Multiplication Table",
+    "id": "s11",
+    "sceneNo": 11,
+    "chapter": "Chapter 2 - Idea 1: The editor and its three pieces",
+    "kind": "TRY IT",
+    "title": "Try it: who runs the code?",
+    "diagram": null,
+    "check": "",
+    "steps": [
+      {
+        "label": "QUESTION 11.1",
+        "type": "QUESTION",
+        "show": "Which piece actually runs your code?",
+        "say": "ఇప్పుడు మీరు try చేయండి. ఇక్కడ pause చేసి చెప్పండి. మీ code ని నిజంగా run చేసేది ఏ piece?"
+      },
+      {
+        "label": "ANSWER 11.2",
+        "type": "ANSWER",
+        "show": "The Python interpreter.",
+        "say": "Answer: Python interpreter."
+      }
+    ],
     "lines": [
-      "ఇప్పుడు మనం నేర్చుకున్న loop concepts అన్నింటిని ఉపయోగించి ఒక super practical mini project ని build చేద్దాం.",
-      "మనం ఒక Dynamic Multiplication Table Generator ని తయారు చేయబోతున్నాం.",
-      "ఈ program user నుండి ఏదైనా number ని input గా తీసుకుని, దాని multiplication table ని 1 నుండి 10 వరకు generate చేస్తుంది.",
-      "విఎస్ కోడ్ లో multiplication_table.py అనే file ని create చేసి code మొదలుపెడదాం.",
-      "రండి, ఈ project code ని line by line ఎంతో professional గా రాద్దాం.",
-      "మొదట user నుండి ఒక number ని input() ద్వారా అడిగి స్వీకరిస్తాం.",
-      "ఆ input ని int() function ద్వారా integer గా convert చేసి num అనే variable లో భద్రపరుస్తాం.",
-      "తర్వాత for i in range(1, 11) అని for loop ని create చేస్తాం.",
-      "ఈ range(1, 11) loop 1 నుండి 10 వరకు వరుసగా 10 numbers ని అందిస్తుంది.",
-      "Loop లోపల result = num * i ద్వారా user ఇచ్చిన number ని current i విలువతో multiply చేస్తాం.",
-      "తర్వాత print(num, 'x', i, '=', result) అని formatted table line ని screen పై display చేస్తాం.",
-      "రండి, ఇప్పుడు మన terminal లో ఈ program ని run చేసి test చేద్దాం.",
-      "Terminal లో Enter a number అన్నప్పుడు 5 అని ఇచ్చాం, వెంటనే 5th table screen పై క్షణంలో ప్రత్యక్షమైంది!",
-      "చూశారా, ఒకే ఒక్క for loop తో Multiplication Table Generator ని ఎంత విజయవంతంగా create చేశామో!",
-      "పది వేర్వేరు print statements రాయాల్సిన అవసరం లేకుండా, కేవలం మూడే lines of code తో ఈ పని పూర్తయ్యింది.",
-      "ఇదే programming లో loops ఇచ్చే అసలైన అద్భుతమైన superpower!"
+      "ఇప్పుడు మీరు try చేయండి. ఇక్కడ pause చేసి చెప్పండి. మీ code ని నిజంగా run చేసేది ఏ piece?",
+      "Answer: Python interpreter."
     ]
   },
   {
-    "id": "h12",
-    "title": "Common Mistakes",
+    "id": "s12",
+    "sceneNo": 12,
+    "chapter": "Chapter 2 - Idea 1: The editor and its three pieces",
+    "kind": "TRY IT",
+    "title": "Try it: Python included?",
+    "diagram": null,
+    "check": "",
+    "steps": [
+      {
+        "label": "QUESTION 12.1",
+        "type": "QUESTION",
+        "show": "Does the Python extension include Python?",
+        "say": "Next question. ఇక్కడ pause చేసి చెప్పండి. Python extension లో Python ఉంటుందా?"
+      },
+      {
+        "label": "ANSWER 12.2",
+        "type": "ANSWER",
+        "show": "No. You install the interpreter separately.",
+        "say": "Answer: లేదు, Python interpreter ని వేరుగా install చేయాలి."
+      }
+    ],
     "lines": [
-      "ఈ video ముగించే ముందు, beginners loops రాసేటప్పుడు తరచుగా చేసే 4 common mistakes చూద్దాం.",
-      "మిస్టేక్ ఒకటి: While loop లో counter variable ని update చేయడం మర్చిపోవడం.",
-      "Variable update కాకపోతే condition ఎప్పటికీ false అవ్వదు, ఫలితంగా infinite loop లో చిక్కుకుపోతుంది.",
-      "Mistake 2: Loops కింద Indentation సరిగ్గా ఇవ్వకపోవడం.",
-      "Loop లోపల execute అవ్వాల్సిన statements కి ఖచ్చితంగా 4 spaces indentation ఉండాలి.",
-      "Mistake 3: Break మరియు Continue keyword ల మధ్య తేడాని సరిగ్గా అర్థం చేసుకోకపోవడం.",
-      "Break అనేది loop మొత్తాన్ని అక్కడితోనే శాశ్వతంగా ఆపేస్తుంది.",
-      "కానీ Continue కేవలం ఆ ఒక్క ప్రస్తుత iteration ని మాత్రమే skip చేసి తర్వాతి రౌండ్ కి వెళ్తుంది.",
-      "Mistake 4: range() function యొక్క stop value ని result లో include చేయదని మర్చిపోవడం.",
-      "ఎల్లప్పుడూ గుర్తుంచుకోండి: range() stop value కి ముందే ఆగిపోతుంది.",
-      "ఉదాహరణకు range(1, 5) అనేది 1, 2, 3, 4 ని మాత్రమే generate చేస్తుంది, 5 ని ఎప్పటికీ include చేయదు."
+      "Next question. ఇక్కడ pause చేసి చెప్పండి. Python extension లో Python ఉంటుందా?",
+      "Answer: లేదు, Python interpreter ని వేరుగా install చేయాలి."
     ]
   },
   {
-    "id": "h13",
-    "title": "Summary and Homework",
+    "id": "s13",
+    "sceneNo": 13,
+    "chapter": "Chapter 2 - Idea 1: The editor and its three pieces",
+    "kind": "RECAP",
+    "title": "Recap: the three pieces",
+    "diagram": null,
+    "check": "I can explain the three pieces.",
+    "steps": [
+      {
+        "label": "STEP 13.1",
+        "type": "STEP",
+        "show": "Editor, extension, interpreter",
+        "say": "Recap: VS Code అనేది editor, Python extension connector లా పనిచేస్తుంది, మరియు interpreter code ని run చేస్తుంది."
+      }
+    ],
     "lines": [
-      "ఈ రోజు నేర్చుకున్న ముఖ్యమైన loops పాఠాన్ని ఒకసారి త్వరగా revise చేసుకుందాం.",
-      "ఈ రోజు మనం నేర్చుకున్న 7 ముఖ్యమైన core concepts ఇవే:",
-      "ఒకటి, repetitive tasks ని automatically repeat చేయడానికి Loops ని ఉపయోగిస్తాం.",
-      "రెండు, fixed sequences మరియు known count కోసం for loop ని వాడతాం.",
-      "మూడు, range() function మనకు కావాల్సిన సంఖ్యల వరుస క్రమాన్ని generate చేస్తుంది.",
-      "నాలుగు, ఒక condition true గా ఉన్నంతవరకు repeat అవ్వడానికి while loop ని ఉపయోగిస్తాం.",
-      "ఐదు, break statement loop ని వెంటనే శాశ్వతంగా ఆపేస్తుంది.",
-      "ఆరు, continue statement కేవలం current iteration ని మాత్రమే skip చేస్తుంది.",
-      "ఏడు, nested loops అంటే ఒక loop లోపల మరొక loop ని run చేయడం.",
-      "ఇప్పుడు మీరు స్వయంగా hands-on practice చేయడానికి 4 ఆసక్తికరమైన Homework Tasks ఇస్తున్నాను:",
-      "టాస్క్ ఒకటి: 1 నుండి 100 వరకు ఉన్న numbers ని screen పై print చేసే program రాయండి.",
-      "దీనికోసం for loop మరియు range() function ని ఉపయోగించండి.",
-      "Task 2: User నుండి ఒక number తీసుకుని, loop ద్వారా దాని Factorial ని calculate చేయండి.",
-      "ఉదాహరణకు 5 factorial అంటే 5 into 4 into 3 into 2 into 1, result 120 వస్తుంది.",
-      "ఒక accumulator variable ని పెట్టుకుని loop లో multiply చేస్తూ వెళ్ళండి.",
-      "Task 3: Reverse Countdown program రాయండి.",
-      "User ఇచ్చిన number నుండి 1 వరకు numbers ని reverse లో print చేయండి.",
-      "Task 4: Nested loops ని ఉపయోగించి screen పై ఒక Star Triangle Pattern ని print చేయండి.",
-      "మొదటి row లో ఒక star, రెండవ row లో రెండు stars, అలా 5 rows print అయ్యేలా code చేయండి.",
-      "ఈ నాలుగు practical programs ని మీరే స్వయంగా విఎస్ కోడ్ లో code చేసి practice చేయండి!"
+      "Recap: VS Code అనేది editor, Python extension connector లా పనిచేస్తుంది, మరియు interpreter code ని run చేస్తుంది."
     ]
   },
   {
-    "id": "h14",
-    "title": "Outro and Next Video",
+    "id": "s14",
+    "sceneNo": 14,
+    "chapter": "Chapter 3 - Idea 2: Install VS Code",
+    "kind": "EXPLAIN",
+    "title": "Where to download",
+    "diagram": null,
+    "check": "I know the official download site.",
+    "steps": [
+      {
+        "label": "STEP 14.1",
+        "type": "STEP",
+        "show": "Use the official site: code.visualstudio.com",
+        "say": "కేవలం official site అయిన code dot visualstudio dot com నుండి మాత్రమే download చేయండి."
+      },
+      {
+        "label": "STEP 14.2",
+        "type": "STEP",
+        "show": "Download the version for your system",
+        "say": "మీ computer system కి సరిపోయే version ని ఎంచుకోండి."
+      },
+      {
+        "label": "STEP 14.3",
+        "type": "STEP",
+        "show": "Do not use other download sites",
+        "say": "వేరే ఇతర download websites ని అస్సలు వాడకండి."
+      }
+    ],
     "lines": [
-      "చాలా అద్భుతంగా నేర్చుకున్నారు! ఈ రోజు lesson ని మీరు successfully complete చేశారు.",
-      "ఇప్పుడు మీకు Python loops తో పనులను ఎలా automate చేయాలో పూర్తి పట్టు లభించింది.",
-      "మన తర్వాతి video లో, Python లో అత్యంత కీలకమైన 'Python Collections' గురించి నేర్చుకోబోతున్నాం.",
-      "Lists, Tuples, Sets, మరియు Dictionaries ని real-world practical examples తో లోతుగా అర్థం చేసుకుందాం.",
-      "మళ్ళీ తర్వాతి వీడియో లో కలుద్దాం, అంతవరకు సెలవు!",
-      "Keep practicing, keep coding, and stay unstoppable!"
+      "కేవలం official site అయిన code dot visualstudio dot com నుండి మాత్రమే download చేయండి.",
+      "మీ computer system కి సరిపోయే version ని ఎంచుకోండి.",
+      "వేరే ఇతర download websites ని అస్సలు వాడకండి."
+    ]
+  },
+  {
+    "id": "s15",
+    "sceneNo": 15,
+    "chapter": "Chapter 3 - Idea 2: Install VS Code",
+    "kind": "EXPLAIN",
+    "title": "Install on Windows",
+    "diagram": null,
+    "check": "I know the Windows steps.",
+    "steps": [
+      {
+        "label": "STEP 15.1",
+        "type": "STEP",
+        "show": "Open the downloaded installer",
+        "say": "Windows లో download చేసిన installer file ని open చేయండి."
+      },
+      {
+        "label": "STEP 15.2",
+        "type": "STEP",
+        "show": "Accept the licence and click Next",
+        "say": "Licence ని accept చేసి Next నొక్కండి."
+      },
+      {
+        "label": "STEP 15.3",
+        "type": "STEP",
+        "show": "Keep the default options and finish",
+        "say": "Default options అలాగే ఉంచి install పూర్తి చేయండి."
+      }
+    ],
+    "lines": [
+      "Windows లో download చేసిన installer file ని open చేయండి.",
+      "Licence ని accept చేసి Next నొక్కండి.",
+      "Default options అలాగే ఉంచి install పూర్తి చేయండి."
+    ]
+  },
+  {
+    "id": "s16",
+    "sceneNo": 16,
+    "chapter": "Chapter 3 - Idea 2: Install VS Code",
+    "kind": "EXPLAIN",
+    "title": "Install on macOS",
+    "diagram": null,
+    "check": "I know the macOS steps.",
+    "steps": [
+      {
+        "label": "STEP 16.1",
+        "type": "STEP",
+        "show": "Open the downloaded file",
+        "say": "Mac లో download చేసిన file ని open చేయండి."
+      },
+      {
+        "label": "STEP 16.2",
+        "type": "STEP",
+        "show": "Drag VS Code into Applications",
+        "say": "VS Code icon ని Applications folder లోకి drag చేయండి."
+      },
+      {
+        "label": "STEP 16.3",
+        "type": "STEP",
+        "show": "Open it from Applications",
+        "say": "తర్వాత Applications folder నుండి దాన్ని open చేయండి."
+      }
+    ],
+    "lines": [
+      "Mac లో download చేసిన file ని open చేయండి.",
+      "VS Code icon ని Applications folder లోకి drag చేయండి.",
+      "తర్వాత Applications folder నుండి దాన్ని open చేయండి."
+    ]
+  },
+  {
+    "id": "s17",
+    "sceneNo": 17,
+    "chapter": "Chapter 3 - Idea 2: Install VS Code",
+    "kind": "EXPLAIN",
+    "title": "Install on Linux",
+    "diagram": null,
+    "check": "I know where to start on Linux.",
+    "steps": [
+      {
+        "label": "STEP 17.1",
+        "type": "STEP",
+        "show": "Use the official instructions for your Linux",
+        "say": "Linux లో మీ distribution కి ఇచ్చిన official instructions follow అవ్వండి."
+      },
+      {
+        "label": "STEP 17.2",
+        "type": "STEP",
+        "show": "Many systems use a package or a software store",
+        "say": "చాలా Linux systems లో downloaded package లేదా software store వాడతారు."
+      },
+      {
+        "label": "STEP 17.3",
+        "type": "STEP",
+        "show": "Then open VS Code from your apps menu",
+        "say": "Install అయ్యాక apps menu నుండి VS Code ని open చేయండి."
+      }
+    ],
+    "lines": [
+      "Linux లో మీ distribution కి ఇచ్చిన official instructions follow అవ్వండి.",
+      "చాలా Linux systems లో downloaded package లేదా software store వాడతారు.",
+      "Install అయ్యాక apps menu నుండి VS Code ని open చేయండి."
+    ]
+  },
+  {
+    "id": "s18",
+    "sceneNo": 18,
+    "chapter": "Chapter 3 - Idea 2: Install VS Code",
+    "kind": "EXPLAIN",
+    "title": "The first launch",
+    "diagram": null,
+    "check": "I know what the first launch looks like.",
+    "steps": [
+      {
+        "label": "STEP 18.1",
+        "type": "STEP",
+        "show": "VS Code opens with a Welcome page",
+        "say": "మొదటిసారి VS Code open చేసినప్పుడు ఒక Welcome page కనిపిస్తుంది."
+      },
+      {
+        "label": "STEP 18.2",
+        "type": "STEP",
+        "show": "It usually starts with a dark theme",
+        "say": "సాధారణంగా ఇది dark theme తో మొదలవుతుంది."
+      },
+      {
+        "label": "STEP 18.3",
+        "type": "STEP",
+        "show": "You can close the Welcome page",
+        "say": "మీరు ఆ Welcome page ని సులభంగా close చేయొచ్చు."
+      }
+    ],
+    "lines": [
+      "మొదటిసారి VS Code open చేసినప్పుడు ఒక Welcome page కనిపిస్తుంది.",
+      "సాధారణంగా ఇది dark theme తో మొదలవుతుంది.",
+      "మీరు ఆ Welcome page ని సులభంగా close చేయొచ్చు."
+    ]
+  },
+  {
+    "id": "s19",
+    "sceneNo": 19,
+    "chapter": "Chapter 3 - Idea 2: Install VS Code",
+    "kind": "EXPLAIN",
+    "title": "Parts of the window (1)",
+    "diagram": null,
+    "check": "I know three parts of the window.",
+    "steps": [
+      {
+        "label": "STEP 19.1",
+        "type": "STEP",
+        "show": "Explorer: shows your folders and files",
+        "say": "Left side లో ఉండే Explorer మీ folders మరియు files ని చూపిస్తుంది."
+      },
+      {
+        "label": "STEP 19.2",
+        "type": "STEP",
+        "show": "Editor: the big middle area where you write",
+        "say": "మధ్యలో ఉండే పెద్ద Editor భాగంలో మనం code రాస్తాం."
+      },
+      {
+        "label": "STEP 19.3",
+        "type": "STEP",
+        "show": "Panel: the terminal appears at the bottom",
+        "say": "కింద ఉండే Panel లో మనకు terminal కనిపిస్తుంది."
+      }
+    ],
+    "lines": [
+      "Left side లో ఉండే Explorer మీ folders మరియు files ని చూపిస్తుంది.",
+      "మధ్యలో ఉండే పెద్ద Editor భాగంలో మనం code రాస్తాం.",
+      "కింద ఉండే Panel లో మనకు terminal కనిపిస్తుంది."
+    ]
+  },
+  {
+    "id": "s20",
+    "sceneNo": 20,
+    "chapter": "Chapter 3 - Idea 2: Install VS Code",
+    "kind": "EXPLAIN",
+    "title": "Parts of the window (2)",
+    "diagram": null,
+    "check": "I know three more parts of the window.",
+    "steps": [
+      {
+        "label": "STEP 20.1",
+        "type": "STEP",
+        "show": "Activity bar: icons on the far left",
+        "say": "అన్నిటికంటే ఎడమ వైపు చివర ఉండే icons column ని Activity bar అంటారు."
+      },
+      {
+        "label": "STEP 20.2",
+        "type": "STEP",
+        "show": "Status bar: the strip at the bottom",
+        "say": "అన్నిటికంటే కింద ఉండే సన్నని గీతను Status bar అంటారు."
+      },
+      {
+        "label": "STEP 20.3",
+        "type": "STEP",
+        "show": "Command Palette: search for any command",
+        "say": "Command Palette లో ఏ command అయినా వెతకొచ్చు — Windows లో Control Shift P, Mac లో Shift Command P."
+      }
+    ],
+    "lines": [
+      "అన్నిటికంటే ఎడమ వైపు చివర ఉండే icons column ని Activity bar అంటారు.",
+      "అన్నిటికంటే కింద ఉండే సన్నని గీతను Status bar అంటారు.",
+      "Command Palette లో ఏ command అయినా వెతకొచ్చు — Windows లో Control Shift P, Mac లో Shift Command P."
+    ]
+  },
+  {
+    "id": "s21",
+    "sceneNo": 21,
+    "chapter": "Chapter 3 - Idea 2: Install VS Code",
+    "kind": "TRY IT",
+    "title": "Try it: which part?",
+    "diagram": null,
+    "check": "",
+    "steps": [
+      {
+        "label": "QUESTION 21.1",
+        "type": "QUESTION",
+        "show": "Which part shows your folders and files?",
+        "say": "ఇప్పుడు మీరు try చేయండి. ఇక్కడ pause చేసి చెప్పండి. మీ folders మరియు files ని ఏ part చూపిస్తుంది?"
+      },
+      {
+        "label": "ANSWER 21.2",
+        "type": "ANSWER",
+        "show": "The Explorer.",
+        "say": "Answer: Explorer."
+      }
+    ],
+    "lines": [
+      "ఇప్పుడు మీరు try చేయండి. ఇక్కడ pause చేసి చెప్పండి. మీ folders మరియు files ని ఏ part చూపిస్తుంది?",
+      "Answer: Explorer."
+    ]
+  },
+  {
+    "id": "s22",
+    "sceneNo": 22,
+    "chapter": "Chapter 3 - Idea 2: Install VS Code",
+    "kind": "TRY IT",
+    "title": "Try it: Command Palette",
+    "diagram": null,
+    "check": "",
+    "steps": [
+      {
+        "label": "QUESTION 22.1",
+        "type": "QUESTION",
+        "show": "Which keys open the Command Palette?",
+        "say": "Next question. ఇక్కడ pause చేసి చెప్పండి. Command Palette ని ఏ keys open చేస్తాయి?"
+      },
+      {
+        "label": "ANSWER 22.2",
+        "type": "ANSWER",
+        "show": "Ctrl+Shift+P. On a Mac: Shift+Command+P.",
+        "say": "Answer: Control Shift P, Mac లో Shift Command P."
+      }
+    ],
+    "lines": [
+      "Next question. ఇక్కడ pause చేసి చెప్పండి. Command Palette ని ఏ keys open చేస్తాయి?",
+      "Answer: Control Shift P, Mac లో Shift Command P."
+    ]
+  },
+  {
+    "id": "s23",
+    "sceneNo": 23,
+    "chapter": "Chapter 3 - Idea 2: Install VS Code",
+    "kind": "RECAP",
+    "title": "Recap: install and window",
+    "diagram": null,
+    "check": "I can install and name the parts of the window.",
+    "steps": [
+      {
+        "label": "STEP 23.1",
+        "type": "STEP",
+        "show": "Install from the official site; know the window",
+        "say": "Recap: Official site నుండి VS Code install చేసి, Explorer, editor, panel, activity bar, status bar భాగాలను గుర్తుంచుకోండి."
+      }
+    ],
+    "lines": [
+      "Recap: Official site నుండి VS Code install చేసి, Explorer, editor, panel, activity bar, status bar భాగాలను గుర్తుంచుకోండి."
+    ]
+  },
+  {
+    "id": "s24",
+    "sceneNo": 24,
+    "chapter": "Chapter 4 - Idea 3: Make it comfortable",
+    "kind": "EXPLAIN",
+    "title": "Choose the Light Modern theme",
+    "diagram": null,
+    "check": "I can choose a theme.",
+    "steps": [
+      {
+        "label": "STEP 24.1",
+        "type": "STEP",
+        "show": "Press Control K, then Control T",
+        "say": "Control K నొక్కి, ఆ తర్వాత Control T నొక్కండి — Mac లో Control బదులు Command వాడండి."
+      },
+      {
+        "label": "STEP 24.2",
+        "type": "STEP",
+        "show": "A list of colour themes opens",
+        "say": "వెంటనే colour themes list open అవుతుంది."
+      },
+      {
+        "label": "STEP 24.3",
+        "type": "STEP",
+        "show": "Choose Light Modern",
+        "say": "అందులో Light Modern ని ఎంచుకోండి."
+      }
+    ],
+    "lines": [
+      "Control K నొక్కి, ఆ తర్వాత Control T నొక్కండి — Mac లో Control బదులు Command వాడండి.",
+      "వెంటనే colour themes list open అవుతుంది.",
+      "అందులో Light Modern ని ఎంచుకోండి."
+    ]
+  },
+  {
+    "id": "s25",
+    "sceneNo": 25,
+    "chapter": "Chapter 4 - Idea 3: Make it comfortable",
+    "kind": "EXPLAIN",
+    "title": "Why Light Modern?",
+    "diagram": null,
+    "check": "I know the theme is my choice.",
+    "steps": [
+      {
+        "label": "STEP 25.1",
+        "type": "STEP",
+        "show": "We use Light Modern in this course",
+        "say": "ఈ course videos లో మనం Light Modern theme వాడతాం."
+      },
+      {
+        "label": "STEP 25.2",
+        "type": "STEP",
+        "show": "Dark themes are fine too",
+        "say": "మీకు dark themes నచ్చితే అవి కూడా పర్వాలేదు."
+      },
+      {
+        "label": "STEP 25.3",
+        "type": "STEP",
+        "show": "Pick what is easy on your eyes",
+        "say": "మీ కళ్ళకు ఏది సౌకర్యంగా ఉంటుందో దాన్నే ఎంచుకోండి — ఇది నా సూచన మాత్రమే."
+      }
+    ],
+    "lines": [
+      "ఈ course videos లో మనం Light Modern theme వాడతాం.",
+      "మీకు dark themes నచ్చితే అవి కూడా పర్వాలేదు.",
+      "మీ కళ్ళకు ఏది సౌకర్యంగా ఉంటుందో దాన్నే ఎంచుకోండి — ఇది నా సూచన మాత్రమే."
+    ]
+  },
+  {
+    "id": "s26",
+    "sceneNo": 26,
+    "chapter": "Chapter 4 - Idea 3: Make it comfortable",
+    "kind": "EXPLAIN",
+    "title": "Make the text bigger",
+    "diagram": null,
+    "check": "I can change the font size.",
+    "steps": [
+      {
+        "label": "STEP 26.1",
+        "type": "STEP",
+        "show": "Open Settings: Control and comma",
+        "say": "Control మరియు comma నొక్కి Settings open చేయండి."
+      },
+      {
+        "label": "STEP 26.2",
+        "type": "STEP",
+        "show": "Search for font size",
+        "say": "అక్కడ font size అని search చేయండి."
+      },
+      {
+        "label": "STEP 26.3",
+        "type": "STEP",
+        "show": "Set a size you can read easily",
+        "say": "చదవడానికి సులువుగా ఉండే size పెట్టుకోండి — చాలామందికి sixteen నుండి twenty మధ్య బాగుంటుంది."
+      }
+    ],
+    "lines": [
+      "Control మరియు comma నొక్కి Settings open చేయండి.",
+      "అక్కడ font size అని search చేయండి.",
+      "చదవడానికి సులువుగా ఉండే size పెట్టుకోండి — చాలామందికి sixteen నుండి twenty మధ్య బాగుంటుంది."
+    ]
+  },
+  {
+    "id": "s27",
+    "sceneNo": 27,
+    "chapter": "Chapter 4 - Idea 3: Make it comfortable",
+    "kind": "EXPLAIN",
+    "title": "Zoom the whole window",
+    "diagram": null,
+    "check": "I can zoom the window.",
+    "steps": [
+      {
+        "label": "STEP 27.1",
+        "type": "STEP",
+        "show": "Zoom if the whole window is too small",
+        "say": "మొత్తం window చాలా చిన్నగా అనిపిస్తే zoom చేసుకోవచ్చు."
+      },
+      {
+        "label": "STEP 27.2",
+        "type": "STEP",
+        "show": "Use View, Appearance, Zoom In",
+        "say": "దాని కోసం View menu లో Appearance, ఆపై Zoom In వాడండి."
+      },
+      {
+        "label": "STEP 27.3",
+        "type": "STEP",
+        "show": "Change it back from the same menu",
+        "say": "కావాలంటే అదే menu నుండి మళ్లీ మామూలు స్థితికి మార్చొచ్చు."
+      }
+    ],
+    "lines": [
+      "మొత్తం window చాలా చిన్నగా అనిపిస్తే zoom చేసుకోవచ్చు.",
+      "దాని కోసం View menu లో Appearance, ఆపై Zoom In వాడండి.",
+      "కావాలంటే అదే menu నుండి మళ్లీ మామూలు స్థితికి మార్చొచ్చు."
+    ]
+  },
+  {
+    "id": "s28",
+    "sceneNo": 28,
+    "chapter": "Chapter 4 - Idea 3: Make it comfortable",
+    "kind": "TRY IT",
+    "title": "Try it: the theme keys",
+    "diagram": null,
+    "check": "",
+    "steps": [
+      {
+        "label": "QUESTION 28.1",
+        "type": "QUESTION",
+        "show": "Which keys open the colour theme list?",
+        "say": "ఇప్పుడు మీరు try చేయండి. ఇక్కడ pause చేసి చెప్పండి. Colour theme list ని ఏ keys open చేస్తాయి?"
+      },
+      {
+        "label": "ANSWER 28.2",
+        "type": "ANSWER",
+        "show": "Control K, then Control T.",
+        "say": "Answer: Control K, ఆ తర్వాత Control T."
+      }
+    ],
+    "lines": [
+      "ఇప్పుడు మీరు try చేయండి. ఇక్కడ pause చేసి చెప్పండి. Colour theme list ని ఏ keys open చేస్తాయి?",
+      "Answer: Control K, ఆ తర్వాత Control T."
+    ]
+  },
+  {
+    "id": "s29",
+    "sceneNo": 29,
+    "chapter": "Chapter 4 - Idea 3: Make it comfortable",
+    "kind": "TRY IT",
+    "title": "Try it: bigger text",
+    "diagram": null,
+    "check": "",
+    "steps": [
+      {
+        "label": "QUESTION 29.1",
+        "type": "QUESTION",
+        "show": "Where do you change the editor font size?",
+        "say": "Next question. ఇక్కడ pause చేసి చెప్పండి. Editor font size ని ఎక్కడ మారుస్తారు?"
+      },
+      {
+        "label": "ANSWER 29.2",
+        "type": "ANSWER",
+        "show": "In Settings: search for font size.",
+        "say": "Answer: Settings లోకి వెళ్లి font size అని search చేయాలి."
+      }
+    ],
+    "lines": [
+      "Next question. ఇక్కడ pause చేసి చెప్పండి. Editor font size ని ఎక్కడ మారుస్తారు?",
+      "Answer: Settings లోకి వెళ్లి font size అని search చేయాలి."
+    ]
+  },
+  {
+    "id": "s30",
+    "sceneNo": 30,
+    "chapter": "Chapter 4 - Idea 3: Make it comfortable",
+    "kind": "RECAP",
+    "title": "Recap: make it comfortable",
+    "diagram": null,
+    "check": "I can set up the look of VS Code.",
+    "steps": [
+      {
+        "label": "STEP 30.1",
+        "type": "STEP",
+        "show": "Light Modern theme and readable text",
+        "say": "Recap: Control K Control T తో Light Modern ఎంచుకోండి, మరియు Settings లో font size, zoom తో సులువుగా కనిపించేలా చేయండి."
+      }
+    ],
+    "lines": [
+      "Recap: Control K Control T తో Light Modern ఎంచుకోండి, మరియు Settings లో font size, zoom తో సులువుగా కనిపించేలా చేయండి."
+    ]
+  },
+  {
+    "id": "s31",
+    "sceneNo": 31,
+    "chapter": "Chapter 5 - Idea 4: The Python extension",
+    "kind": "EXPLAIN",
+    "title": "Open the Extensions view",
+    "diagram": null,
+    "check": "I can open the Extensions view.",
+    "steps": [
+      {
+        "label": "STEP 31.1",
+        "type": "STEP",
+        "show": "Press Control Shift X",
+        "say": "Control, Shift మరియు X నొక్కండి — Mac లో Shift Command X."
+      },
+      {
+        "label": "STEP 31.2",
+        "type": "STEP",
+        "show": "The Extensions view opens",
+        "say": "Left side లో Extensions view open అవుతుంది."
+      },
+      {
+        "label": "STEP 31.3",
+        "type": "STEP",
+        "show": "Type Python in the search box",
+        "say": "అక్కడ ఉన్న search box లో Python అని type చేయండి."
+      }
+    ],
+    "lines": [
+      "Control, Shift మరియు X నొక్కండి — Mac లో Shift Command X.",
+      "Left side లో Extensions view open అవుతుంది.",
+      "అక్కడ ఉన్న search box లో Python అని type చేయండి."
+    ]
+  },
+  {
+    "id": "s32",
+    "sceneNo": 32,
+    "chapter": "Chapter 5 - Idea 4: The Python extension",
+    "kind": "EXPLAIN",
+    "title": "Choose the right extension",
+    "diagram": null,
+    "check": "I can install the Python extension.",
+    "steps": [
+      {
+        "label": "STEP 32.1",
+        "type": "STEP",
+        "show": "Pick the one called Python",
+        "say": "ఆ list లో సరిగ్గా Python అని ఉన్నదాన్ని ఎంచుకోండి."
+      },
+      {
+        "label": "STEP 32.2",
+        "type": "STEP",
+        "show": "Check: the publisher is Microsoft",
+        "say": "దాని publisher పేరు Microsoft అని తప్పకుండా check చేయండి."
+      },
+      {
+        "label": "STEP 32.3",
+        "type": "STEP",
+        "show": "Click Install and wait",
+        "say": "ఆపై Install నొక్కి పూర్తయ్యే వరకు ఆగండి."
+      }
+    ],
+    "lines": [
+      "ఆ list లో సరిగ్గా Python అని ఉన్నదాన్ని ఎంచుకోండి.",
+      "దాని publisher పేరు Microsoft అని తప్పకుండా check చేయండి.",
+      "ఆపై Install నొక్కి పూర్తయ్యే వరకు ఆగండి."
+    ]
+  },
+  {
+    "id": "s33",
+    "sceneNo": 33,
+    "chapter": "Chapter 5 - Idea 4: The Python extension",
+    "kind": "EXPLAIN",
+    "title": "Be careful with extensions",
+    "diagram": null,
+    "check": "I know how to be careful with extensions.",
+    "steps": [
+      {
+        "label": "STEP 33.1",
+        "type": "STEP",
+        "show": "Extensions can run code on your computer",
+        "say": "Extensions మీ computer లో code ని run చేయగలవు కాబట్టి జాగ్రత్త అవసరం."
+      },
+      {
+        "label": "STEP 33.2",
+        "type": "STEP",
+        "show": "Install only well-known ones",
+        "say": "కేవలం బాగా పేరున్న, నమ్మకమైన extensions మాత్రమే install చేయండి."
+      },
+      {
+        "label": "STEP 33.3",
+        "type": "STEP",
+        "show": "Check the publisher and install count",
+        "say": "Install చేసే ముందు publisher పేరు మరియు ఎంతమంది install చేశారో చూడండి."
+      }
+    ],
+    "lines": [
+      "Extensions మీ computer లో code ని run చేయగలవు కాబట్టి జాగ్రత్త అవసరం.",
+      "కేవలం బాగా పేరున్న, నమ్మకమైన extensions మాత్రమే install చేయండి.",
+      "Install చేసే ముందు publisher పేరు మరియు ఎంతమంది install చేశారో చూడండి."
+    ]
+  },
+  {
+    "id": "s34",
+    "sceneNo": 34,
+    "chapter": "Chapter 5 - Idea 4: The Python extension",
+    "kind": "EXPLAIN",
+    "title": "What you get",
+    "diagram": null,
+    "check": "I know what the extension adds.",
+    "steps": [
+      {
+        "label": "STEP 34.1",
+        "type": "STEP",
+        "show": "Hints and colours for Python code",
+        "say": "ఈ extension వల్ల Python code కి smart hints మరియు colours వస్తాయి."
+      },
+      {
+        "label": "STEP 34.2",
+        "type": "STEP",
+        "show": "A Run Python File button",
+        "say": "ఒక్క click తో run చేసే Run Python File button వస్తుంది."
+      },
+      {
+        "label": "STEP 34.3",
+        "type": "STEP",
+        "show": "The Python Debugger comes with it",
+        "say": "దీనితో పాటు Python Debugger extension కూడా automatic గా install అవుతుంది."
+      }
+    ],
+    "lines": [
+      "ఈ extension వల్ల Python code కి smart hints మరియు colours వస్తాయి.",
+      "ఒక్క click తో run చేసే Run Python File button వస్తుంది.",
+      "దీనితో పాటు Python Debugger extension కూడా automatic గా install అవుతుంది."
+    ]
+  },
+  {
+    "id": "s35",
+    "sceneNo": 35,
+    "chapter": "Chapter 5 - Idea 4: The Python extension",
+    "kind": "EXPLAIN",
+    "title": "Choose your Python",
+    "diagram": null,
+    "check": "I can choose my interpreter.",
+    "steps": [
+      {
+        "label": "STEP 35.1",
+        "type": "STEP",
+        "show": "Open the Command Palette",
+        "say": "Control Shift P తో Command Palette open చేయండి."
+      },
+      {
+        "label": "STEP 35.2",
+        "type": "STEP",
+        "show": "Type: Python: Select Interpreter",
+        "say": "అందులో Python, colon, Select Interpreter అని type చేయండి."
+      },
+      {
+        "label": "STEP 35.3",
+        "type": "STEP",
+        "show": "Choose Python 3.14.2 or newer, or 3.13",
+        "say": "Python three point fourteen point two లేదా కొత్తది, లేదా three point thirteen ఎంచుకోండి — list ఖాళీగా ఉంటే ఆ fix తర్వాత చూద్దాం."
+      }
+    ],
+    "lines": [
+      "Control Shift P తో Command Palette open చేయండి.",
+      "అందులో Python, colon, Select Interpreter అని type చేయండి.",
+      "Python three point fourteen point two లేదా కొత్తది, లేదా three point thirteen ఎంచుకోండి — list ఖాళీగా ఉంటే ఆ fix తర్వాత చూద్దాం."
+    ]
+  },
+  {
+    "id": "s36",
+    "sceneNo": 36,
+    "chapter": "Chapter 5 - Idea 4: The Python extension",
+    "kind": "EXPLAIN",
+    "title": "The status bar shows your choice",
+    "diagram": null,
+    "check": "I know where my choice is shown.",
+    "steps": [
+      {
+        "label": "STEP 36.1",
+        "type": "STEP",
+        "show": "The Status Bar shows your choice",
+        "say": "మీరు ఎంచుకున్న interpreter పేరు కింద Status Bar లో కనిపిస్తుంది."
+      },
+      {
+        "label": "STEP 36.2",
+        "type": "STEP",
+        "show": "Later we make a project environment",
+        "say": "తర్వాత course లో ప్రతి project కోసం ప్రత్యేక environment తయారు చేస్తాం."
+      },
+      {
+        "label": "STEP 36.3",
+        "type": "STEP",
+        "show": "Then you will select that one instead",
+        "say": "అప్పుడు దాన్ని ఎంచుకుంటే సరిపోతుంది."
+      }
+    ],
+    "lines": [
+      "మీరు ఎంచుకున్న interpreter పేరు కింద Status Bar లో కనిపిస్తుంది.",
+      "తర్వాత course లో ప్రతి project కోసం ప్రత్యేక environment తయారు చేస్తాం.",
+      "అప్పుడు దాన్ని ఎంచుకుంటే సరిపోతుంది."
+    ]
+  },
+  {
+    "id": "s37",
+    "sceneNo": 37,
+    "chapter": "Chapter 5 - Idea 4: The Python extension",
+    "kind": "TRY IT",
+    "title": "Try it: the publisher",
+    "diagram": null,
+    "check": "",
+    "steps": [
+      {
+        "label": "QUESTION 37.1",
+        "type": "QUESTION",
+        "show": "Who publishes the Python extension you install?",
+        "say": "ఇప్పుడు మీరు try చేయండి. ఇక్కడ pause చేసి చెప్పండి. మీరు install చేసే Python extension ని ఎవరు publish చేస్తారు?"
+      },
+      {
+        "label": "ANSWER 37.2",
+        "type": "ANSWER",
+        "show": "Microsoft.",
+        "say": "Answer: Microsoft."
+      }
+    ],
+    "lines": [
+      "ఇప్పుడు మీరు try చేయండి. ఇక్కడ pause చేసి చెప్పండి. మీరు install చేసే Python extension ని ఎవరు publish చేస్తారు?",
+      "Answer: Microsoft."
+    ]
+  },
+  {
+    "id": "s38",
+    "sceneNo": 38,
+    "chapter": "Chapter 5 - Idea 4: The Python extension",
+    "kind": "TRY IT",
+    "title": "Try it: choose the version",
+    "diagram": null,
+    "check": "",
+    "steps": [
+      {
+        "label": "QUESTION 38.1",
+        "type": "QUESTION",
+        "show": "Which command chooses the Python version?",
+        "say": "Next question. ఇక్కడ pause చేసి చెప్పండి. Python version ని ఏ command ఎంచుకుంటుంది?"
+      },
+      {
+        "label": "ANSWER 38.2",
+        "type": "ANSWER",
+        "show": "Python: Select Interpreter.",
+        "say": "Answer: Python, colon, Select Interpreter."
+      }
+    ],
+    "lines": [
+      "Next question. ఇక్కడ pause చేసి చెప్పండి. Python version ని ఏ command ఎంచుకుంటుంది?",
+      "Answer: Python, colon, Select Interpreter."
+    ]
+  },
+  {
+    "id": "s39",
+    "sceneNo": 39,
+    "chapter": "Chapter 5 - Idea 4: The Python extension",
+    "kind": "RECAP",
+    "title": "Recap: the extension",
+    "diagram": null,
+    "check": "I can set up the Python extension.",
+    "steps": [
+      {
+        "label": "STEP 39.1",
+        "type": "STEP",
+        "show": "Install the extension, choose the interpreter",
+        "say": "Recap: Microsoft నుండి Python extension install చేసి, Command Palette ద్వారా మీ interpreter ని ఎంచుకోండి."
+      }
+    ],
+    "lines": [
+      "Recap: Microsoft నుండి Python extension install చేసి, Command Palette ద్వారా మీ interpreter ని ఎంచుకోండి."
+    ]
+  },
+  {
+    "id": "s40",
+    "sceneNo": 40,
+    "chapter": "Chapter 6 - Check, fix and finish",
+    "kind": "EXPLAIN",
+    "title": "Open your course folder",
+    "diagram": null,
+    "check": "I can open my course folder.",
+    "steps": [
+      {
+        "label": "STEP 40.1",
+        "type": "STEP",
+        "show": "Create a folder AI-Engineer-Course in Documents",
+        "say": "ముందుగా మీ Documents folder లో AI-Engineer-Course అనే పేరుతో ఒక folder తయారు చేయండి."
+      },
+      {
+        "label": "STEP 40.2",
+        "type": "STEP",
+        "show": "In VS Code: File, then Open Folder",
+        "say": "VS Code లో File menu లోకి వెళ్లి Open Folder నొక్కండి."
+      },
+      {
+        "label": "STEP 40.3",
+        "type": "STEP",
+        "show": "Choose that folder and open it",
+        "say": "ఆ AI-Engineer-Course folder ని ఎంచుకొని open చేయండి."
+      }
+    ],
+    "lines": [
+      "ముందుగా మీ Documents folder లో AI-Engineer-Course అనే పేరుతో ఒక folder తయారు చేయండి.",
+      "VS Code లో File menu లోకి వెళ్లి Open Folder నొక్కండి.",
+      "ఆ AI-Engineer-Course folder ని ఎంచుకొని open చేయండి."
+    ]
+  },
+  {
+    "id": "s41",
+    "sceneNo": 41,
+    "chapter": "Chapter 6 - Check, fix and finish",
+    "kind": "EXPLAIN",
+    "title": "Do you trust this folder?",
+    "diagram": null,
+    "check": "I know when to trust a folder.",
+    "steps": [
+      {
+        "label": "STEP 41.1",
+        "type": "STEP",
+        "show": "VS Code may ask: do you trust this folder?",
+        "say": "VS Code మిమ్మల్ని ఈ folder ని trust చేస్తారా అని అడగొచ్చు."
+      },
+      {
+        "label": "STEP 41.2",
+        "type": "STEP",
+        "show": "For your own folder, choose Yes",
+        "say": "మీరు సొంతంగా తయారు చేసిన folder కాబట్టి Yes అని ఎంచుకోండి."
+      },
+      {
+        "label": "STEP 41.3",
+        "type": "STEP",
+        "show": "Never trust a folder from a stranger",
+        "say": "తెలియని వాళ్ల నుండి వచ్చిన folder ని మాత్రం ఎప్పుడూ trust చేయకండి."
+      }
+    ],
+    "lines": [
+      "VS Code మిమ్మల్ని ఈ folder ని trust చేస్తారా అని అడగొచ్చు.",
+      "మీరు సొంతంగా తయారు చేసిన folder కాబట్టి Yes అని ఎంచుకోండి.",
+      "తెలియని వాళ్ల నుండి వచ్చిన folder ని మాత్రం ఎప్పుడూ trust చేయకండి."
+    ]
+  },
+  {
+    "id": "s42",
+    "sceneNo": 42,
+    "chapter": "Chapter 6 - Check, fix and finish",
+    "kind": "EXPLAIN",
+    "title": "Problem 1: no extension found",
+    "diagram": null,
+    "check": "I know the first fix.",
+    "steps": [
+      {
+        "label": "STEP 42.1",
+        "type": "STEP",
+        "show": "The Python extension does not appear",
+        "say": "Search చేసినప్పుడు Python extension కనిపించకపోతే కంగారు పడకండి."
+      },
+      {
+        "label": "STEP 42.2",
+        "type": "STEP",
+        "show": "Check the spelling and the publisher",
+        "say": "Python spelling మరియు Microsoft publisher సరిగ్గా చూసుకోండి."
+      },
+      {
+        "label": "STEP 42.3",
+        "type": "STEP",
+        "show": "Check your internet and restart VS Code",
+        "say": "మీ internet connection check చేసి VS Code ని restart చేయండి."
+      }
+    ],
+    "lines": [
+      "Search చేసినప్పుడు Python extension కనిపించకపోతే కంగారు పడకండి.",
+      "Python spelling మరియు Microsoft publisher సరిగ్గా చూసుకోండి.",
+      "మీ internet connection check చేసి VS Code ని restart చేయండి."
+    ]
+  },
+  {
+    "id": "s43",
+    "sceneNo": 43,
+    "chapter": "Chapter 6 - Check, fix and finish",
+    "kind": "EXPLAIN",
+    "title": "Problem 2: empty interpreter list",
+    "diagram": null,
+    "check": "I know the second fix.",
+    "steps": [
+      {
+        "label": "STEP 43.1",
+        "type": "STEP",
+        "show": "The interpreter list is empty",
+        "say": "కొన్నిసార్లు interpreter list పూర్తిగా ఖాళీగా కనిపించొచ్చు."
+      },
+      {
+        "label": "STEP 43.2",
+        "type": "STEP",
+        "show": "VS Code may not have noticed Python",
+        "say": "మీరు కొత్తగా వేసిన Python ని VS Code ఇంకా గుర్తించి ఉండకపోవచ్చు."
+      },
+      {
+        "label": "STEP 43.3",
+        "type": "STEP",
+        "show": "Fix: close and reopen VS Code",
+        "say": "Fix: VS Code ని పూర్తిగా close చేసి మళ్లీ open చేయండి, మరియు Video five లాగా Python install అయిందో check చేయండి."
+      }
+    ],
+    "lines": [
+      "కొన్నిసార్లు interpreter list పూర్తిగా ఖాళీగా కనిపించొచ్చు.",
+      "మీరు కొత్తగా వేసిన Python ని VS Code ఇంకా గుర్తించి ఉండకపోవచ్చు.",
+      "Fix: VS Code ని పూర్తిగా close చేసి మళ్లీ open చేయండి, మరియు Video five లాగా Python install అయిందో check చేయండి."
+    ]
+  },
+  {
+    "id": "s44",
+    "sceneNo": 44,
+    "chapter": "Chapter 6 - Check, fix and finish",
+    "kind": "EXPLAIN",
+    "title": "Problem 3: the wrong version",
+    "diagram": null,
+    "check": "I know the third fix.",
+    "steps": [
+      {
+        "label": "STEP 44.1",
+        "type": "STEP",
+        "show": "The wrong version is selected",
+        "say": "ఒకవేళ పొరపాటున తప్పు Python version select అయి ఉంటే దాన్ని మార్చొచ్చు."
+      },
+      {
+        "label": "STEP 44.2",
+        "type": "STEP",
+        "show": "Open Select Interpreter again",
+        "say": "మళ్లీ Python: Select Interpreter command ని open చేయండి."
+      },
+      {
+        "label": "STEP 44.3",
+        "type": "STEP",
+        "show": "Choose 3.14.2 or newer; avoid exactly 3.14.1",
+        "say": "Three point fourteen point two లేదా కొత్తది ఎంచుకోండి — సరిగ్గా three point fourteen point one ని మాత్రం వదిలేయండి."
+      }
+    ],
+    "lines": [
+      "ఒకవేళ పొరపాటున తప్పు Python version select అయి ఉంటే దాన్ని మార్చొచ్చు.",
+      "మళ్లీ Python: Select Interpreter command ని open చేయండి.",
+      "Three point fourteen point two లేదా కొత్తది ఎంచుకోండి — సరిగ్గా three point fourteen point one ని మాత్రం వదిలేయండి."
+    ]
+  },
+  {
+    "id": "s45",
+    "sceneNo": 45,
+    "chapter": "Chapter 6 - Check, fix and finish",
+    "kind": "EXPLAIN",
+    "title": "Install safely",
+    "diagram": null,
+    "check": "I know how to stay safe.",
+    "steps": [
+      {
+        "label": "STEP 45.1",
+        "type": "STEP",
+        "show": "Download only from the official site",
+        "say": "VS Code ని ఎప్పుడూ official site నుండి మాత్రమే download చేయండి."
+      },
+      {
+        "label": "STEP 45.2",
+        "type": "STEP",
+        "show": "Install only well-known extensions",
+        "say": "నమ్మకమైన publishers తయారు చేసిన, బాగా తెలిసిన extensions మాత్రమే install చేయండి."
+      },
+      {
+        "label": "STEP 45.3",
+        "type": "STEP",
+        "show": "Never share passwords to get help",
+        "say": "Help అడిగేటప్పుడు మీ passwords లేదా private details అస్సలు share చేయకండి."
+      }
+    ],
+    "lines": [
+      "VS Code ని ఎప్పుడూ official site నుండి మాత్రమే download చేయండి.",
+      "నమ్మకమైన publishers తయారు చేసిన, బాగా తెలిసిన extensions మాత్రమే install చేయండి.",
+      "Help అడిగేటప్పుడు మీ passwords లేదా private details అస్సలు share చేయకండి."
+    ]
+  },
+  {
+    "id": "s46",
+    "sceneNo": 46,
+    "chapter": "Chapter 6 - Check, fix and finish",
+    "kind": "TRY IT",
+    "title": "Try it: empty list",
+    "diagram": null,
+    "check": "",
+    "steps": [
+      {
+        "label": "QUESTION 46.1",
+        "type": "QUESTION",
+        "show": "The interpreter list is empty. What do you try first?",
+        "say": "ఇప్పుడు మీరు try చేయండి. ఇక్కడ pause చేసి చెప్పండి. Interpreter list ఖాళీగా ఉంటే మొదట ఏం చేయాలి?"
+      },
+      {
+        "label": "ANSWER 46.2",
+        "type": "ANSWER",
+        "show": "Close and reopen VS Code; check Python is installed.",
+        "say": "Answer: VS Code ని close చేసి మళ్లీ open చేయండి, మరియు Python install అయిందో check చేయండి."
+      }
+    ],
+    "lines": [
+      "ఇప్పుడు మీరు try చేయండి. ఇక్కడ pause చేసి చెప్పండి. Interpreter list ఖాళీగా ఉంటే మొదట ఏం చేయాలి?",
+      "Answer: VS Code ని close చేసి మళ్లీ open చేయండి, మరియు Python install అయిందో check చేయండి."
+    ]
+  },
+  {
+    "id": "s47",
+    "sceneNo": 47,
+    "chapter": "Chapter 6 - Check, fix and finish",
+    "kind": "TRY IT",
+    "title": "Try it: wrong version",
+    "diagram": null,
+    "check": "",
+    "steps": [
+      {
+        "label": "QUESTION 47.1",
+        "type": "QUESTION",
+        "show": "The wrong version is selected. How do you change it?",
+        "say": "Next question. ఇక్కడ pause చేసి చెప్పండి. తప్పు version select అయి ఉంటే ఎలా మారుస్తారు?"
+      },
+      {
+        "label": "ANSWER 47.2",
+        "type": "ANSWER",
+        "show": "Command Palette, then Python: Select Interpreter.",
+        "say": "Answer: Command Palette open చేసి Python, colon, Select Interpreter ఎంచుకోవాలి."
+      }
+    ],
+    "lines": [
+      "Next question. ఇక్కడ pause చేసి చెప్పండి. తప్పు version select అయి ఉంటే ఎలా మారుస్తారు?",
+      "Answer: Command Palette open చేసి Python, colon, Select Interpreter ఎంచుకోవాలి."
+    ]
+  },
+  {
+    "id": "s48",
+    "sceneNo": 48,
+    "chapter": "Chapter 6 - Check, fix and finish",
+    "kind": "EXPLAIN",
+    "title": "Your checklist",
+    "diagram": null,
+    "check": "I can check my own setup.",
+    "steps": [
+      {
+        "label": "STEP 48.1",
+        "type": "STEP",
+        "show": "VS Code opens on your computer",
+        "say": "మీ computer లో VS Code సరిగ్గా open అవుతోంది."
+      },
+      {
+        "label": "STEP 48.2",
+        "type": "STEP",
+        "show": "Light Modern theme and readable text",
+        "say": "Light Modern theme మరియు కళ్ళకు సులువుగా చదివే font size సిద్ధంగా ఉన్నాయి."
+      },
+      {
+        "label": "STEP 48.3",
+        "type": "STEP",
+        "show": "The extension is installed and an interpreter chosen",
+        "say": "Python extension install అయింది, మరియు interpreter ని ఎంచుకున్నారు — Video eight లో Python file open చేసినప్పుడు ఇది స్పష్టంగా కనిపిస్తుంది."
+      }
+    ],
+    "lines": [
+      "మీ computer లో VS Code సరిగ్గా open అవుతోంది.",
+      "Light Modern theme మరియు కళ్ళకు సులువుగా చదివే font size సిద్ధంగా ఉన్నాయి.",
+      "Python extension install అయింది, మరియు interpreter ని ఎంచుకున్నారు — Video eight లో Python file open చేసినప్పుడు ఇది స్పష్టంగా కనిపిస్తుంది."
+    ]
+  },
+  {
+    "id": "s49",
+    "sceneNo": 49,
+    "chapter": "Chapter 6 - Check, fix and finish",
+    "kind": "EXPLAIN",
+    "title": "How to review this video",
+    "diagram": null,
+    "check": "I know when to review.",
+    "steps": [
+      {
+        "label": "STEP 49.1",
+        "type": "STEP",
+        "show": "Review after 1 day",
+        "say": "ఈ video ని one day తర్వాత ఒకసారి review చేయండి."
+      },
+      {
+        "label": "STEP 49.2",
+        "type": "STEP",
+        "show": "Review again after 1 week",
+        "say": "తర్వాత one week కి మళ్లీ review చేయండి."
+      },
+      {
+        "label": "STEP 49.3",
+        "type": "STEP",
+        "show": "And once more after 1 month",
+        "say": "చివరగా one month తర్వాత ఇంకోసారి గుర్తు తెచ్చుకోండి."
+      }
+    ],
+    "lines": [
+      "ఈ video ని one day తర్వాత ఒకసారి review చేయండి.",
+      "తర్వాత one week కి మళ్లీ review చేయండి.",
+      "చివరగా one month తర్వాత ఇంకోసారి గుర్తు తెచ్చుకోండి."
+    ]
+  },
+  {
+    "id": "s50",
+    "sceneNo": 50,
+    "chapter": "Chapter 6 - Check, fix and finish",
+    "kind": "EXPLAIN",
+    "title": "Your next step",
+    "diagram": null,
+    "check": "I know my next step.",
+    "steps": [
+      {
+        "label": "STEP 50.1",
+        "type": "STEP",
+        "show": "Next: Video 7: The terminal",
+        "say": "తర్వాత Video seven లో terminal గురించి నేర్చుకుంటాం."
+      },
+      {
+        "label": "STEP 50.2",
+        "type": "STEP",
+        "show": "You will learn five commands",
+        "say": "అందులో five ముఖ్యమైన commands నేర్చుకొని, మీ project folder ని తయారు చేస్తారు."
+      },
+      {
+        "label": "STEP 50.3",
+        "type": "STEP",
+        "show": "Keep your notebook ready",
+        "say": "మీ notebook ని ready గా పెట్టుకోండి."
+      }
+    ],
+    "lines": [
+      "తర్వాత Video seven లో terminal గురించి నేర్చుకుంటాం.",
+      "అందులో five ముఖ్యమైన commands నేర్చుకొని, మీ project folder ని తయారు చేస్తారు.",
+      "మీ notebook ని ready గా పెట్టుకోండి."
+    ]
+  },
+  {
+    "id": "s51",
+    "sceneNo": 51,
+    "chapter": "Chapter 6 - Check, fix and finish",
+    "kind": "RECAP",
+    "title": "Final recap",
+    "diagram": null,
+    "check": "I can explain all four ideas.",
+    "steps": [
+      {
+        "label": "STEP 51.1",
+        "type": "STEP",
+        "show": "Editor, install, look, extension",
+        "say": "Final recap: Editor అంటే ఏమిటో, VS Code install చేయడం, look set చేయడం, మరియు Python extension గురించి నేర్చుకున్నాం."
+      },
+      {
+        "label": "STEP 51.2",
+        "type": "STEP",
+        "show": "Three pieces: editor, extension, interpreter",
+        "say": "Editor, extension మరియు interpreter అనే three pieces కలిసి పనిచేస్తాయి."
+      },
+      {
+        "label": "STEP 51.3",
+        "type": "STEP",
+        "show": "You control the pace",
+        "say": "Learning pace మీ చేతిలోనే ఉంది, అస్సలు తొందర లేదు."
+      }
+    ],
+    "lines": [
+      "Final recap: Editor అంటే ఏమిటో, VS Code install చేయడం, look set చేయడం, మరియు Python extension గురించి నేర్చుకున్నాం.",
+      "Editor, extension మరియు interpreter అనే three pieces కలిసి పనిచేస్తాయి.",
+      "Learning pace మీ చేతిలోనే ఉంది, అస్సలు తొందర లేదు."
+    ]
+  },
+  {
+    "id": "s52",
+    "sceneNo": 52,
+    "chapter": "Chapter 6 - Check, fix and finish",
+    "kind": "EXPLAIN",
+    "title": "Next: Video 7",
+    "diagram": "next_v7",
+    "check": "",
+    "steps": [
+      {
+        "label": "STEP 52.1",
+        "type": "STEP",
+        "show": "Next Video 7: The Terminal & Five Essential Commands",
+        "say": "తర్వాత Video seven లో terminal లో five ముఖ్యమైన commands వాడి, మన project workspace ని ఎలా నడపాలో చూద్దాం."
+      },
+      {
+        "label": "STEP 52.2",
+        "type": "STEP",
+        "show": "See you in Video 7 — మళ్ళీ కలుద్దాం!",
+        "say": "Video seven లో మళ్ళీ కలుద్దాం! చూసినందుకు చాలా ధన్యవాదాలు."
+      }
+    ],
+    "lines": [
+      "తర్వాత Video seven లో terminal లో five ముఖ్యమైన commands వాడి, మన project workspace ని ఎలా నడపాలో చూద్దాం.",
+      "Video seven లో మళ్ళీ కలుద్దాం! చూసినందుకు చాలా ధన్యవాదాలు."
     ]
   }
 ]

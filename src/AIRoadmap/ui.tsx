@@ -1,16 +1,6 @@
 import React from "react";
-import {
-  AbsoluteFill,
-  Audio,
-  Sequence,
-  interpolate,
-  random,
-  spring,
-  staticFile,
-  useCurrentFrame,
-  useVideoConfig,
-  Easing,
-} from "remotion";
+import { AbsoluteFill, Sequence, interpolate, random, spring, staticFile, useCurrentFrame, useVideoConfig, Easing } from "remotion";
+import { Audio } from "@remotion/media";
 import { C, FONT } from "./theme";
 
 export const CL = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;

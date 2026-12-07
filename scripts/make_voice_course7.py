@@ -1,73 +1,155 @@
-"""Telugu + English MALE voice-over for Course Video 7 — ONE AUDIO FILE PER LINE.
-Every line's real length is measured, and the video (subtitles, highlights, reveals) is timed from those
-measurements => subtitles and voice stay in exact sync.
-
-  pip install edge-tts mutagen
-  python scripts/make_voice_course7.py --only c01      # speed/voice test of scene 1 (writes public/audio/course7/_test_c01.mp3)
-  python scripts/make_voice_course7.py                 # all 11 scenes + timing.json
-  python scripts/make_voice_course7.py --rate +20%     # faster      |  --rate +0%  calmer
-  python scripts/make_voice_course7.py --measure-only  # you supplied your own files  c01_00.mp3 ... (same names)
+# -*- coding: utf-8 -*-
 """
-import argparse, asyncio, json, os, sys
+Synthesizes smooth natural male Telugu+English voiceover (te-IN-MohanNeural, rate=-5%)
+for VIDEO 7 (Pack v4): The terminal: five commands and your project folder.
+(49 Section 7 scenes / 127 steps + Scene 50 teaser = 50 scenes, 129 steps; smooth ~0.47s gaps, zero timers.)
+"""
+import argparse
+import asyncio
+import glob
+import json
+import os
+import re
+import sys
 from mutagen.mp3 import MP3
 
-ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+os.chdir(ROOT)
+
 SCRIPT = os.path.join(ROOT, "src", "AICourseV7", "script.te.json")
 VO = os.path.join(ROOT, "public", "audio", "course7", "vo")
 OUT = os.path.join(ROOT, "public", "audio", "course7", "timing.json")
+TS_TIMING = os.path.join(ROOT, "src", "AICourseV7", "timingData.json")
 
-ap = argparse.ArgumentParser()
-ap.add_argument("--voice", default="te-IN-MohanNeural")   # male
-ap.add_argument("--rate", default="+10%")                 # natural pace
-ap.add_argument("--only", default=None)
-ap.add_argument("--measure-only", action="store_true")
-a = ap.parse_args()
-scenes = json.load(open(SCRIPT, encoding="utf-8"))
-os.makedirs(VO, exist_ok=True)
+ONES = [
+    "zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine",
+    "ten", "eleven", "twelve", "thirteen", "fourteen", "fifteen", "sixteen", "seventeen", "eighteen", "nineteen"
+]
+TENS = ["", "", "twenty", "thirty", "forty", "fifty", "sixty", "seventy", "eighty", "ninety"]
 
-def fname(sid, i): return os.path.join(VO, f"{sid}_{i:02d}.mp3")
+def int_to_en(n: int) -> str:
+    if n < 0:
+        return "minus " + int_to_en(-n)
+    if n < 20:
+        return ONES[n]
+    if n < 100:
+        return TENS[n // 10] + ("" if n % 10 == 0 else " " + ONES[n % 10])
+    if n < 1000:
+        rem = n % 100
+        return ONES[n // 100] + " hundred" + ("" if rem == 0 else " " + int_to_en(rem))
+    if n < 1000000:
+        rem = n % 1000
+        return int_to_en(n // 1000) + " thousand" + ("" if rem == 0 else " " + int_to_en(rem))
+    return " ".join(ONES[int(d)] for d in str(n))
 
-async def synth_one(text, path, sem):
+EXACT_PHRASES = [
+    ("AI-Engineer-Course", "A I Engineer Course"),
+    ("my-folder", "my hyphen folder"),
+]
+
+def tts_prepare(line: str) -> str:
+    txt = line
+    txt = txt.replace("→", " to ").replace("->", " to ")
+    txt = txt.replace("—", ", ").replace("&", " and ")
+    for src, dst in EXACT_PHRASES:
+        txt = txt.replace(src, dst)
+
+    txt = re.sub(r"\b(\d+)\b", lambda m: int_to_en(int(m.group(1))), txt)
+    txt = re.sub(r"\s+", " ", txt).strip()
+    return txt
+
+async def synth_one(text, path, voice, rate, sem):
     import edge_tts
     async with sem:
         for attempt in range(5):
             try:
-                await edge_tts.Communicate(text, a.voice, rate=a.rate).save(path)
+                await edge_tts.Communicate(text, voice, rate=rate).save(path)
                 if os.path.exists(path) and os.path.getsize(path) > 1000:
                     return
             except Exception as e:
-                print("  retry", os.path.basename(path), e)
+                print(f"  retry {os.path.basename(path)} ({attempt+1}/5): {e}")
             await asyncio.sleep(2.0)
-        sys.exit(f"failed: {path}")
+        sys.exit(f"FAILED after 5 retries: {path}")
 
-async def run(jobs):
+async def run_all(jobs, voice, rate):
     sem = asyncio.Semaphore(4)
-    await asyncio.gather(*[synth_one(t, p, sem) for t, p in jobs])
+    await asyncio.gather(*[synth_one(t, p, voice, rate, sem) for t, p in jobs])
 
-targets = [s for s in scenes if (not a.only or s["id"] == a.only)]
-if not a.measure_only:
-    jobs = [(ln, fname(s["id"], i)) for s in targets for i, ln in enumerate(s["lines"])]
-    print(f"generating {len(jobs)} voice files ({a.voice}, {a.rate}) …")
-    asyncio.run(run(jobs))
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--voice", default="te-IN-MohanNeural")
+    ap.add_argument("--rate", default="-5%")
+    ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--measure-only", action="store_true")
+    ap.add_argument("--scenes", nargs="*", default=None)
+    a = ap.parse_args()
 
-if a.only:
-    s = targets[0]
-    test = os.path.join(ROOT, "public", "audio", "course7", f"_test_{s['id']}.mp3")
-    with open(test, "wb") as out:
-        for i in range(len(s["lines"])):
-            out.write(open(fname(s["id"], i), "rb").read())
-    tot = sum(MP3(fname(s["id"], i)).info.length for i in range(len(s["lines"])))
-    print(f"{test}  ({tot:.1f}s of speech) — play it, then adjust --rate and run again.")
-    sys.exit(0)
+    with open(SCRIPT, "r", encoding="utf-8") as f:
+        scenes = json.load(f)
 
-res = []
-for s in scenes:
-    secs = []
-    for i in range(len(s["lines"])):
-        p = fname(s["id"], i)
-        if not os.path.exists(p):
-            sys.exit(f"missing {p}")
-        secs.append(round(MP3(p).info.length, 3))
-    res.append({"id": s["id"], "lines": secs})
-json.dump({"voiceReady": True, "scenes": res}, open(OUT, "w"), indent=1)
-print("timing.json written — total speech %.1f min" % (sum(sum(r["lines"]) for r in res) / 60))
+    expected_files = {
+        f"{s['id']}_{i:02d}.mp3"
+        for s in scenes
+        for i in range(len(s["lines"]))
+    }
+
+    if a.dry_run:
+        for s in scenes:
+            print(f"\n=== {s['id']} ({s['kind']}): {s['title']} ===")
+            for i, ln in enumerate(s["lines"]):
+                prep = tts_prepare(ln)
+                digits_left = re.findall(r"\d", prep)
+                assert not digits_left, f"Digits remain in {s['id']}[{i}]: {prep}"
+                print(f"  [{i:02d}] {prep}")
+        print(f"\nDRY-RUN PASSED: {len(scenes)} scenes, {len(expected_files)} lines, zero digits!")
+        return
+
+    os.makedirs(VO, exist_ok=True)
+    for existing in glob.glob(os.path.join(VO, "*.mp3")):
+        if os.path.basename(existing) not in expected_files:
+            os.remove(existing)
+
+    if not a.measure_only:
+        targets = [s for s in scenes if (not a.scenes or s["id"] in a.scenes)]
+        jobs = [
+            (tts_prepare(ln), os.path.join(VO, f"{s['id']}_{i:02d}.mp3"))
+            for s in targets
+            for i, ln in enumerate(s["lines"])
+        ]
+        print(f"Generating {len(jobs)} MP3 voice files ({a.voice}, rate={a.rate})...")
+        asyncio.run(run_all(jobs, a.voice, a.rate))
+
+    res = []
+    for s in scenes:
+        step_secs = []
+        speech_secs = []
+        n_steps = len(s["steps"])
+        for i, st in enumerate(s["steps"]):
+            p = os.path.join(VO, f"{s['id']}_{i:02d}.mp3")
+            if not os.path.exists(p):
+                sys.exit(f"Missing MP3: {p}")
+            sp = round(MP3(p).info.length, 3)
+            speech_secs.append(sp)
+            if s["kind"] == "TRY IT" and st["type"] == "QUESTION":
+                total = round(sp + 1.8, 3)
+            else:
+                total = round(sp + (0.9 if (i == n_steps - 1 and s.get("check")) else 0.0), 3)
+            step_secs.append(total)
+        res.append({"id": s["id"], "lines": step_secs, "speechLines": speech_secs})
+
+    payload = {"voiceReady": True, "voice": a.voice, "rate": a.rate, "scenes": res}
+    os.makedirs(os.path.dirname(OUT), exist_ok=True)
+    with open(OUT, "w", encoding="utf-8") as f:
+        json.dump(payload, f, indent=2)
+    with open(TS_TIMING, "w", encoding="utf-8") as f:
+        json.dump(payload, f, indent=2)
+
+    tot_speech = sum(sum(s["speechLines"]) for s in res)
+    tot_steps = sum(sum(s["lines"]) for s in res)
+    tot_gaps = sum(len(s["lines"]) * (14 / 30.0) for s in res) + len(res) * (32 / 30.0)
+    print(f"Saved {OUT} and {TS_TIMING}")
+    print(f"Pure spoken speech: {tot_speech:.1f}s ({tot_speech/60:.2f} min)")
+    print(f"Full video with smooth 0.47s gaps: {tot_steps + tot_gaps:.1f}s ({(tot_steps + tot_gaps)/60:.2f} min)")
+
+if __name__ == "__main__":
+    main()

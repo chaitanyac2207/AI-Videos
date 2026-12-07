@@ -1,27 +1,43 @@
-// Light "futuristic tech" theme (NOT black): sky-white gradients, cyan + electric blue, navy ink.
+// Video 6 Vibrant Light-Theme Design System (Video 13 visual richness + Telugu readability)
 export const W = 1920;
 export const H = 1080;
 export const FPS = 30;
 
 export const C = {
-  ink: "#0A1F44",
-  sub: "#3A5A8C",
-  blue: "#1F6BFF",
-  cyan: "#00B8D9",
+  bg: "#F4F7FC",
+  panel: "#FFFFFF",
+  surface: "#F5F7FA",
+  codeBg: "#F1F5F9",
+  border: "#CAD9EE",
+  sky: "#E0F2FE",
+  mist: "#EAEFF8",
   white: "#FFFFFF",
-  sky: "#EAF4FF",
-  mist: "#D8E9FF",
-  violet: "#6C5CE7",
-  green: "#12B886",
-  amber: "#F59F00",
-  rose: "#F03E6E",
-  line: "#B7D0F5",
+
+  ink: "#0A192F",
+  sub: "#3A506B",
+
+  blue: "#1D4ED8",
+  cyan: "#0891B2",
+  violet: "#6D28D9",
+  green: "#059669",
+  amber: "#D97706",
+  rose: "#DC2626",
+  line: "#CAD9EE",
+
+  hlBg: "#FEF3C7",
+  tintInfoBg: "#EFF6FF",
+  tintInfoInk: "#1E3A8A",
+  tintOkBg: "#ECFDF5",
+  tintOkInk: "#065F46",
+  tintWarnBg: "#FEF3C7",
+  tintWarnInk: "#78350F",
+  tintErrBg: "#FEF2F2",
+  tintErrInk: "#7F1D1D",
+  tintVioletBg: "#F5F3FF",
+  tintVioletInk: "#4C1D95",
 };
 
-// Telugu glyphs: Noto Sans Telugu if installed, else Windows' built-in Nirmala UI.
-export const FONT = `"Noto Sans Telugu","Nirmala UI","Segoe UI","Inter",system-ui,sans-serif`;
-export const MONO = `"Cascadia Code","Consolas","Courier New",monospace`;
+export const FONT = `"Inter","Noto Sans Telugu","Nirmala UI","Segoe UI",system-ui,sans-serif`;
+export const MONO = `"JetBrains Mono","Cascadia Code","Consolas","Courier New",monospace`;
 
-/** Optional: drop real brand logos (SVG/PNG) into public/logos and map them here, e.g. Python: "logos/python.svg".
- *  Until then the project draws clean monogram tiles (no trademarked logos are reproduced). */
 export const LOGOS: Record<string, string> = {};

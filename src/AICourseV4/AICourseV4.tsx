@@ -1,16 +1,6 @@
 import React from "react";
-import {
-  AbsoluteFill,
-  Audio,
-  CalculateMetadataFunction,
-  Composition,
-  Sequence,
-  interpolate,
-  interpolateColors,
-  staticFile,
-  useCurrentFrame,
-  useVideoConfig,
-} from "remotion";
+import { AbsoluteFill, CalculateMetadataFunction, Composition, Sequence, interpolate, interpolateColors, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
+import { Audio } from "@remotion/media";
 import { SCENES } from "./script";
 import { C, FONT, FPS, H, W } from "./theme";
 import { GAP, LEAD, RoadmapProps, TAIL, cuesFor, defaultDurations, lineSpans, setLineTiming } from "./timing";

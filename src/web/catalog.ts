@@ -86,7 +86,7 @@ export const COURSE_CATALOG: CourseCatalogEntry[] = [
   {
     id: "AICourseV4",
     shortLabel: "V4",
-    title: "Video 4: Input, Type Conversion & Strings",
+    title: "Video 4: How to Learn Well: Study Method, Notes & a Weekly Plan",
     audioFolder: "course4",
     exportName: "AICourseV4",
     loadModule: () => import("../AICourseV4") as unknown as Promise<CourseModule>,
@@ -94,7 +94,7 @@ export const COURSE_CATALOG: CourseCatalogEntry[] = [
   {
     id: "AICourseV5",
     shortLabel: "V5",
-    title: "Video 5: Conditional Statements (if, elif, else)",
+    title: "Video 5: Install Python and Check the Version",
     audioFolder: "course5",
     exportName: "AICourseV5",
     loadModule: () => import("../AICourseV5") as unknown as Promise<CourseModule>,
@@ -102,7 +102,7 @@ export const COURSE_CATALOG: CourseCatalogEntry[] = [
   {
     id: "AICourseV6",
     shortLabel: "V6",
-    title: "Video 6: Loops (for, while, range, break & continue)",
+    title: "Video 6: Install VS Code, the Python Extension & the Light Theme",
     audioFolder: "course6",
     exportName: "AICourseV6",
     loadModule: () => import("../AICourseV6") as unknown as Promise<CourseModule>,
@@ -110,7 +110,7 @@ export const COURSE_CATALOG: CourseCatalogEntry[] = [
   {
     id: "AICourseV7",
     shortLabel: "V7",
-    title: "Video 7: Python Collections (Lists, Tuples, Sets & Dictionaries)",
+    title: "Video 7: The Terminal: Five Commands and Your Project Folder",
     audioFolder: "course7",
     exportName: "AICourseV7",
     loadModule: () => import("../AICourseV7") as unknown as Promise<CourseModule>,
@@ -118,7 +118,7 @@ export const COURSE_CATALOG: CourseCatalogEntry[] = [
   {
     id: "AICourseV8",
     shortLabel: "V8",
-    title: "Video 8: Functions, Parameters, Return & Scope",
+    title: "Video 8: Your First Program: print, Running a File & Reading an Error",
     audioFolder: "course8",
     exportName: "AICourseV8",
     loadModule: () => import("../AICourseV8") as unknown as Promise<CourseModule>,
