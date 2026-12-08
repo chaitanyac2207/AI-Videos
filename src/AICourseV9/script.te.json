@@ -1,267 +1,1630 @@
 [
   {
-    "id": "c01",
-    "title": "Course Intro & OOP Roadmap Overview",
+    "id": "s01",
+    "sceneNo": 1,
+    "chapter": "Chapter 1 - Welcome and warm-up",
+    "kind": "EXPLAIN",
+    "title": "Welcome",
+    "diagram": null,
+    "check": "I know what today's video is about.",
+    "steps": [
+      {
+        "label": "STEP 01.1",
+        "type": "STEP",
+        "show": "Video 9: Text in Python",
+        "say": "నమస్కారం! Video nine కి హృదయపూర్వక స్వాగతం. ఈ రోజు నుండి మన అసలైన Python మరియు AI Engineer ప్రయాణం, అంటే Phase one మొదలవుతోంది. మొదటి నుండి ప్రతి విషయాన్ని చాలా స్పష్టంగా నేర్చుకుందాం."
+      },
+      {
+        "label": "STEP 01.2",
+        "type": "STEP",
+        "show": "Three ideas and one extra",
+        "say": "ఈ రోజు మనం ప్రధానంగా three ముఖ్యమైన ideas నేర్చుకుంటాం: strings మరియు quotes, special characters, అలాగే చాలా lines మరియు items ని print చేయడం. చివర్లో sep మరియు end అనే ఒక అదనపు idea కూడా చూద్దాం."
+      },
+      {
+        "label": "STEP 01.3",
+        "type": "STEP",
+        "show": "Go slowly. Type every example.",
+        "say": "ఎటువంటి తొందర లేదు, చాలా నెమ్మదిగా వెళ్దాం. Screen మీద కనిపించే ప్రతి code example ని మీరే స్వయంగా VS Code లో type చేసి run చేయండి, అప్పుడే ఆత్మవిశ్వాసం పెరుగుతుంది."
+      }
+    ],
     "lines": [
-      "అందరికీ నమస్కారం! మన AI Engineer course లోని Video 9 కి స్వాగతం.",
-      "Previous video లో మనం Python Functions, parameters, return values, మరియు variable scopes గురించి చాలా లోతుగా నేర్చుకున్నాం.",
-      "మనం code ని modular గా రాయడం మరియు reusable logic build చేయడం ఎలాగో చూశాం.",
-      "Today, we are taking a massive leap into the heart of modern software engineering: Object-Oriented Programming, దీన్నే మనం OOP అంటాం!",
-      "Python లో మనం వాడే PyTorch, Scikit-learn, Hugging Face transformers, మరియు LangChain — ఇవన్నీ పూర్తిగా OOP పైనే ఆధారపడి ఉన్నాయి.",
-      "ఒక professional AI Engineer గా enterprise systems మరియు machine learning pipelines build చేయాలంటే OOP concepts పై తిరుగులేని పట్టు ఉండాలి.",
-      "ఈ comprehensive masterclass లో మనం Classes, Objects, constructor, మరియు self memory binding గురించి practical గా నేర్చుకుంటాం.",
-      "Instance attributes మరియు Class attributes మధ్య ఉన్న అసలైన తేడా ఏంటి?",
-      "Instance methods, Class methods, మరియు Static methods ని ఎప్పుడు ఎలా వాడాలి?",
-      "OOP లోని 4 pillars అయిన Encapsulation, Inheritance, Polymorphism, మరియు Abstraction ని real-world code తో explore చేస్తాం.",
-      "అలాగే magic dunder methods అయిన double underscore str, repr, మరియు len గురించి practical గా చూస్తాం.",
-      "చివరగా, ఇవన్నీ కలిపి ఒక complete Student Management and Grade Evaluation System ని లైవ్ గా build చేయబోతున్నాం.",
-      "వీడియో ని ఎక్కడా skip చేయకుండా complete గా చూడండి, laptop open చేసి నాతో పాటు code practice చేయండి.",
-      "Let's get started!"
+      "నమస్కారం! Video nine కి హృదయపూర్వక స్వాగతం. ఈ రోజు నుండి మన అసలైన Python మరియు AI Engineer ప్రయాణం, అంటే Phase one మొదలవుతోంది. మొదటి నుండి ప్రతి విషయాన్ని చాలా స్పష్టంగా నేర్చుకుందాం.",
+      "ఈ రోజు మనం ప్రధానంగా three ముఖ్యమైన ideas నేర్చుకుంటాం: strings మరియు quotes, special characters, అలాగే చాలా lines మరియు items ని print చేయడం. చివర్లో sep మరియు end అనే ఒక అదనపు idea కూడా చూద్దాం.",
+      "ఎటువంటి తొందర లేదు, చాలా నెమ్మదిగా వెళ్దాం. Screen మీద కనిపించే ప్రతి code example ని మీరే స్వయంగా VS Code లో type చేసి run చేయండి, అప్పుడే ఆత్మవిశ్వాసం పెరుగుతుంది."
     ]
   },
   {
-    "id": "c02",
-    "title": "Why Object-Oriented Programming?",
+    "id": "s02",
+    "sceneNo": 2,
+    "chapter": "Chapter 1 - Welcome and warm-up",
+    "kind": "EXPLAIN",
+    "title": "Why this video",
+    "diagram": null,
+    "check": "I know why text matters.",
+    "steps": [
+      {
+        "label": "STEP 02.1",
+        "type": "STEP",
+        "show": "Programs work with text all the time",
+        "say": "మనం వాడే ప్రతి software లేదా AI program లోనూ text తోనే ఎక్కువ పని ఉంటుంది. User పేర్లు, chat messages, screen మీద కనిపించే labels, error alerts — ఇవన్నీ text రూపంలోనే ఉంటాయి."
+      },
+      {
+        "label": "STEP 02.2",
+        "type": "STEP",
+        "show": "You already used text in print",
+        "say": "గత Video eight లో మీరు ఇప్పటికే print లోపల Hello world అనే text ని వాడి output చూశారు. అప్పుడు మనం కేవలం మొదటి అడుగు మాత్రమే వేశాం."
+      },
+      {
+        "label": "STEP 02.3",
+        "type": "STEP",
+        "show": "Today we learn the rules properly",
+        "say": "ఈ రోజు ఆ text వెనుక ఉన్న నియమాలను పూర్తిగా, పునాది స్థాయి నుండి step by step నేర్చుకుందాం. ఈ rules గట్టిగా వస్తే ముందు ముందు AI prompts, data processing అన్నీ సులభం అవుతాయి."
+      }
+    ],
     "lines": [
-      "మొదటగా, అసలు Object-Oriented Programming ఎందుకు కావాలి, procedural programming తో పోలిస్తే ఇందులో ఉన్న advantage ఏంటో అర్థం చేసుకుందాం.",
-      "ఇప్పటివరకు మనం Procedural Programming రాశాం. అంటే loose variables ఒకవైపు, loose functions మరొకవైపు రాసుకుంటూ వచ్చాం.",
-      "చిన్న programs కి ఇది బానే ఉంటుంది, కానీ ప్రాజెక్ట్ పెద్దదవుతున్న కొద్దీ data మరియు functions మధ్య relation మిస్ అయి spaghetti code తయారవుతుంది.",
-      "ఈ సమస్యను పరిష్కరించడానికే Object-Oriented Programming వచ్చింది.",
-      "OOP యొక్క core idea చాలా simple: సంబంధం ఉన్న Data మరియు ఆ data పై పనిచేసే Actions ని కలిపి ఒకే unit లో బంధించడం!",
-      "దీనినే మనం Object అంటాం. ఒక Object లో రెండు ముఖ్యమైన భాగాలు ఉంటాయి: ఒకటి Attributes, రెండు Methods.",
-      "Attributes అంటే ఆ object యొక్క State లేదా Data. Methods అంటే ఆ object చేయగలిగే Actions లేదా Behaviours.",
-      "ఒక real-world practical example తీసుకుందాం: ఒక Car!",
-      "Car కి information ఉంటుంది: దాని Brand, Model, Color, మరియు Current Speed. ఇవన్నీ Attributes.",
-      "అలాగే Car కొన్ని actions చేయగలదు: Start అవ్వడం, Accelerate చేయడం, మరియు Brake వేయడం. ఇవన్నీ Methods.",
-      "ఇదే విధంగా AI Engineering లో కూడా ఒక Dataset loader లేదా Model ని మనం ఒక Object లాగా represent చేస్తాం.",
-      "Model parameters అనేవి data, forward pass మరియు predict అనేవి methods.",
-      "ఈ విధంగా Data మరియు Functions ని ఒకే చోట organize చేయడం వల్ల code reuse పెరిగి bugs చాలా వరకు తగ్గిపోతాయి.",
-      "ఇప్పుడు OOP లోని two core foundations అయిన Class మరియు Object గురించి తెలుసుకుందాం."
+      "మనం వాడే ప్రతి software లేదా AI program లోనూ text తోనే ఎక్కువ పని ఉంటుంది. User పేర్లు, chat messages, screen మీద కనిపించే labels, error alerts — ఇవన్నీ text రూపంలోనే ఉంటాయి.",
+      "గత Video eight లో మీరు ఇప్పటికే print లోపల Hello world అనే text ని వాడి output చూశారు. అప్పుడు మనం కేవలం మొదటి అడుగు మాత్రమే వేశాం.",
+      "ఈ రోజు ఆ text వెనుక ఉన్న నియమాలను పూర్తిగా, పునాది స్థాయి నుండి step by step నేర్చుకుందాం. ఈ rules గట్టిగా వస్తే ముందు ముందు AI prompts, data processing అన్నీ సులభం అవుతాయి."
     ]
   },
   {
-    "id": "c03",
-    "title": "Class as Blueprint vs Object as Instance",
+    "id": "s03",
+    "sceneNo": 3,
+    "chapter": "Chapter 1 - Welcome and warm-up",
+    "kind": "TRY IT",
+    "title": "Warm-up 1",
+    "diagram": null,
+    "check": "",
+    "steps": [
+      {
+        "label": "QUESTION 03.1",
+        "type": "QUESTION",
+        "show": "Which line of an error do you read first?",
+        "say": "Video eight లో నేర్చుకున్న విషయాలను గుర్తు తెచ్చుకోవడానికి మూడు చిన్న questions చూద్దాం. Question one. ఇక్కడ pause చేసి మీ జవాబు ఆలోచించి చెప్పండి. Python error వచ్చినప్పుడు ఏ line ని మొదట చదువుతారు?"
+      },
+      {
+        "label": "ANSWER 03.2",
+        "type": "ANSWER",
+        "show": "The last line.",
+        "say": "సరైన సమాధానం: అన్నిటికంటే చివరి line. ఎందుకంటే అసలు ఏ తప్పు జరిగిందో, అది SyntaxError ఆ లేక NameError ఆ అనేది ఆ చివరి line లోనే స్పష్టంగా ఉంటుంది."
+      }
+    ],
     "lines": [
-      "Class మరియు Object కి మధ్య ఉన్న తేడా ని చాలామంది కన్ఫ్యూజ్ అవుతుంటారు. దీన్ని crystal clear గా అర్థం చేసుకుందాం.",
-      "Class అంటే objects ని create చేయడానికి ఉపయోగించే ఒక Blueprint, Design, లేదా Template.",
-      "మరి Object అంటే, ఆ Class Blueprint ని ఉపయోగించి memory లో create చేసిన ఒక real, concrete entity!",
-      "ఒక building construction ఉదాహరణ తీసుకుందాం.",
-      "ఒక Architect ఇల్లు ఎలా ఉండాలో ఒక Blue Print లేదా Architecture Plan design చేస్తారు.",
-      "ఆ plan లో rooms ఎన్ని ఉండాలి, doors ఎక్కడ ఉండాలి అనే design మాత్రమే ఉంటుంది, కానీ ఆ plan లో ఎవరూ నివసించలేరు.",
-      "కానీ ఆ ఒక్క Blueprint ని చూసి మనం వంద నిజమైన ఇళ్ళను నిర్మించవచ్చు. ఆ నిర్మించిన ప్రతి ఇల్లు ఒక real physical house.",
-      "ఇక్కడ Architecture Plan అనేది Class, నిజంగా నిర్మించిన Houses అనేవి Objects!",
-      "Python లో class ని define చేయడానికి class అనే keyword ని ఉపయోగిస్తాం. Python official coding style guide అయిన PEP 8 ప్రకారం class names ఎప్పుడూ PascalCase లో ఉండాలి.",
-      "విఎస్ కోడ్ లో class_demo.py అనే file create చేసి class Car: అని రాద్దాం.",
-      "Car class నుండి car1 = Car() అని రాయగానే, Python heap memory లో ఒక కొత్త object create అవుతుంది.",
-      "car1.brand = 'Tesla' అని dot notation వాడి ఆ object కి attributes assign చేయవచ్చు.",
-      "print of car1.brand అని run చేస్తే Tesla అని neat గా output వస్తుంది.",
-      "మనం id of car1 ని print చేసి చూస్తే, memory లో దానికి ఒక unique address allot అయినట్లు గమనించవచ్చు."
+      "Video eight లో నేర్చుకున్న విషయాలను గుర్తు తెచ్చుకోవడానికి మూడు చిన్న questions చూద్దాం. Question one. ఇక్కడ pause చేసి మీ జవాబు ఆలోచించి చెప్పండి. Python error వచ్చినప్పుడు ఏ line ని మొదట చదువుతారు?",
+      "సరైన సమాధానం: అన్నిటికంటే చివరి line. ఎందుకంటే అసలు ఏ తప్పు జరిగిందో, అది SyntaxError ఆ లేక NameError ఆ అనేది ఆ చివరి line లోనే స్పష్టంగా ఉంటుంది."
     ]
   },
   {
-    "id": "c04",
-    "title": "The Constructor (__init__) & Demystifying self",
+    "id": "s04",
+    "sceneNo": 4,
+    "chapter": "Chapter 1 - Welcome and warm-up",
+    "kind": "TRY IT",
+    "title": "Warm-up 2",
+    "diagram": null,
+    "check": "",
+    "steps": [
+      {
+        "label": "QUESTION 04.1",
+        "type": "QUESTION",
+        "show": "Name two ways to run a Python file.",
+        "say": "Question two. ఇక్కడ pause చేసి చెప్పండి. VS Code లో ఒక Python file ని run చేయడానికి మనం నేర్చుకున్న two ways ఏంటి?"
+      },
+      {
+        "label": "ANSWER 04.2",
+        "type": "ANSWER",
+        "show": "The Run Python File button, and a terminal command.",
+        "say": "సమాధానం: మొదటిది editor top right లో ఉండే Run Python File button నొక్కడం, రెండోది terminal లో python లేదా python three space file పేరు అని type చేయడం."
+      }
+    ],
     "lines": [
-      "మునుపటి scene లో మనం car1.brand = 'Tesla' అని manual గా attributes assign చేశాం.",
-      "కానీ real-world లో 100 objects ఉంటే, ప్రతిదానికీ ఇలా manual గా రాయడం చాలా tedious మరియు error-prone.",
-      "అందుకే Python మనకు ఒక special built-in mechanism ని ఇచ్చింది, దాన్నే Constructor అంటారు.",
-      "Python లో constructor ని define చేయడానికి double underscore init double underscore, అంటే dunder init method ని ఉపయోగిస్తాం.",
-      "ఒక class నుండి object create అయిన వెంటనే ఈ init method automatically execute అవుతుంది.",
-      "ఇప్పుడు ప్రతి Python developer తప్పకుండా అర్థం చేసుకోవాల్సిన మోస్ట్ ఇంపార్టెంట్ పదం: self!",
-      "అసలు self అంటే ఏంటి? self అనేది ప్రస్తుతం create అవుతున్న Current Object యొక్క explicit memory reference!",
-      "మీరు car1 = Car('Tesla', 2024) అని create చేసినప్పుడు, background లో Python Car dot init of car1, Tesla, 2024 గా మార్చుకుంటుంది.",
-      "అంటే మొదటి argument గా car1 object memory reference self రూపంలో పాస్ అవుతుంది.",
-      "init లోపల self.brand = brand అని రాస్తే, వచ్చిన brand ని ఆ particular object memory లో store చేయమని అర్థం.",
-      "మరొక object car2 = Car('BMW', 2023) create చేసినప్పుడు, self ఇప్పుడు car2 ని point చేస్తుంది.",
-      "దీనివల్ల car1 data car1 లోనే ఉంటుంది, car2 data car2 లోనే ఉంటుంది, ఒకదానితో ఒకటి కలవకుండా isolated గా ఉంటాయి.",
-      "గుర్తుంచుకోండి: self అనేది magic కాదు, it is simply the instance itself being passed automatically by Python runtime.",
-      "init లో మనం default arguments కూడా ఇవ్వవచ్చు, like speed equals zero.",
-      "ఇప్పుడు మనం Instance Attributes మరియు Class Attributes మధ్య ఉన్న critical difference ని చూద్దాం."
+      "Question two. ఇక్కడ pause చేసి చెప్పండి. VS Code లో ఒక Python file ని run చేయడానికి మనం నేర్చుకున్న two ways ఏంటి?",
+      "సమాధానం: మొదటిది editor top right లో ఉండే Run Python File button నొక్కడం, రెండోది terminal లో python లేదా python three space file పేరు అని type చేయడం."
     ]
   },
   {
-    "id": "c05",
-    "title": "Instance Attributes vs Class Attributes",
+    "id": "s05",
+    "sceneNo": 5,
+    "chapter": "Chapter 1 - Welcome and warm-up",
+    "kind": "TRY IT",
+    "title": "Warm-up 3",
+    "diagram": null,
+    "check": "",
+    "steps": [
+      {
+        "label": "QUESTION 05.1",
+        "type": "QUESTION",
+        "show": "Why do we save before running?",
+        "say": "Question three. ఇక్కడ pause చేసి చెప్పండి. Code లో మార్పులు చేశాక run చేసే ముందే తప్పకుండా file ని save ఎందుకు చేయాలి?"
+      },
+      {
+        "label": "ANSWER 05.2",
+        "type": "ANSWER",
+        "show": "Python runs the saved file.",
+        "say": "సమాధానం: Python ఎప్పుడూ disk మీద save అయిన file ని మాత్రమే run చేస్తుంది, మీరు save చేయని మార్పులను అది చూడదు. కాబట్టి Control S చేయడం ఎప్పుడూ మర్చిపోకండి."
+      }
+    ],
     "lines": [
-      "Python OOP లో variables ని రెండు రకాలుగా classify చేస్తాం: Instance Attributes మరియు Class Attributes.",
-      "ఇది చాలా subtle concept, కానీ real-world projects లో bugs రాకుండా ఉండటానికి ఇది అత్యంత ముఖ్యం.",
-      "మొదటిది: Instance Attributes. ఇవి init method లోపల self dot తో attach అయ్యే variables.",
-      "ప్రతి object కి ఈ instance variables యొక్క స్వంత separate copy memory లో ఉంటుంది.",
-      "ఉదాహరణకు student1.name = 'Chaitanya' మరియు student2.name = 'Rahul' వేర్వేరు memory locations లో ఉంటాయి.",
-      "రెండవది: Class Attributes. ఇవి class body లోపల, ఏ method కి చెందకుండా direct గా define అయ్యే variables.",
-      "Class variables ఆ class నుండి create అయ్యే అన్ని objects కి common గా share అవుతాయి.",
-      "ఉదాహరణకు class Student లో school_name = 'AI Academy' అని రాస్తే, ప్రతి student కి అదే school name share అవుతుంది.",
-      "అలాగే total_students = 0 అని class variable పెట్టి, ప్రతిసారి init run అయినప్పుడు Student dot total_students plus equals one చేయవచ్చు.",
-      "దీనివల్ల మొత్తం ఎన్ని student objects create అయ్యాయో class level లో track చేయడం చాలా సులభం.",
-      "ఇక్కడ ఒక dangerous pitfall గుర్తుంచుకోండి: Class attribute ని modify చేయాలంటే ఎప్పుడూ Class name తోనే modify చేయాలి.",
-      "ఒకవేళ student1.school_name = 'New School' అని రాస్తే, అది class variable ని మార్చదు, student1 కి కొత్త instance variable create చేస్తుంది!",
-      "దీన్నే Variable Shadowing అంటారు. దీనివల్ల unexpected bugs రావచ్చు.",
-      "ఎప్పుడూ shared data కోసం Class name dot attribute ని మాత్రమే ఉపయోగించండి."
+      "Question three. ఇక్కడ pause చేసి చెప్పండి. Code లో మార్పులు చేశాక run చేసే ముందే తప్పకుండా file ని save ఎందుకు చేయాలి?",
+      "సమాధానం: Python ఎప్పుడూ disk మీద save అయిన file ని మాత్రమే run చేస్తుంది, మీరు save చేయని మార్పులను అది చూడదు. కాబట్టి Control S చేయడం ఎప్పుడూ మర్చిపోకండి."
     ]
   },
   {
-    "id": "c06",
-    "title": "Methods: Instance, Class & Static",
+    "id": "s06",
+    "sceneNo": 6,
+    "chapter": "Chapter 2 - Idea 1: Strings and quotes",
+    "kind": "EXPLAIN",
+    "title": "Why: text is everywhere",
+    "diagram": null,
+    "check": "I know what a string is.",
+    "steps": [
+      {
+        "label": "STEP 06.1",
+        "type": "STEP",
+        "show": "Names and messages are text",
+        "say": "మనం రోజూ ఉపయోగించే పేర్లు, ఊర్లు, messages, చిరునామాలు ఇవన్నీ కంప్యూటర్ దృష్టిలో text data కిందకు వస్తాయి."
+      },
+      {
+        "label": "STEP 06.2",
+        "type": "STEP",
+        "show": "Python calls text a string",
+        "say": "Programming లో, ముఖ్యంగా Python లో, ఈ text ని string అని పిలుస్తారు. ఈ పదాన్ని మీరు కోడింగ్ చేసేటప్పుడు రోజూ వింటారు."
+      },
+      {
+        "label": "STEP 06.3",
+        "type": "STEP",
+        "show": "A string is text inside quotation marks",
+        "say": "చాలా సింపుల్ గా చెప్పాలంటే, quotation marks మధ్యలో రాసిన ఏ text నైనా Python ఒక string గా గుర్తిస్తుంది."
+      }
+    ],
     "lines": [
-      "ఇప్పుడు మనం Python లోని 3 రకాల Methods గురించి నేర్చుకుందాం: Instance Methods, Class Methods, మరియు Static Methods.",
-      "మొదటిది: Instance Methods. ఇవి regular methods, వీటి మొదటి parameter ఎప్పుడూ self గా ఉంటుంది.",
-      "ఇవి current object యొక్క state ని access చేయడానికి మరియు modify చేయడానికి ఉపయోగపడతాయి. ఉదాహరణకు def accelerate of self.",
-      "రెండవది: Class Methods. వీటి పైన ఎట్ క్లాస్ మెథడ్ అనే decorator ని రాస్తాం.",
-      "Class Method మొదటి parameter గా self కి బదులు cls, అంటే Class reference ని తీసుకుంటుంది.",
-      "వీటిని ఎక్కువగా Alternative Constructors గా ఉపయోగిస్తారు.",
-      "ఉదాహరణకు data ఒక comma-separated string 'Chaitanya,22' రూపంలో వచ్చినప్పుడు, Student dot from_string method ఆ string ని parse చేసి object ని create చేస్తుంది.",
-      "Hugging Face transformers లో Model dot from_pretrained method కూడా సరిగ్గా ఇదే class method pattern ని ఉపయోగిస్తుంది!",
-      "మూడవది: Static Methods. వీటి పైన ఎట్ స్టాటిక్ మెథడ్ అనే decorator ని రాస్తాం.",
-      "Static method కి self తో గాని, cls తో గాని ఎటువంటి సంబంధం ఉండదు. ఇది కేవలం ఒక regular utility function లా పనిచేస్తుంది.",
-      "కానీ ఆ utility function logically ఆ class కి సంబంధించినది కాబట్టి, class namespace లోపల ఉంచుతాం.",
-      "ఉదాహరణకు Student dot is_valid_age of age అనేది ఒక static method గా define చేయవచ్చు.",
-      "summary గా చూస్తే: self వాడితే Instance Method, cls వాడితే Class Method, రెండూ కాకపోతే Static Method.",
-      "ఈ మూడు methods code ని industry standard ప్రకారం clean గా organize చేయడంలో సహాయపడతాయి.",
-      "Next, OOP లోని first major pillar: Encapsulation లోకి వెళ్దాం!"
+      "మనం రోజూ ఉపయోగించే పేర్లు, ఊర్లు, messages, చిరునామాలు ఇవన్నీ కంప్యూటర్ దృష్టిలో text data కిందకు వస్తాయి.",
+      "Programming లో, ముఖ్యంగా Python లో, ఈ text ని string అని పిలుస్తారు. ఈ పదాన్ని మీరు కోడింగ్ చేసేటప్పుడు రోజూ వింటారు.",
+      "చాలా సింపుల్ గా చెప్పాలంటే, quotation marks మధ్యలో రాసిన ఏ text నైనా Python ఒక string గా గుర్తిస్తుంది."
     ]
   },
   {
-    "id": "c07",
-    "title": "Encapsulation & @property Decorators",
+    "id": "s07",
+    "sceneNo": 7,
+    "chapter": "Chapter 2 - Idea 1: Strings and quotes",
+    "kind": "EXPLAIN",
+    "title": "What is a string?",
+    "diagram": null,
+    "check": "I can explain a string and a character.",
+    "steps": [
+      {
+        "label": "STEP 07.1",
+        "type": "STEP",
+        "show": "A string is a row of characters",
+        "say": "దారంలో పూసలు వరుసగా కూర్చినట్టు, ఒక string అనేది characters యొక్క వరుస. ప్రతి అక్షరం ఒకదాని తర్వాత ఒకటి వరుసలో ఉంటుంది."
+      },
+      {
+        "label": "STEP 07.2",
+        "type": "STEP",
+        "show": "A character: a letter, digit, space or symbol",
+        "say": "ఇక్కడ character అంటే కేవలం A B C letters మాత్రమే కాదు — digits, మాటల మధ్య ఉండే spaces, comma, question mark లాంటి symbols అన్నీ ఒక్కో character గానే లెక్కించబడతాయి."
+      },
+      {
+        "label": "STEP 07.3",
+        "type": "STEP",
+        "show": "Quotes show where the text starts and ends",
+        "say": "మనం పెట్టే quotation marks అనేవి Python కి ఈ text ఎక్కడ మొదలవుతుందో మరియు ఎక్కడ ముగుస్తుందో సరిహద్దుల్లా చూపిస్తాయి."
+      }
+    ],
     "lines": [
-      "ఇప్పుడు మనం Object-Oriented Programming లోని మొదటి స్తంభం అయిన Encapsulation గురించి తెలుసుకుందాం.",
-      "Encapsulation అంటే data ని మరియు methods ని ఒక protective boundary లో ఉంచి, direct unauthorized access నుండి కాపాడటం.",
-      "Python లో data protection కోసం access conventions ఉన్నాయి: Public, Protected, మరియు Private.",
-      "Public: direct గా self.speed అని రాస్తే, outside world నుండి ఎవరైనా access చేయవచ్చు, modify చేయవచ్చు.",
-      "Protected: variable ముందు single underscore పెట్టి self._speed అని రాస్తే, internal use కోసం మాత్రమే అని convention.",
-      "Private: variable ముందు double underscore పెట్టి self.__balance అని రాస్తే, Python Name Mangling చేస్తుంది.",
-      "అంటే outside నుండి object dot balance అని access చేస్తే direct గా దొరకదు, error వస్తుంది.",
-      "కానీ professional Python code లో private variables ని access చేయడానికి java లాగా get_speed, set_speed రాయరు.",
-      "దానికి బదులుగా modern Pythonic feature అయిన ఎట్ ప్రాపర్టీ decorator ని ఉపయోగిస్తారు!",
-      "def speed of self పైన ఎట్ ప్రాపర్టీ అని పెడితే, అది getter లా పనిచేస్తుంది. మనం car1.speed అని attribute లాగే read చేయవచ్చు.",
-      "అలాగే ఎట్ speed dot setter decorator తో validation logic రాయవచ్చు.",
-      "ఒకవేళ user car1.speed equals minus 50 అని నెగటివ్ value ఇస్తే, ValueError raise చేసి data corruption ని అడ్డుకోవచ్చు.",
-      "చూసారా! User కి normal attribute లాగే కనిపిస్తుంది, కానీ background లో strict validation run అవుతుంది.",
-      "ఇదే production-grade Encapsulation! Data safety మరియు clean syntax రెండూ ఒకేసారి లభిస్తాయి.",
-      "ఇప్పుడు రెండవ pillar: Inheritance గురించి నేర్చుకుందాం."
+      "దారంలో పూసలు వరుసగా కూర్చినట్టు, ఒక string అనేది characters యొక్క వరుస. ప్రతి అక్షరం ఒకదాని తర్వాత ఒకటి వరుసలో ఉంటుంది.",
+      "ఇక్కడ character అంటే కేవలం A B C letters మాత్రమే కాదు — digits, మాటల మధ్య ఉండే spaces, comma, question mark లాంటి symbols అన్నీ ఒక్కో character గానే లెక్కించబడతాయి.",
+      "మనం పెట్టే quotation marks అనేవి Python కి ఈ text ఎక్కడ మొదలవుతుందో మరియు ఎక్కడ ముగుస్తుందో సరిహద్దుల్లా చూపిస్తాయి."
     ]
   },
   {
-    "id": "c08",
-    "title": "Inheritance & the super() Function",
+    "id": "s08",
+    "sceneNo": 8,
+    "chapter": "Chapter 2 - Idea 1: Strings and quotes",
+    "kind": "EXPLAIN",
+    "title": "Two kinds of quotes",
+    "diagram": null,
+    "check": "I know two kinds of quotes.",
+    "steps": [
+      {
+        "label": "STEP 08.1",
+        "type": "STEP",
+        "show": "Double quotes: \"Hello\"",
+        "say": "మొదటిది double quotation marks. Shift పట్టుకుని quote key నొక్కితే వచ్చే రెండు గీతల quotes మధ్యలో Hello అని రాయవచ్చు."
+      },
+      {
+        "label": "STEP 08.2",
+        "type": "STEP",
+        "show": "Single quotes: 'Hello'",
+        "say": "రెండోది single quotation marks. Shift లేకుండా నొక్కితే వచ్చే ఒక్క గీత quote లోపల కూడా Hello అని రాయవచ్చు."
+      },
+      {
+        "label": "STEP 08.3",
+        "type": "STEP",
+        "show": "Both mean the same. Use a matching pair.",
+        "say": "Python కి ఈ రెండూ పూర్తిగా ఒకటే, ఫలితంలో ఎటువంటి తేడా ఉండదు. కానీ ఒక్క నియమం: మొదట ఏ quote వాడితే చివర కూడా ఖచ్చితంగా అదే రకమైన matching quote వాడాలి."
+      }
+    ],
     "lines": [
-      "Programming లో Don't Repeat Yourself, అంటే DRY principle అత్యంత కీలకం. ఒకే code ని పదే పదే రాయకూడదు.",
-      "ఒక existing class నుండి క్రొత్త class ని create చేసి, code ని reuse చేసుకోవడమే Inheritance!",
-      "ఇక్కడ original class ని Parent Class లేదా Base Class అంటాం, కొత్త class ని Child Class లేదా Derived Class అంటాం.",
-      "ఉదాహరణకు Person అనే Base Class తీసుకుందాం. అందులో name, age, మరియు introduce of self ఉన్నాయి.",
-      "ఇప్పుడు మనం Student class మరియు Teacher class ని create చేయాలి. రెండింటికీ name మరియు age అవసరం.",
-      "మళ్ళీ duplicate code రాయకుండా, class Student of Person అని parent class ని bracket లో pass చేస్తాం.",
-      "దీనివల్ల Person లో ఉన్న methods అన్నీ Student కి automatically లభిస్తాయి.",
-      "ఇప్పుడు చాలా ముఖ్యమైన super function ని అర్థం చేసుకుందాం.",
-      "Child class constructor లో super dot init of name, age అని call చేస్తే, parent class constructor run అయ్యి ఆ attributes ని set చేస్తుంది.",
-      "Student కి అదనంగా roll_number ఉంటే, self.roll_number = roll_number అని Student లో add చేస్తాం.",
-      "అలాగే Method Overriding: Parent class లో ఉన్న introduce method ని Child class తన స్వంత style లో customize చేసుకోవచ్చు.",
-      "Student introduce అయినప్పుడు 'I am a student' అని, Teacher introduce అయినప్పుడు 'I am a teacher' అని override చేయవచ్చు.",
-      "PyTorch లో మనం custom neural network రాసేటప్పుడు class MyModel of torch dot nn dot Module అని inherit చేసుకుని, super dot init ని తప్పకుండా call చేస్తాం.",
-      "అలాగే Python Multiple Inheritance ని కూడా support చేస్తుంది, దాని execution order ని dunder mro, అంటే Method Resolution Order ద్వారా చూసుకోవచ్చు.",
-      "Inheritance code scalability ని exponential గా పెంచుతుంది!"
+      "మొదటిది double quotation marks. Shift పట్టుకుని quote key నొక్కితే వచ్చే రెండు గీతల quotes మధ్యలో Hello అని రాయవచ్చు.",
+      "రెండోది single quotation marks. Shift లేకుండా నొక్కితే వచ్చే ఒక్క గీత quote లోపల కూడా Hello అని రాయవచ్చు.",
+      "Python కి ఈ రెండూ పూర్తిగా ఒకటే, ఫలితంలో ఎటువంటి తేడా ఉండదు. కానీ ఒక్క నియమం: మొదట ఏ quote వాడితే చివర కూడా ఖచ్చితంగా అదే రకమైన matching quote వాడాలి."
     ]
   },
   {
-    "id": "c09",
-    "title": "Polymorphism & Abstract Base Classes",
+    "id": "s09",
+    "sceneNo": 9,
+    "chapter": "Chapter 2 - Idea 1: Strings and quotes",
+    "kind": "EXPLAIN",
+    "title": "Try it: strings_intro.py",
+    "diagram": null,
+    "check": "I wrote my first strings file.",
+    "steps": [
+      {
+        "label": "STEP 09.1",
+        "type": "STEP",
+        "show": "Line 1: print(\"Hello\")",
+        "say": "ఇప్పుడు VS Code లో strings underscore intro dot pie అనే కొత్త file తయారు చేయండి. First line లో double quotes తో print Hello అని type చేయండి."
+      },
+      {
+        "label": "STEP 09.2",
+        "type": "STEP",
+        "show": "Line 2: print('Hello')",
+        "say": "Second line లో సరిగ్గా అదే Hello మాటను, కానీ ఈసారి single quotes లోపల పెట్టి print చేయండి."
+      },
+      {
+        "label": "STEP 09.3",
+        "type": "STEP",
+        "show": "Lines 3 and 4: print(\"\") and print(\"Python\")",
+        "say": "Third line లో లోపల ఏమీ లేకుండా రెండు double quotes పెట్టి print చేయండి. Fourth line లో Python అని రాయండి. ఇప్పుడు Control S తో save చేసి run చేయండి."
+      }
+    ],
     "lines": [
-      "ఇప్పుడు మనం OOP లోని మిగిలిన రెండు pillars అయిన Polymorphism మరియు Abstraction గురించి తెలుసుకుందాం.",
-      "Polymorphism అంటే Poly అంటే many, Morph అంటే forms — అంటే 'Many Forms' అని అర్థం.",
-      "ఒకే method name వేర్వేరు objects లో వాటి స్వంత రూపంలో execute అవ్వడమే Polymorphism.",
-      "ఉదాహరణకు AudioFile, VideoFile, మరియు TextFile అనే మూడు classes ఉన్నాయి. మూడింటిలోనూ play of self అనే method ఉంది.",
-      "మనం ఒక list లో ఈ objects అన్నింటినీ పెట్టి for file in files: file.play() అని ఒక్క call చేస్తే చాలు.",
-      "Audio file audio ని play చేస్తుంది, video file video ని stream చేస్తుంది. Python automatically correct method ని dispatch చేస్తుంది.",
-      "Python లో దీన్ని Duck Typing అంటారు: 'If it walks like a duck and quacks like a duck, it is a duck!'",
-      "ఇప్పుడు నాల్గవ pillar: Abstraction!",
-      "Abstraction అంటే complex internal implementation details ని దాచిపెట్టి, కేవలం అవసరమైన interface ని మాత్రమే బయటకు చూపించడం.",
-      "దీనికోసం Python built-in abc module నుండి ABC మరియు ఎట్ abstractmethod ని ఉపయోగిస్తాం.",
-      "class PaymentProcessor of ABC అని define చేసి, def pay of self, amount పైన ఎట్ abstractmethod పెడితే, అది ఒక blueprint contract గా మారుతుంది.",
-      "CreditCardPayment లేదా UPIPayment classes ఆ class నుండి inherit చేసుకున్నప్పుడు, pay method ని తప్పనిసరిగా implement చేయాలి.",
-      "ఒకవేళ implement చేయకపోతే, Python TypeError crash ఇస్తుంది, object create అవ్వనివ్వదు.",
-      "AI systems లో BaseClassifier or BaseModel ని abstract class గా define చేసి, ప్రతి model fit మరియు predict methods ని implement చేసేలా enforce చేయడానికి Abstraction ని ఉపయోగిస్తారు.",
-      "ఇప్పుడు classes కి superpowers ఇచ్చే Magic Dunder Methods ని చూద్దాం!"
+      "ఇప్పుడు VS Code లో strings underscore intro dot pie అనే కొత్త file తయారు చేయండి. First line లో double quotes తో print Hello అని type చేయండి.",
+      "Second line లో సరిగ్గా అదే Hello మాటను, కానీ ఈసారి single quotes లోపల పెట్టి print చేయండి.",
+      "Third line లో లోపల ఏమీ లేకుండా రెండు double quotes పెట్టి print చేయండి. Fourth line లో Python అని రాయండి. ఇప్పుడు Control S తో save చేసి run చేయండి."
     ]
   },
   {
-    "id": "c10",
-    "title": "Magic Dunder Methods",
+    "id": "s10",
+    "sceneNo": 10,
+    "chapter": "Chapter 2 - Idea 1: Strings and quotes",
+    "kind": "EXPLAIN",
+    "title": "Read the output",
+    "diagram": null,
+    "check": "I can read the output of strings_intro.py.",
+    "steps": [
+      {
+        "label": "STEP 10.1",
+        "type": "STEP",
+        "show": "Output: Hello",
+        "say": "Terminal లో output చూస్తే, మొదటి line లో Hello అని కనిపిస్తుంది. మీరు చుట్టూ పెట్టిన quotation marks output లో అస్సలు కనిపించవు."
+      },
+      {
+        "label": "STEP 10.2",
+        "type": "STEP",
+        "show": "Single and double quotes give the same",
+        "say": "రెండో line లో కూడా అచ్చం అలాగే Hello అని మాత్రమే వస్తుంది. అంటే single quotes అయినా double quotes అయినా Python లో ఒకేలా పనిచేస్తాయని మీరే చూశారు."
+      },
+      {
+        "label": "STEP 10.3",
+        "type": "STEP",
+        "show": "The empty string prints an empty line",
+        "say": "మూడో line లో మనకు ఒక ఖాళీ blank line కనిపిస్తుంది, ఆ తర్వాత నాలుగో line లో Python అని print అవుతుంది."
+      }
+    ],
     "lines": [
-      "Python classes ని normal data structures లాగా కాకుండా, deeply powerful గా మార్చేవే Magic Dunder Methods!",
-      "Dunder అంటే Double Underscore. ఉదాహరణకు dunder init, dunder str, dunder len లాంటివి.",
-      "ఇప్పటికే మనం dunder init ని constructor గా చూశాం. ఇప్పుడు మరికొన్ని essential dunder methods ని పరిశీలిద్దాం.",
-      "మొదటిది: dunder str method. సాధారణంగా మనం print of student1 అని రాస్తే, memory address print అవుతుంది, అది human-readable కాదు.",
-      "కానీ class లో def double underscore str of self రాసి, f-string తో student details రిటర్న్ చేస్తే, print of student1 అనగానే చక్కటి formatted string వస్తుంది.",
-      "రెండవది: dunder repr method. ఇది developers మరియు debugging కోసం ఉపయోగపడే unambiguous representation.",
-      "ఇది interactive shell లో లేదా logging లో object state ని inspect చేయడానికి చాలా ముఖ్యం.",
-      "మూడవది: dunder len method. ఒక class లో def double underscore len of self రాస్తే, len of my_object అని direct గా Python built-in len function ని వాడవచ్చు.",
-      "PyTorch Custom Datasets లో len of dataset అని రాయగలగడానికి కారణం ఈ dunder len method నే!",
-      "నాల్గవది: dunder eq method. రెండు objects ని double equals తో compare చేసినప్పుడు వాటి attributes సమానంగా ఉన్నాయా లేదా అని check చేస్తుంది.",
-      "ఈ dunder methods రాయడం వల్ల మన custom classes Python built-in types లాగే natural గా interact అవుతాయి.",
-      "These methods turn ordinary classes into professional, first-class Python citizens.",
-      "ఇప్పుడు మనం నేర్చుకున్న concepts అన్నీ కలిపి ఒక complete లైవ్ మినీ ప్రాజెక్ట్ ని build చేద్దాం!"
+      "Terminal లో output చూస్తే, మొదటి line లో Hello అని కనిపిస్తుంది. మీరు చుట్టూ పెట్టిన quotation marks output లో అస్సలు కనిపించవు.",
+      "రెండో line లో కూడా అచ్చం అలాగే Hello అని మాత్రమే వస్తుంది. అంటే single quotes అయినా double quotes అయినా Python లో ఒకేలా పనిచేస్తాయని మీరే చూశారు.",
+      "మూడో line లో మనకు ఒక ఖాళీ blank line కనిపిస్తుంది, ఆ తర్వాత నాలుగో line లో Python అని print అవుతుంది."
     ]
   },
   {
-    "id": "c11",
-    "title": "Mini-Project: Student Management System",
+    "id": "s11",
+    "sceneNo": 11,
+    "chapter": "Chapter 2 - Idea 1: Strings and quotes",
+    "kind": "EXPLAIN",
+    "title": "The empty string",
+    "diagram": null,
+    "check": "I know the empty string.",
+    "steps": [
+      {
+        "label": "STEP 11.1",
+        "type": "STEP",
+        "show": "Two quotes with nothing inside",
+        "say": "రెండు quotation marks మధ్యలో ఒక్క అక్షరం గానీ, ఒక్క space గానీ లేకుండా ఖాళీగా ఉంచితే దాన్ని empty string అంటారు."
+      },
+      {
+        "label": "STEP 11.2",
+        "type": "STEP",
+        "show": "An empty string has zero characters",
+        "say": "ఈ empty string పొడవు లేదా characters సంఖ్య సరిగ్గా zero ఉంటుంది. అయినప్పటికీ Python దీన్ని ఒక valid string గానే పరిగణిస్తుంది."
+      },
+      {
+        "label": "STEP 11.3",
+        "type": "STEP",
+        "show": "print of it shows an empty line",
+        "say": "దీన్ని print చేసినప్పుడు screen మీద ఏ అక్షరం కనిపించకుండా ఒక ఖాళీ line వస్తుంది — ఇది ఖాళీ print లాగానే పనిచేస్తుంది."
+      }
+    ],
     "lines": [
-      "ఇప్పుడు మనం Classes, Objects, Constructor, Encapsulation, Inheritance, Methods, మరియు Dunder Methods ని ఉపయోగించి ఒక practical project ని build చేద్దాం.",
-      "Project పేరు: Production Student Management & Grade Evaluator System!",
-      "ఈ project లో మనం Person base class design చేస్తాం, దాని నుండి Student class ని inherit చేస్తాం.",
-      "Student కి private marks list ఉంటుంది, methods ద్వారా marks add చేయడం, average calculate చేయడం, మరియు GPA grade evaluate చేయడం జరుగుతుంది.",
-      "విఎస్ కోడ్ లో student_system.py file open చేద్దాం.",
-      "మొదట Person class: def double underscore init of self, name, age తీసుకుని self.name మరియు self.age ని store చేస్తున్నాం.",
-      "ఇప్పుడు Student class of Person: constructor లో super dot init of name, age ని call చేసి, self.student_id మరియు self.__marks empty list ని initialize చేస్తున్నాం.",
-      "ఒక method def add_mark of self, mark రాద్దాం. ఇక్కడ validation పెట్టి, mark 0 నుండి 100 మధ్య ఉంటేనే list లో append చేస్తాం.",
-      "def calculate_average of self method లో total marks ని count తో divide చేసి average కనుగొంటాం.",
-      "ఎట్ property decorator తో grade property ని define చేద్దాం. Average 90 దాటితే Grade A, 75 దాటితే Grade B, 50 దాటితే Grade C, లేదంటే Fail అని return చేస్తుంది.",
-      "చివరగా dunder str method రాసి: Student ID, Name, Total Subjects, Average, మరియు Final Grade ని neat గా format చేద్దాం.",
-      "ఇప్పుడు లైవ్ ఎగ్జిక్యూషన్ చూద్దాం! student1 = Student('Chaitanya', 20, 'AI-101') create చేసి marks add చేద్దాం: 88, 92, 79, 95.",
-      "అలాగే student2 = Student('Kavya', 21, 'AI-102') create చేసి marks add చేద్దాం: 65, 70, 58, 62.",
-      "print of student1 మరియు print of student2 రన్ చేయగానే:",
-      "Terminal లో clean summary card display అవుతుంది: Chaitanya Average 88.5, Grade A. Kavya Average 63.75, Grade C!",
-      "Data protection, code reuse, automated calculations, clean formatting — అన్నీ single system లో perfectly integrate అయ్యాయి.",
-      "దిస్ ఈజ్ హౌ ప్రొఫెషనల్ సాఫ్ట్‌వేర్ ఈజ్ బిల్ట్!"
+      "రెండు quotation marks మధ్యలో ఒక్క అక్షరం గానీ, ఒక్క space గానీ లేకుండా ఖాళీగా ఉంచితే దాన్ని empty string అంటారు.",
+      "ఈ empty string పొడవు లేదా characters సంఖ్య సరిగ్గా zero ఉంటుంది. అయినప్పటికీ Python దీన్ని ఒక valid string గానే పరిగణిస్తుంది.",
+      "దీన్ని print చేసినప్పుడు screen మీద ఏ అక్షరం కనిపించకుండా ఒక ఖాళీ line వస్తుంది — ఇది ఖాళీ print లాగానే పనిచేస్తుంది."
     ]
   },
   {
-    "id": "c12",
-    "title": "Common Pitfalls & Best Practices",
+    "id": "s12",
+    "sceneNo": 12,
+    "chapter": "Chapter 2 - Idea 1: Strings and quotes",
+    "kind": "EXPLAIN",
+    "title": "Quotes inside text",
+    "diagram": null,
+    "check": "I know how to put a quote inside text.",
+    "steps": [
+      {
+        "label": "STEP 12.1",
+        "type": "STEP",
+        "show": "An apostrophe inside double quotes works",
+        "say": "ఒక్కోసారి మన వాక్యంలోనే It's లాంటి apostrophe, అంటే single quote వస్తుంది. దాన్ని మీరు బయట double quotes మధ్యలో రాస్తే ఎటువంటి ఇబ్బంది లేకుండా పనిచేస్తుంది."
+      },
+      {
+        "label": "STEP 12.2",
+        "type": "STEP",
+        "show": "Double quotes inside single quotes work",
+        "say": "అదే విధంగా, ఎవరైనా అన్న మాటను double quotes లో చూపించాలంటే, బయట మొత్తాన్ని single quotes తో చుట్టేస్తే సరిపోతుంది."
+      },
+      {
+        "label": "STEP 12.3",
+        "type": "STEP",
+        "show": "Rule: wrap with the other kind",
+        "say": "ఇది గుర్తుంచుకోవడానికి చాలా సులువైన rule: లోపల ఒక రకం quote వస్తే, బయట వేరే రకం quote తో wrap చేయండి. అప్పుడు Python ఎక్కడా confuse కాదు."
+      }
+    ],
     "lines": [
-      "వీడియో ముగించే ముందు, developers OOP రాసేటప్పుడు చేసే 4 frequent mistakes మరియు industry best practices చూద్దాం.",
-      "మిస్టేక్ ఒకటి: Mutable Default Argument in init. def init of self, marks equals empty list అని ఎప్పుడూ రాయకూడదు!",
-      "ఎందుకంటే Python లో default list ఒకేసారి memory లో create అవుతుంది. అన్ని objects అదే shared list ని modify చేస్తాయి, leading to disaster!",
-      "Best Practice: ఎప్పుడూ default value గా None పెట్టి, లోపల if marks is None అయితే self.marks ని empty list గా set చేయాలి.",
-      "Mistake 2: Forgetting self in Method definitions. Class లోపల instance method రాసేటప్పుడు మొదటి argument గా self రాయడం మర్చిపోతే TypeError వస్తుంది.",
-      "Mistake 3: Class Attribute ని Instance ద్వారా modify చేయడానికి try చేయడం. దీనివల్ల instance shadowing జరిగి class variable update అవ్వదు.",
-      "Class attributes ని ఎప్పుడూ Class name dot attribute ద్వారా మాత్రమే modify చేయాలి.",
-      "Mistake 4: Overusing Inheritance when Composition is better. ప్రతిదానికీ inheritance వాడకూడదు.",
-      "Car is a Vehicle కాబట్టి inheritance correct, కానీ Car has an Engine కాబట్టి Car లోపల Engine object ని compose చేయాలి.",
-      "Remember the golden software rule: 'Favor Object Composition over Class Inheritance!'",
-      "ఈ best practices మీ code architecture ని enterprise level కి తీసుకెళ్తాయి.",
-      "ఈ rules ని మీ coding habits లో భాగం చేసుకోండి!"
+      "ఒక్కోసారి మన వాక్యంలోనే It's లాంటి apostrophe, అంటే single quote వస్తుంది. దాన్ని మీరు బయట double quotes మధ్యలో రాస్తే ఎటువంటి ఇబ్బంది లేకుండా పనిచేస్తుంది.",
+      "అదే విధంగా, ఎవరైనా అన్న మాటను double quotes లో చూపించాలంటే, బయట మొత్తాన్ని single quotes తో చుట్టేస్తే సరిపోతుంది.",
+      "ఇది గుర్తుంచుకోవడానికి చాలా సులువైన rule: లోపల ఒక రకం quote వస్తే, బయట వేరే రకం quote తో wrap చేయండి. అప్పుడు Python ఎక్కడా confuse కాదు."
     ]
   },
   {
-    "id": "c13",
-    "title": "Summary, Homework & Next Video",
+    "id": "s13",
+    "sceneNo": 13,
+    "chapter": "Chapter 2 - Idea 1: Strings and quotes",
+    "kind": "EXPLAIN",
+    "title": "Try it: quotes_inside.py",
+    "diagram": null,
+    "check": "I wrote quotes inside text.",
+    "steps": [
+      {
+        "label": "STEP 13.1",
+        "type": "STEP",
+        "show": "print(\"It's a sunny day\")",
+        "say": "ఇప్పుడు quotes underscore inside dot pie అనే file చేయండి. Line one లో బయట double quotes పెట్టి లోపల It's a sunny day అని రాయండి."
+      },
+      {
+        "label": "STEP 13.2",
+        "type": "STEP",
+        "show": "print('She said \"hello\"')",
+        "say": "Line two లో బయట single quotes పెట్టి లోపల She said hello, అందులో hello కి double quotes ఉంచి రాయండి."
+      },
+      {
+        "label": "STEP 13.3",
+        "type": "STEP",
+        "show": "print(\"She said \\\"hello\\\"\")",
+        "say": "Line three లో రెండు వైపులా double quotes ఉంచి, లోపలి quotes ముందు ఒక backslash పెట్టండి. ఈ backslash ఉపాయం గురించి మనం తర్వాతి chapter లో వివరంగా నేర్చుకుంటాం."
+      }
+    ],
     "lines": [
-      "Congratulations! మీరు Python Object-Oriented Programming ని successfully master చేశారు.",
-      "ఈ రోజు మనం Procedural vs OOP distinction, Classes as blueprints, మరియు Objects as memory instances నేర్చుకున్నాం.",
-      "dunder init Constructor మరియు self explicit memory reference mechanics ని డీప్ గా అర్థం చేసుకున్నాం.",
-      "Instance attributes vs Class attributes, మరియు 3 రకాల methods: Instance, Class, మరియు Static methods చూశాం.",
-      "OOP లోని 4 pillars: Encapsulation with property decorators, Inheritance with super, Polymorphism, మరియు Abstraction with ABC mastered.",
-      "Magic dunder methods మరియు complete Student Management System project ని successfully పూర్తి చేశాం.",
-      "ఇప్పుడు మీ Homework Tasks:",
-      "టాస్క్ ఒకటి: BankAccount class create చేయండి. balance ని private గా ఉంచి, deposit, withdraw, మరియు get_balance methods రాయండి.",
-      "Task 2: Library Management System — Book class మరియు Library class create చేసి, books add చేయడం మరియు search చేయడం చేయండి.",
-      "Task 3: Vehicle base class నుండి ElectricCar child class ని inherit చేసి, battery_capacity attribute మరియు charging method ని super తో implement చేయండి.",
-      "Task 4: Shape abstract class design చేసి, Rectangle మరియు Circle classes లో area మరియు perimeter methods ని implement చేయండి.",
-      "ఈ నాలుగు practical tasks ని మీ విఎస్ కోడ్ లో తప్పకుండా code చేసి practice చేయండి.",
-      "మన తర్వాతి Video 10 లో: Python Modules, Packages, File I/O, మరియు Context Managers గురించి deep గా నేర్చుకోబోతున్నాం.",
-      "Keep practicing, keep coding, and see you in Video 10!"
+      "ఇప్పుడు quotes underscore inside dot pie అనే file చేయండి. Line one లో బయట double quotes పెట్టి లోపల It's a sunny day అని రాయండి.",
+      "Line two లో బయట single quotes పెట్టి లోపల She said hello, అందులో hello కి double quotes ఉంచి రాయండి.",
+      "Line three లో రెండు వైపులా double quotes ఉంచి, లోపలి quotes ముందు ఒక backslash పెట్టండి. ఈ backslash ఉపాయం గురించి మనం తర్వాతి chapter లో వివరంగా నేర్చుకుంటాం."
+    ]
+  },
+  {
+    "id": "s14",
+    "sceneNo": 14,
+    "chapter": "Chapter 2 - Idea 1: Strings and quotes",
+    "kind": "TRY IT",
+    "title": "Try it: what shows?",
+    "diagram": null,
+    "check": "",
+    "steps": [
+      {
+        "label": "QUESTION 14.1",
+        "type": "QUESTION",
+        "show": "What does print('Hi there') show?",
+        "say": "ఇప్పుడు మీరు try చేయండి. ఇక్కడ pause చేసి చెప్పండి. print brackets లో single quotes మధ్యలో Hi there అని రాస్తే terminal లో ఏం కనిపిస్తుంది?"
+      },
+      {
+        "label": "ANSWER 14.2",
+        "type": "ANSWER",
+        "show": "Hi there",
+        "say": "సమాధానం: కేవలం Hi there అని మాత్రమే కనిపిస్తుంది. Single quotes చుట్టూ ఉన్నా అవి బయట output లో రావు."
+      }
+    ],
+    "lines": [
+      "ఇప్పుడు మీరు try చేయండి. ఇక్కడ pause చేసి చెప్పండి. print brackets లో single quotes మధ్యలో Hi there అని రాస్తే terminal లో ఏం కనిపిస్తుంది?",
+      "సమాధానం: కేవలం Hi there అని మాత్రమే కనిపిస్తుంది. Single quotes చుట్టూ ఉన్నా అవి బయట output లో రావు."
+    ]
+  },
+  {
+    "id": "s15",
+    "sceneNo": 15,
+    "chapter": "Chapter 2 - Idea 1: Strings and quotes",
+    "kind": "TRY IT",
+    "title": "Try it: an apostrophe",
+    "diagram": null,
+    "check": "",
+    "steps": [
+      {
+        "label": "QUESTION 15.1",
+        "type": "QUESTION",
+        "show": "How do you print: It's sunny?",
+        "say": "Next question. ఇక్కడ pause చేసి ఆలోచించండి. It's sunny అనే వాక్యాన్ని Python లో ఎలా రాసి print చేస్తారు?"
+      },
+      {
+        "label": "ANSWER 15.2",
+        "type": "ANSWER",
+        "show": "print(\"It's sunny\")",
+        "say": "సమాధానం: లోపల apostrophe అంటే single quote ఉంది కాబట్టి, బయట double quotes తో wrap చేసి print లో It's sunny అని రాయాలి."
+      }
+    ],
+    "lines": [
+      "Next question. ఇక్కడ pause చేసి ఆలోచించండి. It's sunny అనే వాక్యాన్ని Python లో ఎలా రాసి print చేస్తారు?",
+      "సమాధానం: లోపల apostrophe అంటే single quote ఉంది కాబట్టి, బయట double quotes తో wrap చేసి print లో It's sunny అని రాయాలి."
+    ]
+  },
+  {
+    "id": "s16",
+    "sceneNo": 16,
+    "chapter": "Chapter 2 - Idea 1: Strings and quotes",
+    "kind": "RECAP",
+    "title": "Recap: strings and quotes",
+    "diagram": null,
+    "check": "I can explain strings and quotes.",
+    "steps": [
+      {
+        "label": "STEP 16.1",
+        "type": "STEP",
+        "show": "A string is text in matching quotes",
+        "say": "Recap: String అంటే matching quotation marks మధ్యలో ఉండే characters వరుస. Single లేదా double quotes రెండూ ఒకటే, లోపల quote కావాలంటే బయట వేరే రకం quote వాడండి."
+      }
+    ],
+    "lines": [
+      "Recap: String అంటే matching quotation marks మధ్యలో ఉండే characters వరుస. Single లేదా double quotes రెండూ ఒకటే, లోపల quote కావాలంటే బయట వేరే రకం quote వాడండి."
+    ]
+  },
+  {
+    "id": "s17",
+    "sceneNo": 17,
+    "chapter": "Chapter 3 - Idea 2: Special characters",
+    "kind": "EXPLAIN",
+    "title": "Why: special characters",
+    "diagram": null,
+    "check": "I know why special characters exist.",
+    "steps": [
+      {
+        "label": "STEP 17.1",
+        "type": "STEP",
+        "show": "Sometimes you need a new line in text",
+        "say": "కొన్నిసార్లు ఒకే print లోపల ఒక మాట తర్వాత ఇంకో మాటని కొత్త line లోకి తీసుకురావాల్సి వస్తుంది."
+      },
+      {
+        "label": "STEP 17.2",
+        "type": "STEP",
+        "show": "Or a gap, or a quote of the same kind",
+        "say": "లేదా పట్టికల్లా సమాచారం కనిపించడానికి మధ్యలో వెడల్పైన gap కావాలి, లేదా బయట వాడిన అదే రకం quote ని లోపల చూపించాల్సి రావచ్చు."
+      },
+      {
+        "label": "STEP 17.3",
+        "type": "STEP",
+        "show": "A backslash starts a special code",
+        "say": "అలాంటి ప్రత్యేక పనుల కోసం Python లో backslash అనే symbol ని ఉపయోగిస్తారు. Backslash కనిపించగానే Python దాన్ని ఒక special code గా చదువుతుంది."
+      }
+    ],
+    "lines": [
+      "కొన్నిసార్లు ఒకే print లోపల ఒక మాట తర్వాత ఇంకో మాటని కొత్త line లోకి తీసుకురావాల్సి వస్తుంది.",
+      "లేదా పట్టికల్లా సమాచారం కనిపించడానికి మధ్యలో వెడల్పైన gap కావాలి, లేదా బయట వాడిన అదే రకం quote ని లోపల చూపించాల్సి రావచ్చు.",
+      "అలాంటి ప్రత్యేక పనుల కోసం Python లో backslash అనే symbol ని ఉపయోగిస్తారు. Backslash కనిపించగానే Python దాన్ని ఒక special code గా చదువుతుంది."
+    ]
+  },
+  {
+    "id": "s18",
+    "sceneNo": 18,
+    "chapter": "Chapter 3 - Idea 2: Special characters",
+    "kind": "EXPLAIN",
+    "title": "Backslash n: a new line",
+    "diagram": null,
+    "check": "I know backslash n.",
+    "steps": [
+      {
+        "label": "STEP 18.1",
+        "type": "STEP",
+        "show": "\\n means a new line",
+        "say": "మొదటి special code backslash n. ఇక్కడ n అంటే new line అని గుర్తుంచుకోండి."
+      },
+      {
+        "label": "STEP 18.2",
+        "type": "STEP",
+        "show": "Example: \"Line one\\nLine two\"",
+        "say": "ఉదాహరణకి, quotes లోపల Line one రాసి, వెంటనే backslash n పెట్టి Line two అని రాస్తే, మధ్యలో ఎటువంటి Enter నొక్కకుండానే code రాస్తాం."
+      },
+      {
+        "label": "STEP 18.3",
+        "type": "STEP",
+        "show": "It prints on two lines",
+        "say": "దీన్ని run చేసినప్పుడు backslash n అనేది కనిపించదు, కానీ దాని బదులు Line one ఒక line లో మరియు Line two కొత్త line లో print అవుతాయి."
+      }
+    ],
+    "lines": [
+      "మొదటి special code backslash n. ఇక్కడ n అంటే new line అని గుర్తుంచుకోండి.",
+      "ఉదాహరణకి, quotes లోపల Line one రాసి, వెంటనే backslash n పెట్టి Line two అని రాస్తే, మధ్యలో ఎటువంటి Enter నొక్కకుండానే code రాస్తాం.",
+      "దీన్ని run చేసినప్పుడు backslash n అనేది కనిపించదు, కానీ దాని బదులు Line one ఒక line లో మరియు Line two కొత్త line లో print అవుతాయి."
+    ]
+  },
+  {
+    "id": "s19",
+    "sceneNo": 19,
+    "chapter": "Chapter 3 - Idea 2: Special characters",
+    "kind": "EXPLAIN",
+    "title": "Backslash t: a tab gap",
+    "diagram": null,
+    "check": "I know backslash t.",
+    "steps": [
+      {
+        "label": "STEP 19.1",
+        "type": "STEP",
+        "show": "\\t means a tab: a wide gap",
+        "say": "రెండో special code backslash t. ఇక్కడ t అంటే tab — అంటే keyboard లో Tab నొక్కినప్పుడు వచ్చే వెడల్పైన ఖాళీ చోటు."
+      },
+      {
+        "label": "STEP 19.2",
+        "type": "STEP",
+        "show": "Example: \"Name:\\tAsha\"",
+        "say": "ఉదాహరణకి, Name colon రాసి తర్వాత backslash t పెట్టి Asha అని రాస్తే, Name మరియు Asha మధ్యలో ఒక స్పష్టమైన gap వస్తుంది."
+      },
+      {
+        "label": "STEP 19.3",
+        "type": "STEP",
+        "show": "The gap size depends on your screen",
+        "say": "ఈ tab gap ఎంత వెడల్పుగా కనిపిస్తుందనేది మీ terminal లేదా screen setting ని బట్టి కొంచెం మారవచ్చు, సాధారణంగా నాలుగు లేదా ఎనిమిది spaces అంత ఉంటుంది."
+      }
+    ],
+    "lines": [
+      "రెండో special code backslash t. ఇక్కడ t అంటే tab — అంటే keyboard లో Tab నొక్కినప్పుడు వచ్చే వెడల్పైన ఖాళీ చోటు.",
+      "ఉదాహరణకి, Name colon రాసి తర్వాత backslash t పెట్టి Asha అని రాస్తే, Name మరియు Asha మధ్యలో ఒక స్పష్టమైన gap వస్తుంది.",
+      "ఈ tab gap ఎంత వెడల్పుగా కనిపిస్తుందనేది మీ terminal లేదా screen setting ని బట్టి కొంచెం మారవచ్చు, సాధారణంగా నాలుగు లేదా ఎనిమిది spaces అంత ఉంటుంది."
+    ]
+  },
+  {
+    "id": "s20",
+    "sceneNo": 20,
+    "chapter": "Chapter 3 - Idea 2: Special characters",
+    "kind": "EXPLAIN",
+    "title": "Backslash quote",
+    "diagram": null,
+    "check": "I know how to escape a quote.",
+    "steps": [
+      {
+        "label": "STEP 20.1",
+        "type": "STEP",
+        "show": "\\\" shows a double quote inside double quotes",
+        "say": "బయట double quotes ఉన్నప్పుడు లోపల కూడా double quote చూపించాలంటే, ఆ లోపలి quote కి సరిగ్గా ముందు ఒక backslash పెట్టండి."
+      },
+      {
+        "label": "STEP 20.2",
+        "type": "STEP",
+        "show": "\\' works for a single quote",
+        "say": "అలాగే బయట single quotes ఉండి లోపల కూడా single quote చూపించాలంటే, backslash తర్వాత single quote పెట్టొచ్చు."
+      },
+      {
+        "label": "STEP 20.3",
+        "type": "STEP",
+        "show": "The backslash is not printed",
+        "say": "దీన్ని escape చేయడం అంటారు — Python కి ఆ లోపలి quote text ముగింపు కాదని చెప్పడానికే ఈ backslash, కాబట్టి output లో backslash కనిపించదు."
+      }
+    ],
+    "lines": [
+      "బయట double quotes ఉన్నప్పుడు లోపల కూడా double quote చూపించాలంటే, ఆ లోపలి quote కి సరిగ్గా ముందు ఒక backslash పెట్టండి.",
+      "అలాగే బయట single quotes ఉండి లోపల కూడా single quote చూపించాలంటే, backslash తర్వాత single quote పెట్టొచ్చు.",
+      "దీన్ని escape చేయడం అంటారు — Python కి ఆ లోపలి quote text ముగింపు కాదని చెప్పడానికే ఈ backslash, కాబట్టి output లో backslash కనిపించదు."
+    ]
+  },
+  {
+    "id": "s21",
+    "sceneNo": 21,
+    "chapter": "Chapter 3 - Idea 2: Special characters",
+    "kind": "EXPLAIN",
+    "title": "Showing one backslash",
+    "diagram": null,
+    "check": "I know how to show a backslash.",
+    "steps": [
+      {
+        "label": "STEP 21.1",
+        "type": "STEP",
+        "show": "Two backslashes show one",
+        "say": "మరి అసలు output లోనే ఒక backslash symbol ని print చేయాలంటే ఏం చేయాలి? దాని కోసం మీరు రెండు backslashes వరుసగా రాయాలి."
+      },
+      {
+        "label": "STEP 21.2",
+        "type": "STEP",
+        "show": "Example: \"One backslash: \\\\\"",
+        "say": "ఉదాహరణకి, One backslash colon space రాసి ఆపై రెండు backslashes పెడితే output లో ఒకే ఒక backslash వస్తుంది."
+      },
+      {
+        "label": "STEP 21.3",
+        "type": "STEP",
+        "show": "The first starts a code, the second is the code",
+        "say": "ఎందుకంటే మొదటి backslash special code ని మొదలుపెడుతుంది, మరియు రెండో backslash అసలైన backslash character ని చూపించమని చెప్తుంది."
+      }
+    ],
+    "lines": [
+      "మరి అసలు output లోనే ఒక backslash symbol ని print చేయాలంటే ఏం చేయాలి? దాని కోసం మీరు రెండు backslashes వరుసగా రాయాలి.",
+      "ఉదాహరణకి, One backslash colon space రాసి ఆపై రెండు backslashes పెడితే output లో ఒకే ఒక backslash వస్తుంది.",
+      "ఎందుకంటే మొదటి backslash special code ని మొదలుపెడుతుంది, మరియు రెండో backslash అసలైన backslash character ని చూపించమని చెప్తుంది."
+    ]
+  },
+  {
+    "id": "s22",
+    "sceneNo": 22,
+    "chapter": "Chapter 3 - Idea 2: Special characters",
+    "kind": "EXPLAIN",
+    "title": "Try it: escapes.py",
+    "diagram": null,
+    "check": "I wrote escapes.py.",
+    "steps": [
+      {
+        "label": "STEP 22.1",
+        "type": "STEP",
+        "show": "print(\"Line one\\nLine two\")",
+        "say": "ఇప్పుడు escapes dot pie అనే file తయారు చేయండి. Line one లో quotes లోపల Line one, backslash n, Line two అని రాయండి."
+      },
+      {
+        "label": "STEP 22.2",
+        "type": "STEP",
+        "show": "print(\"Name:\\tAsha\")",
+        "say": "Line two లో Name colon, backslash t, Asha అని రాయండి."
+      },
+      {
+        "label": "STEP 22.3",
+        "type": "STEP",
+        "show": "print(\"One backslash: \\\\\")",
+        "say": "Line three లో One backslash colon తర్వాత రెండు backslashes పెట్టి, save చేసి file ని run చేయండి."
+      }
+    ],
+    "lines": [
+      "ఇప్పుడు escapes dot pie అనే file తయారు చేయండి. Line one లో quotes లోపల Line one, backslash n, Line two అని రాయండి.",
+      "Line two లో Name colon, backslash t, Asha అని రాయండి.",
+      "Line three లో One backslash colon తర్వాత రెండు backslashes పెట్టి, save చేసి file ని run చేయండి."
+    ]
+  },
+  {
+    "id": "s23",
+    "sceneNo": 23,
+    "chapter": "Chapter 3 - Idea 2: Special characters",
+    "kind": "EXPLAIN",
+    "title": "Trace: Line one, new line, Line two",
+    "diagram": null,
+    "check": "I can trace backslash n.",
+    "steps": [
+      {
+        "label": "STEP 23.1",
+        "type": "STEP",
+        "show": "Python reads: Line one",
+        "say": "మొదటి line ఎలా నడుస్తుందో step by step trace చేద్దాం. Python left నుండి చదువుతూ మొదట Line one అనే text ని చూసి దాన్ని print చేస్తుంది."
+      },
+      {
+        "label": "STEP 23.2",
+        "type": "STEP",
+        "show": "At backslash n it starts a new line",
+        "say": "తర్వాత దానికి backslash n కనిపిస్తుంది. వెంటనే Python అక్కడే ఆగి, cursor ని కింద ఉన్న కొత్త line లోకి దించుతుంది."
+      },
+      {
+        "label": "STEP 23.3",
+        "type": "STEP",
+        "show": "Then it prints: Line two",
+        "say": "చివరగా మిగిలిన Line two అనే text ని చదివి, ఆ కొత్త line లో print చేస్తుంది. ఇలా ఒకే print రెండు lines ఇచ్చింది."
+      }
+    ],
+    "lines": [
+      "మొదటి line ఎలా నడుస్తుందో step by step trace చేద్దాం. Python left నుండి చదువుతూ మొదట Line one అనే text ని చూసి దాన్ని print చేస్తుంది.",
+      "తర్వాత దానికి backslash n కనిపిస్తుంది. వెంటనే Python అక్కడే ఆగి, cursor ని కింద ఉన్న కొత్త line లోకి దించుతుంది.",
+      "చివరగా మిగిలిన Line two అనే text ని చదివి, ఆ కొత్త line లో print చేస్తుంది. ఇలా ఒకే print రెండు lines ఇచ్చింది."
+    ]
+  },
+  {
+    "id": "s24",
+    "sceneNo": 24,
+    "chapter": "Chapter 3 - Idea 2: Special characters",
+    "kind": "EXPLAIN",
+    "title": "Read the output of escapes.py",
+    "diagram": null,
+    "check": "I can read the output of escapes.py.",
+    "steps": [
+      {
+        "label": "STEP 24.1",
+        "type": "STEP",
+        "show": "Line one and Line two on two lines",
+        "say": "మొదటి print statement మనకు Line one మరియు Line two ని రెండు వేర్వేరు lines లో చూపించింది."
+      },
+      {
+        "label": "STEP 24.2",
+        "type": "STEP",
+        "show": "Name, a gap, then Asha",
+        "say": "రెండో print statement Name colon తర్వాత ఒక వెడల్పైన tab gap ఇచ్చి Asha అని చూపిస్తుంది."
+      },
+      {
+        "label": "STEP 24.3",
+        "type": "STEP",
+        "show": "One backslash: \\",
+        "say": "మూడో print statement లో మనం రెండు backslashes రాసినా, output లో మాత్రం ఒకే ఒక backslash చక్కగా కనిపిస్తుంది."
+      }
+    ],
+    "lines": [
+      "మొదటి print statement మనకు Line one మరియు Line two ని రెండు వేర్వేరు lines లో చూపించింది.",
+      "రెండో print statement Name colon తర్వాత ఒక వెడల్పైన tab gap ఇచ్చి Asha అని చూపిస్తుంది.",
+      "మూడో print statement లో మనం రెండు backslashes రాసినా, output లో మాత్రం ఒకే ఒక backslash చక్కగా కనిపిస్తుంది."
+    ]
+  },
+  {
+    "id": "s25",
+    "sceneNo": 25,
+    "chapter": "Chapter 3 - Idea 2: Special characters",
+    "kind": "MISTAKE",
+    "title": "Trap 1: a Windows path",
+    "diagram": null,
+    "check": "I know the Windows path trap.",
+    "steps": [
+      {
+        "label": "STEP 25.1",
+        "type": "STEP",
+        "show": "A Windows path has backslashes",
+        "say": "ఇక్కడ Windows వాడే వాళ్లందరూ ఎదుర్కొనే ఒక పెద్ద trap గురించి తెలుసుకుందాం. Windows లో folder paths మధ్యలో backslashes ఉంటాయి, ఉదాహరణకి C colon backslash new."
+      },
+      {
+        "label": "STEP 25.2",
+        "type": "STEP",
+        "show": "print(\"C:\\new\") prints C: then ew",
+        "say": "మీరు దాన్ని అలాగే quotes లో పెట్టి print చేస్తే, Python ఆ backslash n ని new line code గా అనుకుంటుంది. అందుకే C colon తర్వాత కొత్త line లో e w అని print అవుతుంది."
+      },
+      {
+        "label": "STEP 25.3",
+        "type": "STEP",
+        "show": "No error, but the output is wrong",
+        "say": "ఇక్కడ ఎటువంటి red error రాదు కాబట్టి తొందరలో కనిపెట్టడం కష్టం, కానీ వచ్చే output మాత్రం పూర్తిగా తప్పుగా ఉంటుంది."
+      }
+    ],
+    "lines": [
+      "ఇక్కడ Windows వాడే వాళ్లందరూ ఎదుర్కొనే ఒక పెద్ద trap గురించి తెలుసుకుందాం. Windows లో folder paths మధ్యలో backslashes ఉంటాయి, ఉదాహరణకి C colon backslash new.",
+      "మీరు దాన్ని అలాగే quotes లో పెట్టి print చేస్తే, Python ఆ backslash n ని new line code గా అనుకుంటుంది. అందుకే C colon తర్వాత కొత్త line లో e w అని print అవుతుంది.",
+      "ఇక్కడ ఎటువంటి red error రాదు కాబట్టి తొందరలో కనిపెట్టడం కష్టం, కానీ వచ్చే output మాత్రం పూర్తిగా తప్పుగా ఉంటుంది."
+    ]
+  },
+  {
+    "id": "s26",
+    "sceneNo": 26,
+    "chapter": "Chapter 3 - Idea 2: Special characters",
+    "kind": "EXPLAIN",
+    "title": "Fix 1: two backslashes or r",
+    "diagram": null,
+    "check": "I know two fixes for backslashes.",
+    "steps": [
+      {
+        "label": "STEP 26.1",
+        "type": "STEP",
+        "show": "Two backslashes: \"C:\\\\new\"",
+        "say": "ఈ trap నుండి తప్పించుకోవడానికి మొదటి దారి: path లో ఉన్న ప్రతి backslash స్థానంలో రెండు backslashes వాడండి."
+      },
+      {
+        "label": "STEP 26.2",
+        "type": "STEP",
+        "show": "Or put r before the quotes: r\"C:\\new\"",
+        "say": "రెండో సులువైన దారి: quotes కి సరిగ్గా ముందు small r అనే letter పెట్టండి. ఇక్కడ r అంటే raw string — లోపల ఉన్న backslashes ని special codes లా చూడవద్దు అని Python కి చెప్తుంది."
+      },
+      {
+        "label": "STEP 26.3",
+        "type": "STEP",
+        "show": "Both show C:\\new",
+        "say": "ఈ రెండు పద్ధతులలో ఏది వాడినా output లో సరిగ్గా C colon backslash new అని వస్తుంది."
+      }
+    ],
+    "lines": [
+      "ఈ trap నుండి తప్పించుకోవడానికి మొదటి దారి: path లో ఉన్న ప్రతి backslash స్థానంలో రెండు backslashes వాడండి.",
+      "రెండో సులువైన దారి: quotes కి సరిగ్గా ముందు small r అనే letter పెట్టండి. ఇక్కడ r అంటే raw string — లోపల ఉన్న backslashes ని special codes లా చూడవద్దు అని Python కి చెప్తుంది.",
+      "ఈ రెండు పద్ధతులలో ఏది వాడినా output లో సరిగ్గా C colon backslash new అని వస్తుంది."
+    ]
+  },
+  {
+    "id": "s27",
+    "sceneNo": 27,
+    "chapter": "Chapter 3 - Idea 2: Special characters",
+    "kind": "MISTAKE",
+    "title": "Trap 2: a path with Users",
+    "diagram": null,
+    "check": "I can fix the Users path error.",
+    "steps": [
+      {
+        "label": "STEP 27.1",
+        "type": "STEP",
+        "show": "print(\"C:\\Users\") gives an error",
+        "say": "ఇంకో ముఖ్యమైన trap చూడండి. మీరు C colon backslash Users అని print చేయడానికి ప్రయత్నిస్తే వెంటనే ఒక error వస్తుంది."
+      },
+      {
+        "label": "STEP 27.2",
+        "type": "STEP",
+        "show": "Last line: SyntaxError about a unicode escape",
+        "say": "ఎందుకంటే backslash తర్వాత capital U కనిపించగానే Python దాన్ని unicode escape code అనుకుంటుంది. చివరి line లో SyntaxError: unicodeescape codec can't decode bytes అని వస్తుంది."
+      },
+      {
+        "label": "STEP 27.3",
+        "type": "STEP",
+        "show": "Fix: r\"C:\\Users\" or \"C:\\\\Users\"",
+        "say": "దీనికి fix చాలా సులువు: quotes ముందు r పెట్టి raw string గా రాయండి, లేదా రెండు backslashes వాడండి. ఈ రెండూ ఈ error ని పూర్తిగా తొలగిస్తాయి."
+      }
+    ],
+    "lines": [
+      "ఇంకో ముఖ్యమైన trap చూడండి. మీరు C colon backslash Users అని print చేయడానికి ప్రయత్నిస్తే వెంటనే ఒక error వస్తుంది.",
+      "ఎందుకంటే backslash తర్వాత capital U కనిపించగానే Python దాన్ని unicode escape code అనుకుంటుంది. చివరి line లో SyntaxError: unicodeescape codec can't decode bytes అని వస్తుంది.",
+      "దీనికి fix చాలా సులువు: quotes ముందు r పెట్టి raw string గా రాయండి, లేదా రెండు backslashes వాడండి. ఈ రెండూ ఈ error ని పూర్తిగా తొలగిస్తాయి."
+    ]
+  },
+  {
+    "id": "s28",
+    "sceneNo": 28,
+    "chapter": "Chapter 3 - Idea 2: Special characters",
+    "kind": "TRY IT",
+    "title": "Try it: backslash n",
+    "diagram": null,
+    "check": "",
+    "steps": [
+      {
+        "label": "QUESTION 28.1",
+        "type": "QUESTION",
+        "show": "What does backslash n do?",
+        "say": "ఇప్పుడు మీరు try చేయండి. ఇక్కడ pause చేసి చెప్పండి. ఒక string లోపల backslash n పెడితే అది ఏం చేస్తుంది?"
+      },
+      {
+        "label": "ANSWER 28.2",
+        "type": "ANSWER",
+        "show": "It starts a new line.",
+        "say": "సమాధానం: అది అక్కడ నుండి ఒక కొత్త line ని మొదలుపెడుతుంది, తర్వాత వచ్చే text కింద line లో print అవుతుంది."
+      }
+    ],
+    "lines": [
+      "ఇప్పుడు మీరు try చేయండి. ఇక్కడ pause చేసి చెప్పండి. ఒక string లోపల backslash n పెడితే అది ఏం చేస్తుంది?",
+      "సమాధానం: అది అక్కడ నుండి ఒక కొత్త line ని మొదలుపెడుతుంది, తర్వాత వచ్చే text కింద line లో print అవుతుంది."
+    ]
+  },
+  {
+    "id": "s29",
+    "sceneNo": 29,
+    "chapter": "Chapter 3 - Idea 2: Special characters",
+    "kind": "TRY IT",
+    "title": "Try it: one backslash",
+    "diagram": null,
+    "check": "",
+    "steps": [
+      {
+        "label": "QUESTION 29.1",
+        "type": "QUESTION",
+        "show": "How do you show one backslash?",
+        "say": "Next question. ఇక్కడ pause చేసి చెప్పండి. Output లో ఒకే ఒక backslash symbol ని చూపించాలంటే string లో ఏం type చేయాలి?"
+      },
+      {
+        "label": "ANSWER 29.2",
+        "type": "ANSWER",
+        "show": "Type two backslashes.",
+        "say": "సమాధానం: రెండు backslashes వరుసగా type చేయాలి, లేదా Windows path అయితే quotes ముందు r పెట్టాలి."
+      }
+    ],
+    "lines": [
+      "Next question. ఇక్కడ pause చేసి చెప్పండి. Output లో ఒకే ఒక backslash symbol ని చూపించాలంటే string లో ఏం type చేయాలి?",
+      "సమాధానం: రెండు backslashes వరుసగా type చేయాలి, లేదా Windows path అయితే quotes ముందు r పెట్టాలి."
+    ]
+  },
+  {
+    "id": "s30",
+    "sceneNo": 30,
+    "chapter": "Chapter 3 - Idea 2: Special characters",
+    "kind": "RECAP",
+    "title": "Recap: special characters",
+    "diagram": null,
+    "check": "I can explain backslash codes.",
+    "steps": [
+      {
+        "label": "STEP 30.1",
+        "type": "STEP",
+        "show": "Backslash codes: \\n, \\t, \\\\",
+        "say": "Recap: Backslash n కొత్త line ఇస్తుంది, backslash t ఒక tab gap ఇస్తుంది, మరియు రెండు backslashes ఒక backslash చూపిస్తాయి. Windows paths కోసం r prefix లేదా రెండు backslashes వాడండి."
+      }
+    ],
+    "lines": [
+      "Recap: Backslash n కొత్త line ఇస్తుంది, backslash t ఒక tab gap ఇస్తుంది, మరియు రెండు backslashes ఒక backslash చూపిస్తాయి. Windows paths కోసం r prefix లేదా రెండు backslashes వాడండి."
+    ]
+  },
+  {
+    "id": "s31",
+    "sceneNo": 31,
+    "chapter": "Chapter 4 - Idea 3: Many lines and many items",
+    "kind": "EXPLAIN",
+    "title": "Many lines with triple quotes",
+    "diagram": null,
+    "check": "I know triple quotes.",
+    "steps": [
+      {
+        "label": "STEP 31.1",
+        "type": "STEP",
+        "show": "Three quotes at both ends",
+        "say": "ప్రతిసారి backslash n రాయకుండా చాలా lines ని ఒకేసారి రాయాలంటే triple quotes వాడొచ్చు — అంటే మొదట మరియు చివర వరుసగా మూడు quotation marks పెట్టడం."
+      },
+      {
+        "label": "STEP 31.2",
+        "type": "STEP",
+        "show": "Lines inside are kept as typed",
+        "say": "ఈ triple quotes మధ్యలో మీరు Enter నొక్కి ఎన్ని lines లో రాస్తే, Python ఆ line breaks అన్నిటినీ అచ్చం అలాగే భద్రంగా ఉంచుతుంది."
+      },
+      {
+        "label": "STEP 31.3",
+        "type": "STEP",
+        "show": "Close with three quotes",
+        "say": "చివరగా మళ్లీ మూడు quotation marks తో దాన్ని close చేయాలి, అప్పుడే string ముగిసినట్టు Python కి తెలుస్తుంది."
+      }
+    ],
+    "lines": [
+      "ప్రతిసారి backslash n రాయకుండా చాలా lines ని ఒకేసారి రాయాలంటే triple quotes వాడొచ్చు — అంటే మొదట మరియు చివర వరుసగా మూడు quotation marks పెట్టడం.",
+      "ఈ triple quotes మధ్యలో మీరు Enter నొక్కి ఎన్ని lines లో రాస్తే, Python ఆ line breaks అన్నిటినీ అచ్చం అలాగే భద్రంగా ఉంచుతుంది.",
+      "చివరగా మళ్లీ మూడు quotation marks తో దాన్ని close చేయాలి, అప్పుడే string ముగిసినట్టు Python కి తెలుస్తుంది."
+    ]
+  },
+  {
+    "id": "s32",
+    "sceneNo": 32,
+    "chapter": "Chapter 4 - Idea 3: Many lines and many items",
+    "kind": "EXPLAIN",
+    "title": "Try it: triple_quotes.py",
+    "diagram": null,
+    "check": "I wrote triple_quotes.py.",
+    "steps": [
+      {
+        "label": "STEP 32.1",
+        "type": "STEP",
+        "show": "print(\"\"\"Line one",
+        "say": "ఇప్పుడు triple underscore quotes dot pie అనే file చేయండి. Line one లో print, round bracket, మూడు double quotes పెట్టి Line one అని రాసి Enter నొక్కండి."
+      },
+      {
+        "label": "STEP 32.2",
+        "type": "STEP",
+        "show": "Line two",
+        "say": "రెండో line లో నేరుగా Line two అని type చేసి మళ్లీ Enter నొక్కండి."
+      },
+      {
+        "label": "STEP 32.3",
+        "type": "STEP",
+        "show": "Line three\"\"\")",
+        "say": "మూడో line లో Line three అని రాసి, వెంటనే మూడు double quotes మరియు closing round bracket పెట్టండి. Save చేసి run చేస్తే మూడు lines అలాగే వస్తాయి."
+      }
+    ],
+    "lines": [
+      "ఇప్పుడు triple underscore quotes dot pie అనే file చేయండి. Line one లో print, round bracket, మూడు double quotes పెట్టి Line one అని రాసి Enter నొక్కండి.",
+      "రెండో line లో నేరుగా Line two అని type చేసి మళ్లీ Enter నొక్కండి.",
+      "మూడో line లో Line three అని రాసి, వెంటనే మూడు double quotes మరియు closing round bracket పెట్టండి. Save చేసి run చేస్తే మూడు lines అలాగే వస్తాయి."
+    ]
+  },
+  {
+    "id": "s33",
+    "sceneNo": 33,
+    "chapter": "Chapter 4 - Idea 3: Many lines and many items",
+    "kind": "EXPLAIN",
+    "title": "Print with commas",
+    "diagram": null,
+    "check": "I know print with commas.",
+    "steps": [
+      {
+        "label": "STEP 33.1",
+        "type": "STEP",
+        "show": "print can show several texts",
+        "say": "ఒక్క print function లోపల కేవలం ఒకే string కాకుండా, ఒకేసారి అనేక వేర్వేరు strings లేదా items ని కూడా ఇవ్వవచ్చు."
+      },
+      {
+        "label": "STEP 33.2",
+        "type": "STEP",
+        "show": "Separate them with commas",
+        "say": "ఆ వేర్వేరు strings మధ్యలో మనం commas పెట్టి Python కి అవి వేర్వేరు items అని చెప్తాం."
+      },
+      {
+        "label": "STEP 33.3",
+        "type": "STEP",
+        "show": "Python puts a space between them",
+        "say": "మీరు comma పెట్టిన ప్రతి చోటా, output చూపించేటప్పుడు Python తనంతట తానుగా వాటి మధ్య ఒక space జత చేస్తుంది."
+      }
+    ],
+    "lines": [
+      "ఒక్క print function లోపల కేవలం ఒకే string కాకుండా, ఒకేసారి అనేక వేర్వేరు strings లేదా items ని కూడా ఇవ్వవచ్చు.",
+      "ఆ వేర్వేరు strings మధ్యలో మనం commas పెట్టి Python కి అవి వేర్వేరు items అని చెప్తాం.",
+      "మీరు comma పెట్టిన ప్రతి చోటా, output చూపించేటప్పుడు Python తనంతట తానుగా వాటి మధ్య ఒక space జత చేస్తుంది."
+    ]
+  },
+  {
+    "id": "s34",
+    "sceneNo": 34,
+    "chapter": "Chapter 4 - Idea 3: Many lines and many items",
+    "kind": "EXPLAIN",
+    "title": "Try it: commas.py",
+    "diagram": null,
+    "check": "I wrote commas.py.",
+    "steps": [
+      {
+        "label": "STEP 34.1",
+        "type": "STEP",
+        "show": "print(\"Hello\", \"world\")",
+        "say": "ఇప్పుడు commas dot pie అనే కొత్త file తయారు చేయండి. Line one లో Hello ఒక string గా, తర్వాత comma ఇచ్చి world ఇంకో string గా రాయండి."
+      },
+      {
+        "label": "STEP 34.2",
+        "type": "STEP",
+        "show": "print(\"Hello, world\")",
+        "say": "Line two లో మొత్తాన్ని ఒకే string లోపల పెట్టి, quotes లోపలే comma ఉంచి Hello comma world అని రాయండి."
+      },
+      {
+        "label": "STEP 34.3",
+        "type": "STEP",
+        "show": "print(\"Python\", \"is\", \"fun\")",
+        "say": "Line three లో Python, is, fun అనే three వేర్వేరు strings ని commas తో వేరు చేసి రాసి, save చేసి run చేయండి."
+      }
+    ],
+    "lines": [
+      "ఇప్పుడు commas dot pie అనే కొత్త file తయారు చేయండి. Line one లో Hello ఒక string గా, తర్వాత comma ఇచ్చి world ఇంకో string గా రాయండి.",
+      "Line two లో మొత్తాన్ని ఒకే string లోపల పెట్టి, quotes లోపలే comma ఉంచి Hello comma world అని రాయండి.",
+      "Line three లో Python, is, fun అనే three వేర్వేరు strings ని commas తో వేరు చేసి రాసి, save చేసి run చేయండి."
+    ]
+  },
+  {
+    "id": "s35",
+    "sceneNo": 35,
+    "chapter": "Chapter 4 - Idea 3: Many lines and many items",
+    "kind": "EXPLAIN",
+    "title": "Comma inside or outside?",
+    "diagram": null,
+    "check": "I can tell the two commas apart.",
+    "steps": [
+      {
+        "label": "STEP 35.1",
+        "type": "STEP",
+        "show": "Inside the quotes, a comma is just text",
+        "say": "రెండు commas మధ్య తేడాను జాగ్రత్తగా గమనించండి. Quotation marks లోపల రాసిన comma ఒక సాధారణ text అక్షరం మాత్రమే, అది output లో అలాగే కనిపిస్తుంది."
+      },
+      {
+        "label": "STEP 35.2",
+        "type": "STEP",
+        "show": "Outside, a comma separates items",
+        "say": "కానీ quotation marks బయట పెట్టిన comma items ని విడదీసే separator లా పనిచేస్తుంది — ఆ comma output లో కనిపించదు."
+      },
+      {
+        "label": "STEP 35.3",
+        "type": "STEP",
+        "show": "Output: Hello world, then Hello, world",
+        "say": "అందుకే మొదటి line లో comma లేకుండా Hello world అని వస్తుంది, రెండో line లో మాత్రం comma తో సహా Hello comma world అని print అవుతుంది."
+      }
+    ],
+    "lines": [
+      "రెండు commas మధ్య తేడాను జాగ్రత్తగా గమనించండి. Quotation marks లోపల రాసిన comma ఒక సాధారణ text అక్షరం మాత్రమే, అది output లో అలాగే కనిపిస్తుంది.",
+      "కానీ quotation marks బయట పెట్టిన comma items ని విడదీసే separator లా పనిచేస్తుంది — ఆ comma output లో కనిపించదు.",
+      "అందుకే మొదటి line లో comma లేకుండా Hello world అని వస్తుంది, రెండో line లో మాత్రం comma తో సహా Hello comma world అని print అవుతుంది."
+    ]
+  },
+  {
+    "id": "s36",
+    "sceneNo": 36,
+    "chapter": "Chapter 4 - Idea 3: Many lines and many items",
+    "kind": "TRY IT",
+    "title": "Try it: predict commas",
+    "diagram": null,
+    "check": "",
+    "steps": [
+      {
+        "label": "QUESTION 36.1",
+        "type": "QUESTION",
+        "show": "What does print('A', 'B') show?",
+        "say": "ఇప్పుడు మీరు try చేయండి. ఇక్కడ pause చేసి చెప్పండి. print brackets లో single quotes లో A, comma, single quotes లో B అని రాస్తే output ఏం వస్తుంది?"
+      },
+      {
+        "label": "ANSWER 36.2",
+        "type": "ANSWER",
+        "show": "A B",
+        "say": "సమాధానం: A, మధ్యలో ఒక space, తర్వాత B అని వస్తుంది. Quotes బయట ఉన్న comma print కాదు, దాని బదులు ఒక space వస్తుంది."
+      }
+    ],
+    "lines": [
+      "ఇప్పుడు మీరు try చేయండి. ఇక్కడ pause చేసి చెప్పండి. print brackets లో single quotes లో A, comma, single quotes లో B అని రాస్తే output ఏం వస్తుంది?",
+      "సమాధానం: A, మధ్యలో ఒక space, తర్వాత B అని వస్తుంది. Quotes బయట ఉన్న comma print కాదు, దాని బదులు ఒక space వస్తుంది."
+    ]
+  },
+  {
+    "id": "s37",
+    "sceneNo": 37,
+    "chapter": "Chapter 4 - Idea 3: Many lines and many items",
+    "kind": "TRY IT",
+    "title": "Try it: three lines",
+    "diagram": null,
+    "check": "",
+    "steps": [
+      {
+        "label": "QUESTION 37.1",
+        "type": "QUESTION",
+        "show": "How can one print show three lines?",
+        "say": "Next question. ఇక్కడ pause చేసి చెప్పండి. కేవలం ఒకే ఒక్క print statement వాడి three lines ని ఎలా print చేయవచ్చు?"
+      },
+      {
+        "label": "ANSWER 37.2",
+        "type": "ANSWER",
+        "show": "Use backslash n, or triple quotes.",
+        "say": "సమాధానం: రెండు పద్ధతులు ఉన్నాయి — lines మధ్యలో backslash n వాడొచ్చు, లేదా మొదట చివర triple quotes పెట్టి మూడు lines లో రాయొచ్చు."
+      }
+    ],
+    "lines": [
+      "Next question. ఇక్కడ pause చేసి చెప్పండి. కేవలం ఒకే ఒక్క print statement వాడి three lines ని ఎలా print చేయవచ్చు?",
+      "సమాధానం: రెండు పద్ధతులు ఉన్నాయి — lines మధ్యలో backslash n వాడొచ్చు, లేదా మొదట చివర triple quotes పెట్టి మూడు lines లో రాయొచ్చు."
+    ]
+  },
+  {
+    "id": "s38",
+    "sceneNo": 38,
+    "chapter": "Chapter 4 - Idea 3: Many lines and many items",
+    "kind": "RECAP",
+    "title": "Recap: many lines, many items",
+    "diagram": null,
+    "check": "I can explain triple quotes and commas.",
+    "steps": [
+      {
+        "label": "STEP 38.1",
+        "type": "STEP",
+        "show": "Triple quotes; commas",
+        "say": "Recap: చాలా lines కోసం triple quotes వాడతాం, మరియు ఒకే print లో చాలా items చూపించడానికి బయట commas పెడితే Python వాటి మధ్య space ఇస్తుంది."
+      }
+    ],
+    "lines": [
+      "Recap: చాలా lines కోసం triple quotes వాడతాం, మరియు ఒకే print లో చాలా items చూపించడానికి బయట commas పెడితే Python వాటి మధ్య space ఇస్తుంది."
+    ]
+  },
+  {
+    "id": "s39",
+    "sceneNo": 39,
+    "chapter": "Chapter 5 - Go deeper: sep and end",
+    "kind": "EXPLAIN",
+    "title": "Go deeper: sep",
+    "diagram": null,
+    "check": "I know sep.",
+    "steps": [
+      {
+        "label": "STEP 39.1",
+        "type": "STEP",
+        "show": "sep changes what goes between items",
+        "say": "ఇప్పుడు print లో ఇంకో రెండు ఉపయోగకరమైన extras చూద్దాం. మొదటిది sep — అంటే separator. Comma పెట్టినప్పుడు వచ్చే default space బదులు items మధ్య వేరే ఏదైనా పెట్టడానికి sep వాడతాం."
+      },
+      {
+        "label": "STEP 39.2",
+        "type": "STEP",
+        "show": "print(\"A\", \"B\", \"C\", sep=\"-\")",
+        "say": "ఉదాహరణకి, print లో A, B, C అని ఇచ్చి, చివర comma తర్వాత sep equals double quotes లో hyphen ఇస్తే, items మధ్య hyphen పెట్టమని Python కి చెప్తున్నాం."
+      },
+      {
+        "label": "STEP 39.3",
+        "type": "STEP",
+        "show": "Output: A-B-C",
+        "say": "దీన్ని run చేసినప్పుడు output లో A hyphen B hyphen C అని వస్తుంది. Dates లేదా phone numbers format చేయడానికి ఇది చాలా బాగా ఉపయోగపడుతుంది."
+      }
+    ],
+    "lines": [
+      "ఇప్పుడు print లో ఇంకో రెండు ఉపయోగకరమైన extras చూద్దాం. మొదటిది sep — అంటే separator. Comma పెట్టినప్పుడు వచ్చే default space బదులు items మధ్య వేరే ఏదైనా పెట్టడానికి sep వాడతాం.",
+      "ఉదాహరణకి, print లో A, B, C అని ఇచ్చి, చివర comma తర్వాత sep equals double quotes లో hyphen ఇస్తే, items మధ్య hyphen పెట్టమని Python కి చెప్తున్నాం.",
+      "దీన్ని run చేసినప్పుడు output లో A hyphen B hyphen C అని వస్తుంది. Dates లేదా phone numbers format చేయడానికి ఇది చాలా బాగా ఉపయోగపడుతుంది."
+    ]
+  },
+  {
+    "id": "s40",
+    "sceneNo": 40,
+    "chapter": "Chapter 5 - Go deeper: sep and end",
+    "kind": "EXPLAIN",
+    "title": "Go deeper: end",
+    "diagram": null,
+    "check": "I know end.",
+    "steps": [
+      {
+        "label": "STEP 40.1",
+        "type": "STEP",
+        "show": "end changes what print writes at the end",
+        "say": "రెండో extra పేరు end. సాధారణంగా ప్రతి print పూర్తయిన తర్వాత Python కొత్త line లోకి వెళ్తుంది. ఆ చివరిలో ఏం రాయాలో మార్చడానికి end వాడతాం."
+      },
+      {
+        "label": "STEP 40.2",
+        "type": "STEP",
+        "show": "print(\"Loading\", end=\"...\")",
+        "say": "ఉదాహరణకి, print లో Loading అని రాసి comma తర్వాత end equals quotes లో మూడు చుక్కలు ఇస్తే, Python కొత్త line లోకి వెళ్లకుండా ఆ మూడు చుక్కలు పెట్టి అక్కడే ఆగుతుంది."
+      },
+      {
+        "label": "STEP 40.3",
+        "type": "STEP",
+        "show": "The next print continues on the same line",
+        "say": "దాని వల్ల తర్వాతి print లో done అని రాస్తే, అది కొత్త line లో కాకుండా అదే line లో కొనసాగి Loading dot dot dot done అని కలిసి వస్తుంది."
+      }
+    ],
+    "lines": [
+      "రెండో extra పేరు end. సాధారణంగా ప్రతి print పూర్తయిన తర్వాత Python కొత్త line లోకి వెళ్తుంది. ఆ చివరిలో ఏం రాయాలో మార్చడానికి end వాడతాం.",
+      "ఉదాహరణకి, print లో Loading అని రాసి comma తర్వాత end equals quotes లో మూడు చుక్కలు ఇస్తే, Python కొత్త line లోకి వెళ్లకుండా ఆ మూడు చుక్కలు పెట్టి అక్కడే ఆగుతుంది.",
+      "దాని వల్ల తర్వాతి print లో done అని రాస్తే, అది కొత్త line లో కాకుండా అదే line లో కొనసాగి Loading dot dot dot done అని కలిసి వస్తుంది."
+    ]
+  },
+  {
+    "id": "s41",
+    "sceneNo": 41,
+    "chapter": "Chapter 5 - Go deeper: sep and end",
+    "kind": "EXPLAIN",
+    "title": "Try it: sep_end.py",
+    "diagram": null,
+    "check": "I wrote sep_end.py.",
+    "steps": [
+      {
+        "label": "STEP 41.1",
+        "type": "STEP",
+        "show": "Line 1: print(\"A\", \"B\", \"C\", sep=\"-\")",
+        "say": "ఇప్పుడు sep underscore end dot pie అనే file చేయండి. Line one లో A, B, C మరియు sep equals hyphen రాయండి."
+      },
+      {
+        "label": "STEP 41.2",
+        "type": "STEP",
+        "show": "Line 2: print(\"Loading\", end=\"...\")",
+        "say": "Line two లో Loading మరియు end equals three dots రాయండి."
+      },
+      {
+        "label": "STEP 41.3",
+        "type": "STEP",
+        "show": "Line 3: print(\"done\")",
+        "say": "Line three లో కేవలం print done అని రాసి save చేసి run చేయండి. Output లో మొదటి line A-B-C, రెండో line Loading...done అని వస్తుంది."
+      }
+    ],
+    "lines": [
+      "ఇప్పుడు sep underscore end dot pie అనే file చేయండి. Line one లో A, B, C మరియు sep equals hyphen రాయండి.",
+      "Line two లో Loading మరియు end equals three dots రాయండి.",
+      "Line three లో కేవలం print done అని రాసి save చేసి run చేయండి. Output లో మొదటి line A-B-C, రెండో line Loading...done అని వస్తుంది."
+    ]
+  },
+  {
+    "id": "s42",
+    "sceneNo": 42,
+    "chapter": "Chapter 5 - Go deeper: sep and end",
+    "kind": "TRY IT",
+    "title": "Try it: sep",
+    "diagram": null,
+    "check": "",
+    "steps": [
+      {
+        "label": "QUESTION 42.1",
+        "type": "QUESTION",
+        "show": "Show A-B-C with one print and sep.",
+        "say": "ఇప్పుడు మీరు try చేయండి. ఇక్కడ pause చేసి చెప్పండి. కేవలం ఒకే print మరియు sep ఉపయోగించి A hyphen B hyphen C ని print చేసే code ఏంటి?"
+      },
+      {
+        "label": "ANSWER 42.2",
+        "type": "ANSWER",
+        "show": "print(\"A\", \"B\", \"C\", sep=\"-\")",
+        "say": "సమాధానం: print brackets లో A, B, C ని strings గా ఇచ్చి, చివర comma తర్వాత sep equals hyphen అని quotes లో ఇవ్వాలి."
+      }
+    ],
+    "lines": [
+      "ఇప్పుడు మీరు try చేయండి. ఇక్కడ pause చేసి చెప్పండి. కేవలం ఒకే print మరియు sep ఉపయోగించి A hyphen B hyphen C ని print చేసే code ఏంటి?",
+      "సమాధానం: print brackets లో A, B, C ని strings గా ఇచ్చి, చివర comma తర్వాత sep equals hyphen అని quotes లో ఇవ్వాలి."
+    ]
+  },
+  {
+    "id": "s43",
+    "sceneNo": 43,
+    "chapter": "Chapter 5 - Go deeper: sep and end",
+    "kind": "RECAP",
+    "title": "Recap: sep and end",
+    "diagram": null,
+    "check": "I can explain sep and end.",
+    "steps": [
+      {
+        "label": "STEP 43.1",
+        "type": "STEP",
+        "show": "sep: between items. end: at the end.",
+        "say": "Recap: sep అనేది items మధ్య ఏ symbol రావాలో నిర్ణయిస్తుంది, మరియు end అనేది ఆ print పూర్తయ్యాక చివరిలో ఏం రావాలో మారుస్తుంది."
+      }
+    ],
+    "lines": [
+      "Recap: sep అనేది items మధ్య ఏ symbol రావాలో నిర్ణయిస్తుంది, మరియు end అనేది ఆ print పూర్తయ్యాక చివరిలో ఏం రావాలో మారుస్తుంది."
+    ]
+  },
+  {
+    "id": "s44",
+    "sceneNo": 44,
+    "chapter": "Chapter 6 - Mistakes and finish",
+    "kind": "MISTAKE",
+    "title": "Mistake 1: different quotes",
+    "diagram": null,
+    "check": "I can fix mismatched quotes.",
+    "steps": [
+      {
+        "label": "STEP 44.1",
+        "type": "STEP",
+        "show": "Code: print(\"Hello')",
+        "say": "Mistake one చూడండి: ఒక string ని double quote తో మొదలుపెట్టి, చివర పొరపాటున single quote తో close చేశారు."
+      },
+      {
+        "label": "STEP 44.2",
+        "type": "STEP",
+        "show": "Last line: SyntaxError: unterminated string literal",
+        "say": "దీన్ని run చేస్తే చివరి line లో SyntaxError: unterminated string literal అని వస్తుంది. Double quote కి జత దొరకలేదని దాని అర్థం."
+      },
+      {
+        "label": "STEP 44.3",
+        "type": "STEP",
+        "show": "Fix: use a matching pair",
+        "say": "Fix: ఎప్పుడూ రెండు వైపులా ఒకే రకమైన matching pair వాడండి — రెండు double quotes లేదా రెండు single quotes."
+      }
+    ],
+    "lines": [
+      "Mistake one చూడండి: ఒక string ని double quote తో మొదలుపెట్టి, చివర పొరపాటున single quote తో close చేశారు.",
+      "దీన్ని run చేస్తే చివరి line లో SyntaxError: unterminated string literal అని వస్తుంది. Double quote కి జత దొరకలేదని దాని అర్థం.",
+      "Fix: ఎప్పుడూ రెండు వైపులా ఒకే రకమైన matching pair వాడండి — రెండు double quotes లేదా రెండు single quotes."
+    ]
+  },
+  {
+    "id": "s45",
+    "sceneNo": 45,
+    "chapter": "Chapter 6 - Mistakes and finish",
+    "kind": "MISTAKE",
+    "title": "Mistake 2: same quotes inside",
+    "diagram": null,
+    "check": "I can fix quotes inside text.",
+    "steps": [
+      {
+        "label": "STEP 45.1",
+        "type": "STEP",
+        "show": "Code: print(\"She said \"hello\"\")",
+        "say": "Mistake two చూడండి: బయట double quotes పెట్టి, లోపల కూడా hello చుట్టూ మామూలు double quotes పెట్టారు."
+      },
+      {
+        "label": "STEP 45.2",
+        "type": "STEP",
+        "show": "Last line: SyntaxError: invalid syntax. Is this intended to be part of",
+        "say": "Python దాన్ని చదువుతూ hello ముందున్న quote దగ్గరే string అయిపోయిందని అనుకుని SyntaxError చూపిస్తుంది. Python three point fourteen లో ఇది string భాగమేనా అని hint కూడా ఇస్తుంది."
+      },
+      {
+        "label": "STEP 45.3",
+        "type": "STEP",
+        "show": "Fix: wrap with single quotes or use a backslash",
+        "say": "Fix: బయట single quotes పెట్టి లోపల double quotes వాడండి, లేదా లోపలి double quotes ముందు backslash పెట్టండి."
+      }
+    ],
+    "lines": [
+      "Mistake two చూడండి: బయట double quotes పెట్టి, లోపల కూడా hello చుట్టూ మామూలు double quotes పెట్టారు.",
+      "Python దాన్ని చదువుతూ hello ముందున్న quote దగ్గరే string అయిపోయిందని అనుకుని SyntaxError చూపిస్తుంది. Python three point fourteen లో ఇది string భాగమేనా అని hint కూడా ఇస్తుంది.",
+      "Fix: బయట single quotes పెట్టి లోపల double quotes వాడండి, లేదా లోపలి double quotes ముందు backslash పెట్టండి."
+    ]
+  },
+  {
+    "id": "s46",
+    "sceneNo": 46,
+    "chapter": "Chapter 6 - Mistakes and finish",
+    "kind": "EXPLAIN",
+    "title": "Safe habits",
+    "diagram": null,
+    "check": "I know safe habits for text.",
+    "steps": [
+      {
+        "label": "STEP 46.1",
+        "type": "STEP",
+        "show": "Count your quotes: they come in pairs",
+        "say": "Strings రాసేటప్పుడు ఈ మూడు మంచి అలవాట్లు పాటించండి. మొదటిది: quotes ఎప్పుడూ జంటగా ఉన్నాయో లేదో లెక్కించండి."
+      },
+      {
+        "label": "STEP 46.2",
+        "type": "STEP",
+        "show": "VS Code colours a string in one colour",
+        "say": "రెండోది: VS Code ఒక string మొత్తాన్ని ఒకే colour లో చూపిస్తుంది. Colour ఎక్కడైనా మారిపోయిందంటే అక్కడ quote తప్పు ఉందని వెంటనే గుర్తించవచ్చు."
+      },
+      {
+        "label": "STEP 46.3",
+        "type": "STEP",
+        "show": "Run often: test small steps",
+        "say": "మూడోది: వంద lines రాశాక కాకుండా, ప్రతి రెండు మూడు lines రాసిన వెంటనే save చేసి run చేస్తూ test చేయండి."
+      }
+    ],
+    "lines": [
+      "Strings రాసేటప్పుడు ఈ మూడు మంచి అలవాట్లు పాటించండి. మొదటిది: quotes ఎప్పుడూ జంటగా ఉన్నాయో లేదో లెక్కించండి.",
+      "రెండోది: VS Code ఒక string మొత్తాన్ని ఒకే colour లో చూపిస్తుంది. Colour ఎక్కడైనా మారిపోయిందంటే అక్కడ quote తప్పు ఉందని వెంటనే గుర్తించవచ్చు.",
+      "మూడోది: వంద lines రాశాక కాకుండా, ప్రతి రెండు మూడు lines రాసిన వెంటనే save చేసి run చేస్తూ test చేయండి."
+    ]
+  },
+  {
+    "id": "s47",
+    "sceneNo": 47,
+    "chapter": "Chapter 6 - Mistakes and finish",
+    "kind": "TRY IT",
+    "title": "Try it: fix the line",
+    "diagram": null,
+    "check": "",
+    "steps": [
+      {
+        "label": "QUESTION 47.1",
+        "type": "QUESTION",
+        "show": "Fix this line: print('Hello\")",
+        "say": "ఇప్పుడు మీరు try చేయండి. ఇక్కడ pause చేసి, ఒక వైపు single quote మరియు ఇంకో వైపు double quote ఉన్న ఈ line ని ఎలా సరిచేస్తారో చెప్పండి."
+      },
+      {
+        "label": "ANSWER 47.2",
+        "type": "ANSWER",
+        "show": "print(\"Hello\") or print('Hello')",
+        "say": "సమాధానం: రెండు వైపులా matching quotes పెట్టాలి — అంటే రెండూ double quotes గానీ లేదా రెండూ single quotes గానీ ఉండాలి."
+      }
+    ],
+    "lines": [
+      "ఇప్పుడు మీరు try చేయండి. ఇక్కడ pause చేసి, ఒక వైపు single quote మరియు ఇంకో వైపు double quote ఉన్న ఈ line ని ఎలా సరిచేస్తారో చెప్పండి.",
+      "సమాధానం: రెండు వైపులా matching quotes పెట్టాలి — అంటే రెండూ double quotes గానీ లేదా రెండూ single quotes గానీ ఉండాలి."
+    ]
+  },
+  {
+    "id": "s48",
+    "sceneNo": 48,
+    "chapter": "Chapter 6 - Mistakes and finish",
+    "kind": "EXPLAIN",
+    "title": "Your checklist",
+    "diagram": null,
+    "check": "I can check my own work.",
+    "steps": [
+      {
+        "label": "STEP 48.1",
+        "type": "STEP",
+        "show": "You can print text with both kinds of quotes",
+        "say": "ఈ రోజు మీరు single మరియు double quotes రెండింటితోనూ text ని సరిగ్గా print చేయడం నేర్చుకున్నారు."
+      },
+      {
+        "label": "STEP 48.2",
+        "type": "STEP",
+        "show": "You know backslash n, t and two backslashes",
+        "say": "Backslash n తో కొత్త line, backslash t తో tab gap, మరియు రెండు backslashes తో ఒక backslash చూపించడం అలాగే Windows path traps ని సరిచేయడం తెలుసుకున్నారు."
+      },
+      {
+        "label": "STEP 48.3",
+        "type": "STEP",
+        "show": "You can print many lines and many items",
+        "say": "Triple quotes తో చాలా lines, commas తో అనేక items, మరియు sep, end లతో అందంగా print చేయడం కూడా మీరు చేయగలరు."
+      }
+    ],
+    "lines": [
+      "ఈ రోజు మీరు single మరియు double quotes రెండింటితోనూ text ని సరిగ్గా print చేయడం నేర్చుకున్నారు.",
+      "Backslash n తో కొత్త line, backslash t తో tab gap, మరియు రెండు backslashes తో ఒక backslash చూపించడం అలాగే Windows path traps ని సరిచేయడం తెలుసుకున్నారు.",
+      "Triple quotes తో చాలా lines, commas తో అనేక items, మరియు sep, end లతో అందంగా print చేయడం కూడా మీరు చేయగలరు."
+    ]
+  },
+  {
+    "id": "s49",
+    "sceneNo": 49,
+    "chapter": "Chapter 6 - Mistakes and finish",
+    "kind": "EXPLAIN",
+    "title": "How to review this video",
+    "diagram": null,
+    "check": "I know when to review.",
+    "steps": [
+      {
+        "label": "STEP 49.1",
+        "type": "STEP",
+        "show": "Review after 1 day",
+        "say": "ఈ video లోని concepts శాశ్వతంగా గుర్తుండాలంటే, రేపు అంటే one day తర్వాత ఒక పది నిమిషాలు notes చూడకుండా గుర్తు తెచ్చుకోండి."
+      },
+      {
+        "label": "STEP 49.2",
+        "type": "STEP",
+        "show": "Review again after 1 week",
+        "say": "తర్వాత one week తర్వాత మళ్లీ quiz మరియు examples ని ఒకసారి practice చేయండి."
+      },
+      {
+        "label": "STEP 49.3",
+        "type": "STEP",
+        "show": "And once more after 1 month",
+        "say": "చివరగా one month తర్వాత ఇంకోసారి review చేస్తే ఇక ఇవి ఎప్పటికీ మర్చిపోరు."
+      }
+    ],
+    "lines": [
+      "ఈ video లోని concepts శాశ్వతంగా గుర్తుండాలంటే, రేపు అంటే one day తర్వాత ఒక పది నిమిషాలు notes చూడకుండా గుర్తు తెచ్చుకోండి.",
+      "తర్వాత one week తర్వాత మళ్లీ quiz మరియు examples ని ఒకసారి practice చేయండి.",
+      "చివరగా one month తర్వాత ఇంకోసారి review చేస్తే ఇక ఇవి ఎప్పటికీ మర్చిపోరు."
+    ]
+  },
+  {
+    "id": "s50",
+    "sceneNo": 50,
+    "chapter": "Chapter 6 - Mistakes and finish",
+    "kind": "EXPLAIN",
+    "title": "Your next step",
+    "diagram": null,
+    "check": "I know my next step.",
+    "steps": [
+      {
+        "label": "STEP 50.1",
+        "type": "STEP",
+        "show": "Next: Video 10: Comments and habits",
+        "say": "తర్వాతి Video ten లో మనం comments మరియు clean code రాసే మంచి అలవాట్ల గురించి నేర్చుకుంటాం."
+      },
+      {
+        "label": "STEP 50.2",
+        "type": "STEP",
+        "show": "You will learn to leave notes in code",
+        "say": "Python run చేయని విధంగా మన కోసం code లోపలే notes ఎలా రాసుకోవాలో అక్కడ చూద్దాం."
+      },
+      {
+        "label": "STEP 50.3",
+        "type": "STEP",
+        "show": "Keep your notebook ready",
+        "say": "మీ notebook మరియు error log ని ఎప్పటిలాగే పక్కన సిద్ధంగా ఉంచుకోండి."
+      }
+    ],
+    "lines": [
+      "తర్వాతి Video ten లో మనం comments మరియు clean code రాసే మంచి అలవాట్ల గురించి నేర్చుకుంటాం.",
+      "Python run చేయని విధంగా మన కోసం code లోపలే notes ఎలా రాసుకోవాలో అక్కడ చూద్దాం.",
+      "మీ notebook మరియు error log ని ఎప్పటిలాగే పక్కన సిద్ధంగా ఉంచుకోండి."
+    ]
+  },
+  {
+    "id": "s51",
+    "sceneNo": 51,
+    "chapter": "Chapter 6 - Mistakes and finish",
+    "kind": "RECAP",
+    "title": "Final recap",
+    "diagram": null,
+    "check": "I can explain all the ideas.",
+    "steps": [
+      {
+        "label": "STEP 51.1",
+        "type": "STEP",
+        "show": "Strings, special characters, many lines",
+        "say": "Final recap: Strings మరియు quotes, backslash special characters, triple quotes, commas, sep, end — ఈ రోజు మనం పూర్తిగా నేర్చుకున్నాం."
+      },
+      {
+        "label": "STEP 51.2",
+        "type": "STEP",
+        "show": "Quotes come in matching pairs",
+        "say": "ఎప్పుడూ quotes జంటగా ఉండాలని, మరియు Windows paths లో r prefix లేదా రెండు backslashes వాడాలని గుర్తుంచుకోండి."
+      },
+      {
+        "label": "STEP 51.3",
+        "type": "STEP",
+        "show": "You control the pace",
+        "say": "నేర్చుకునే వేగం పూర్తిగా మీ చేతిలోనే ఉంది, అస్సలు తొందర పడకుండా ప్రతి example ని సొంతంగా try చేయండి."
+      }
+    ],
+    "lines": [
+      "Final recap: Strings మరియు quotes, backslash special characters, triple quotes, commas, sep, end — ఈ రోజు మనం పూర్తిగా నేర్చుకున్నాం.",
+      "ఎప్పుడూ quotes జంటగా ఉండాలని, మరియు Windows paths లో r prefix లేదా రెండు backslashes వాడాలని గుర్తుంచుకోండి.",
+      "నేర్చుకునే వేగం పూర్తిగా మీ చేతిలోనే ఉంది, అస్సలు తొందర పడకుండా ప్రతి example ని సొంతంగా try చేయండి."
+    ]
+  },
+  {
+    "id": "s52",
+    "sceneNo": 52,
+    "chapter": "Chapter 6 - Mistakes and finish",
+    "kind": "EXPLAIN",
+    "title": "Next: Video 10",
+    "diagram": "next_v10",
+    "check": "",
+    "steps": [
+      {
+        "label": "STEP 52.1",
+        "type": "STEP",
+        "show": "Next Video 10: Comments & Habits for Readable Code",
+        "say": "తర్వాత Video ten లో మనం code లో comments ఎలా రాయాలి, మరియు ఇతరులకు సులభంగా అర్థమయ్యేలా clean code ఎలా ఉంచాలో చూద్దాం."
+      },
+      {
+        "label": "STEP 52.2",
+        "type": "STEP",
+        "show": "See you in Video 10 — మళ్ళీ కలుద్దాం!",
+        "say": "Video ten లో మళ్ళీ కలుద్దాం! Phase one మొదటి పాఠం పూర్తి చేసినందుకు అభినందనలు మరియు ధన్యవాదాలు."
+      }
+    ],
+    "lines": [
+      "తర్వాత Video ten లో మనం code లో comments ఎలా రాయాలి, మరియు ఇతరులకు సులభంగా అర్థమయ్యేలా clean code ఎలా ఉంచాలో చూద్దాం.",
+      "Video ten లో మళ్ళీ కలుద్దాం! Phase one మొదటి పాఠం పూర్తి చేసినందుకు అభినందనలు మరియు ధన్యవాదాలు."
     ]
   }
 ]
